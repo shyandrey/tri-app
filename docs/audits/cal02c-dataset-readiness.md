@@ -85,3 +85,8 @@ Canonical mandatory request/approval policy: [release runbook](../deployment-clo
 ## Audit validation
 
 Read-only Vite module inspection (no build/server listener): 25 unique editions, series 16/8/1, 8 missing cities / 6 missing countries / 9 UNKNOWN / 9 ranges / 25 missing URLs; mapping and Home selection checks completed. Non-document file hash comparison before/after confirms existing CAL-02 implementation preserved. Local Markdown file-target checks and `git diff --check` PASS. No full tests/browser, rebuild, download, Git publication or deployment.
+
+
+## CAL-DATA-01 source correction — 2026-11-28 (LOCAL)
+
+Historical tables above are preserved. [Official schedule audit](cal-data01-ironman-2027.md) supersedes IRONMAN2027 working fields: Tours June7→6; Mont-Tremblant June21→20; all16 explicit edition venues; Muscat/Texas/Frankfurt regional designations confirmed, Pennsylvania regular. Dedicated primary schedule matches owner table. Duplicate HTML still says June21 for Mont-Tremblant: external inconsistency remains, owner-approved runtime date June20 is explicit. Schedule URL is not an individual event or Stats PTO verification. T100/Roth and historical data unchanged. No publication/deployment.

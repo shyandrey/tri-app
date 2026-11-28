@@ -11,12 +11,12 @@ const {selectPrimarySeason}=await s.ssrLoadModule('/src/config/season.ts')
 await s.close()
 const all=data.allRaceEditionViews, roth=all.filter(r=>r.raceId==='challenge-roth')
 const reuse=['ironman-new-zealand','ironman-70-3-geelong','ironman-70-3-oceanside','ironman-texas','ironman-70-3-pennsylvania','ironman-frankfurt','ironman-lake-placid','ironman-world-championship','t100-gold-coast','t100-singapore','t100-french-riviera','t100-san-francisco','t100-vancouver','t100-saudi-arabia','t100-qatar']
-test('25 events:15 approved reuse(4 mapped/11 gaps),10 new neutral; no Nice inheritance',()=>{
+test('25 events:21 new approved and4 reuse; no Nice inheritance',()=>{
  const future=data.calendar2027Views;assert.equal(future.length,25)
  const approved=future.filter(r=>reuse.includes(r.raceId));assert.equal(approved.length,15)
- assert.equal(approved.filter(r=>images.pickShowcaseImage(r)).length,4)
- for(const r of future.filter(r=>!reuse.includes(r.raceId)))assert.equal(images.pickShowcaseImage(r),undefined)
- assert.equal(images.pickShowcaseImage(future.find(r=>r.raceId==='ironman-70-3-world-championship')),undefined)
+ assert.equal(approved.filter(r=>images.pickShowcaseImage(r)).length,15)
+ for(const r of future)assert.ok(images.pickShowcaseImage(r))
+ assert.deepEqual(images.showcaseImageKeys(future.find(r=>r.raceId==='ironman-70-3-world-championship')),['ironman-70-3-world-championship-2027'])
  assert.ok(images.showcaseImageKeys(future.find(r=>r.raceId==='ironman-world-championship')).every(k=>k.startsWith('kona-')))
 })
 test('Roth editions/results/profile linkage; no invented2027 results',()=>{

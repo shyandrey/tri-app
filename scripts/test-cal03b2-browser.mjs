@@ -41,8 +41,8 @@ try{
   }
   await go('?clock=2027-07-01T12:00:00Z#/home')
   await until("[...document.querySelectorAll('.showcase-card')].some(c=>c.textContent.includes('Roth'))")
-  assert.equal(await js("[...document.querySelectorAll('.showcase-card')].find(c=>c.textContent.includes('Roth')).querySelector('img')===null"),true)
-  await send('Page.captureScreenshot',{format:'png'}).then(r=>fs.writeFile(out+`/roth-neutral-${width}.png`,Buffer.from(r.data,'base64')))
+  assert.equal(await js("[...document.querySelectorAll('.showcase-card')].find(c=>c.textContent.includes('Roth')).querySelector('img')?.getAttribute('src')?.includes('challenge-roth-2027')"),true)
+  await send('Page.captureScreenshot',{format:'png'}).then(r=>fs.writeFile(out+`/roth-artwork-${width}.png`,Buffer.from(r.data,'base64')))
   await js("[...document.querySelectorAll('.showcase-card')].find(c=>c.textContent.includes('Roth')).click()")
   await until("location.hash==='#/race/challenge-roth-2027' && !!document.querySelector('.race-detail')")
   for(const year of [2024,2025,2026]){
@@ -60,6 +60,6 @@ try{
   await until("location.hash.startsWith('#/race/challenge-roth-')")
  }
  assert.deepEqual(errors,[])
- await fs.writeFile(out+'/result.json',JSON.stringify({status:'PASS',widths:[390,1024],checks:['Production2026/Preview2027','4 mapped Showcase artworks mobile/desktop','Roth neutral Showcase and Calendar','Roth historic results and athlete profile links'],errors},null,2))
+ await fs.writeFile(out+'/result.json',JSON.stringify({status:'PASS',widths:[390,1024],checks:['Production2026/Preview2027','4 mapped Showcase artworks mobile/desktop','Roth artwork Showcase and Calendar','Roth historic results and athlete profile links'],errors},null,2))
  console.log('PASS CAL-03B2 targeted browser smoke')
 }finally{socket?.close();if(browser)await stopBrowser(browser);await server.close();await prodServer.close();await fs.writeFile(out+'/chrome-diagnostics.json',JSON.stringify(startup,null,2))}

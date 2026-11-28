@@ -3584,6 +3584,30 @@
     "format": "png"
   },
   {
+    "source": "src/assets/showcase/2027/challenge-roth-2027.png",
+    "file": "src/assets/optimized/showcase/challenge-roth-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 291132,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/challenge-roth-2027.png",
+    "file": "src/assets/optimized/showcase/challenge-roth-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 409206,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/challenge-roth-2027.png",
+    "file": "src/assets/optimized/showcase/challenge-roth-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 104500,
+    "format": "webp"
+  },
+  {
     "source": "src/assets/showcase/dubai/dubai-swim-skyline.png",
     "file": "src/assets/optimized/showcase/dubai-swim-skyline-1280.webp",
     "width": 1280,
@@ -3629,6 +3653,366 @@
     "width": 640,
     "height": 360,
     "bytes": 64466,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-geelong-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-geelong-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 239666,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-geelong-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-geelong-2027-1672.webp",
+    "width": 1670,
+    "height": 941,
+    "bytes": 346442,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-geelong-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-geelong-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 83896,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-jonkoping-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-jonkoping-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 201052,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-jonkoping-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-jonkoping-2027-1672.webp",
+    "width": 1670,
+    "height": 941,
+    "bytes": 272126,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-jonkoping-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-jonkoping-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 77130,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-leipzig-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-leipzig-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 259044,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-leipzig-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-leipzig-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 370292,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-leipzig-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-leipzig-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 88706,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-mont-tremblant-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-mont-tremblant-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 251172,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-mont-tremblant-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-mont-tremblant-2027-1672.webp",
+    "width": 1671,
+    "height": 941,
+    "bytes": 354778,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-mont-tremblant-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-mont-tremblant-2027-640.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 89724,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-muscat-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-muscat-2027-1280.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 166784,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-muscat-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-muscat-2027-1672.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 233236,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-muscat-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-muscat-2027-640.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 61142,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-oceanside-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-oceanside-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 195770,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-oceanside-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-oceanside-2027-1672.webp",
+    "width": 1670,
+    "height": 941,
+    "bytes": 282788,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-oceanside-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-oceanside-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 72760,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-pennsylvania-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-pennsylvania-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 228022,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-pennsylvania-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-pennsylvania-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 324020,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-pennsylvania-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-pennsylvania-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 85260,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-tours-metropole-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-tours-metropole-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 252514,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-tours-metropole-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-tours-metropole-2027-1672.webp",
+    "width": 1671,
+    "height": 941,
+    "bytes": 357568,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-tours-metropole-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-tours-metropole-2027-640.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 90356,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-valencia-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-valencia-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 178082,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-valencia-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-valencia-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 251190,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-valencia-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-valencia-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 66052,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-world-championship-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-world-championship-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 255172,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-world-championship-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-world-championship-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 359126,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-70-3-world-championship-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-70-3-world-championship-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 92400,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-frankfurt-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-frankfurt-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 231712,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-frankfurt-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-frankfurt-2027-1672.webp",
+    "width": 1670,
+    "height": 941,
+    "bytes": 328836,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-frankfurt-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-frankfurt-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 83678,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-lake-placid-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-lake-placid-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 225848,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-lake-placid-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-lake-placid-2027-1672.webp",
+    "width": 1670,
+    "height": 941,
+    "bytes": 309438,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-lake-placid-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-lake-placid-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 83674,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-lanzarote-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-lanzarote-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 234362,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-lanzarote-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-lanzarote-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 329514,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-lanzarote-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-lanzarote-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 83442,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-new-zealand-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-new-zealand-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 191562,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-new-zealand-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-new-zealand-2027-1672.webp",
+    "width": 1671,
+    "height": 941,
+    "bytes": 266348,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-new-zealand-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-new-zealand-2027-640.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 66028,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-texas-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-texas-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 353106,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-texas-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-texas-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 511976,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/ironman-texas-2027.png",
+    "file": "src/assets/optimized/showcase/ironman-texas-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 113184,
     "format": "webp"
   },
   {
@@ -3821,6 +4205,126 @@
     "width": 640,
     "height": 360,
     "bytes": 55110,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-gold-coast-2027.png",
+    "file": "src/assets/optimized/showcase/t100-gold-coast-2027-1280.webp",
+    "width": 1280,
+    "height": 721,
+    "bytes": 209312,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-gold-coast-2027.png",
+    "file": "src/assets/optimized/showcase/t100-gold-coast-2027-1672.webp",
+    "width": 1670,
+    "height": 941,
+    "bytes": 287172,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-gold-coast-2027.png",
+    "file": "src/assets/optimized/showcase/t100-gold-coast-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 77392,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-san-francisco-2027.png",
+    "file": "src/assets/optimized/showcase/t100-san-francisco-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 159294,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-san-francisco-2027.png",
+    "file": "src/assets/optimized/showcase/t100-san-francisco-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 226102,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-san-francisco-2027.png",
+    "file": "src/assets/optimized/showcase/t100-san-francisco-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 58828,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-singapore-2027.png",
+    "file": "src/assets/optimized/showcase/t100-singapore-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 200572,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-singapore-2027.png",
+    "file": "src/assets/optimized/showcase/t100-singapore-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 280908,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-singapore-2027.png",
+    "file": "src/assets/optimized/showcase/t100-singapore-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 75614,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-spain-2027.png",
+    "file": "src/assets/optimized/showcase/t100-spain-2027-1280.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 251438,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-spain-2027.png",
+    "file": "src/assets/optimized/showcase/t100-spain-2027-1672.webp",
+    "width": 1672,
+    "height": 941,
+    "bytes": 354666,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-spain-2027.png",
+    "file": "src/assets/optimized/showcase/t100-spain-2027-640.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 93146,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-vancouver-2027.png",
+    "file": "src/assets/optimized/showcase/t100-vancouver-2027-1280.webp",
+    "width": 1280,
+    "height": 722,
+    "bytes": 291054,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-vancouver-2027.png",
+    "file": "src/assets/optimized/showcase/t100-vancouver-2027-1672.webp",
+    "width": 1670,
+    "height": 942,
+    "bytes": 416468,
+    "format": "webp"
+  },
+  {
+    "source": "src/assets/showcase/2027/t100-vancouver-2027.png",
+    "file": "src/assets/optimized/showcase/t100-vancouver-2027-640.webp",
+    "width": 640,
+    "height": 361,
+    "bytes": 96776,
     "format": "webp"
   }
 ]

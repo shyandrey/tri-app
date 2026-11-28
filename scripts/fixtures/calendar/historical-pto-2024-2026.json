@@ -1,0 +1,1232 @@
+{
+  "sourceSha": "b97aad29e0468b6ea4a98449ebb7d97e9de12239",
+  "repository": "shyandrey/tri-app",
+  "provenance": "Independent pre-CAL Git revision; export normalized and presentation URL identity projections without candidate modules",
+  "generator": "scripts/generate-historical-pto-fixture.mjs",
+  "sources": {
+    "src/data/raceEditions.ts": "e4a7665a0f9cd93ca87da20e78fcf4eb48395be904e534815fb3b98e7759a1b6",
+    "src/data/statsPtoRaceUrls.ts": "c4eef47a316342a626b4b50928dd8f46eba29c697745118f3453609dd365539e"
+  },
+  "editions": [
+    {
+      "id": "ironman-70-3-oceanside-2024",
+      "raceId": "ironman-70-3-oceanside",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-california/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-california/2024/results"
+    },
+    {
+      "id": "ironman-texas-2024",
+      "raceId": "ironman-texas",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-texas/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-texas/2024/results"
+    },
+    {
+      "id": "ironman-70-3-st-george-2024",
+      "raceId": "ironman-70-3-st-george",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-st-george/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-st-george/2024/results"
+    },
+    {
+      "id": "ironman-70-3-mallorca-2024",
+      "raceId": "ironman-70-3-mallorca",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-mallorca/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-mallorca/2024/results"
+    },
+    {
+      "id": "ironman-70-3-chattanooga-2024",
+      "raceId": "ironman-70-3-chattanooga",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-chattanooga/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-chattanooga/2024/results"
+    },
+    {
+      "id": "ironman-hamburg-2024",
+      "raceId": "ironman-hamburg",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-hamburg/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hamburg/2024/results"
+    },
+    {
+      "id": "ironman-70-3-boulder-2024",
+      "raceId": "ironman-70-3-boulder",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-boulder/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-boulder/2024/results"
+    },
+    {
+      "id": "ironman-cairns-2024",
+      "raceId": "ironman-cairns",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-cairns/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-cairns/2024/results"
+    },
+    {
+      "id": "ironman-70-3-mont-tremblant-2024",
+      "raceId": "ironman-70-3-mont-tremblant",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-mont-tremblant/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-mont-tremblant/2024/results"
+    },
+    {
+      "id": "ironman-70-3-les-sables-2024",
+      "raceId": "ironman-70-3-les-sables",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-les-sables-dolonne/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-les-sables-dolonne/2024/results"
+    },
+    {
+      "id": "ironman-vitoria-gasteiz-2024",
+      "raceId": "ironman-vitoria-gasteiz",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-vitoria-gasteiz/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-vitoria-gasteiz/2024/results"
+    },
+    {
+      "id": "ironman-lake-placid-2024",
+      "raceId": "ironman-lake-placid",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-lake-placid/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-lake-placid/2024/results"
+    },
+    {
+      "id": "ironman-frankfurt-2024",
+      "raceId": "ironman-frankfurt",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-germany/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-germany/2024/results"
+    },
+    {
+      "id": "ironman-70-3-tallinn-2024",
+      "raceId": "ironman-70-3-tallinn",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-tallinn/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-tallinn/2024/results"
+    },
+    {
+      "id": "ironman-70-3-zell-am-see-2024",
+      "raceId": "ironman-70-3-zell-am-see",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-zell-am-see/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-zell-am-see/2024/results"
+    },
+    {
+      "id": "ironman-world-championship-nice-2024-women",
+      "raceId": "ironman-world-championship-nice",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2024/results"
+    },
+    {
+      "id": "ironman-world-championship-kona-2024-men",
+      "raceId": "ironman-world-championship-kona",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-hawaii/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hawaii/2024/results"
+    },
+    {
+      "id": "ironman-70-3-western-australia-2024",
+      "raceId": "ironman-70-3-western-australia",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/ironman-703-western-australia/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-703-western-australia/2024/results"
+    },
+    {
+      "id": "ironman-70-3-world-championship-taupo-2024-women",
+      "raceId": "ironman-70-3-world-championship-taupo",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results"
+    },
+    {
+      "id": "ironman-70-3-world-championship-taupo-2024-men",
+      "raceId": "ironman-70-3-world-championship-taupo",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results"
+    },
+    {
+      "id": "ironman-70-3-geelong-2025",
+      "raceId": "ironman-70-3-geelong",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-geelong/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-geelong/2025/results"
+    },
+    {
+      "id": "ironman-south-africa-2025",
+      "raceId": "ironman-south-africa",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-south-africa/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-south-africa/2025/results"
+    },
+    {
+      "id": "ironman-70-3-oceanside-2025",
+      "raceId": "ironman-70-3-oceanside",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-california/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-california/2025/results"
+    },
+    {
+      "id": "ironman-texas-2025",
+      "raceId": "ironman-texas",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-texas/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-texas/2025/results"
+    },
+    {
+      "id": "ironman-70-3-venice-jesolo-2025",
+      "raceId": "ironman-70-3-venice-jesolo",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-jesolo/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-jesolo/2025/results"
+    },
+    {
+      "id": "ironman-70-3-st-george-2025",
+      "raceId": "ironman-70-3-st-george",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-st-george/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-st-george/2025/results"
+    },
+    {
+      "id": "ironman-70-3-aix-en-provence-2025",
+      "raceId": "ironman-70-3-aix-en-provence",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-pays-daix/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-pays-daix/2025/results"
+    },
+    {
+      "id": "ironman-hamburg-2025",
+      "raceId": "ironman-hamburg",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-hamburg/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hamburg/2025/results"
+    },
+    {
+      "id": "ironman-70-3-eagleman-2025",
+      "raceId": "ironman-70-3-eagleman",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-eagleman/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-eagleman/2025/results"
+    },
+    {
+      "id": "ironman-cairns-2025",
+      "raceId": "ironman-cairns",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-cairns/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-cairns/2025/results"
+    },
+    {
+      "id": "ironman-frankfurt-2025",
+      "raceId": "ironman-frankfurt",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-germany/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-germany/2025/results"
+    },
+    {
+      "id": "ironman-70-3-swansea-2025",
+      "raceId": "ironman-70-3-swansea",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-swansea/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-swansea/2025/results"
+    },
+    {
+      "id": "ironman-lake-placid-2025",
+      "raceId": "ironman-lake-placid",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-lake-placid/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-lake-placid/2025/results"
+    },
+    {
+      "id": "ironman-70-3-zell-am-see-2025",
+      "raceId": "ironman-70-3-zell-am-see",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-zell-am-see/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-zell-am-see/2025/results"
+    },
+    {
+      "id": "ironman-world-championship-nice-2025-men",
+      "raceId": "ironman-world-championship-nice",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2025/results"
+    },
+    {
+      "id": "ironman-world-championship-kona-2025-women",
+      "raceId": "ironman-world-championship-kona",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-hawaii/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hawaii/2025/results"
+    },
+    {
+      "id": "ironman-70-3-world-championship-marbella-2025-women",
+      "raceId": "ironman-70-3-world-championship-marbella",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results"
+    },
+    {
+      "id": "ironman-70-3-world-championship-marbella-2025-men",
+      "raceId": "ironman-70-3-world-championship-marbella",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results"
+    },
+    {
+      "id": "t100-miami-2024",
+      "raceId": "t100-miami",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/miami-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/miami-t100/2024/results"
+    },
+    {
+      "id": "t100-singapore-2024-women",
+      "raceId": "t100-singapore",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2024/results"
+    },
+    {
+      "id": "t100-singapore-2024-men",
+      "raceId": "t100-singapore",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2024/results"
+    },
+    {
+      "id": "t100-san-francisco-2024",
+      "raceId": "t100-san-francisco",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/san-francisco-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2024/results"
+    },
+    {
+      "id": "t100-london-2024-women",
+      "raceId": "t100-london",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/london-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/london-t100/2024/results"
+    },
+    {
+      "id": "t100-london-2024-men",
+      "raceId": "t100-london",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/london-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/london-t100/2024/results"
+    },
+    {
+      "id": "t100-ibiza-2024",
+      "raceId": "t100-ibiza",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/ibiza-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ibiza-t100/2024/results"
+    },
+    {
+      "id": "t100-lake-las-vegas-2024",
+      "raceId": "t100-lake-las-vegas",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/lake-las-vegas-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/lake-las-vegas-t100/2024/results"
+    },
+    {
+      "id": "t100-dubai-2024-women",
+      "raceId": "t100-dubai",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2024/results"
+    },
+    {
+      "id": "t100-dubai-2024-men",
+      "raceId": "t100-dubai",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2024/results"
+    },
+    {
+      "id": "t100-singapore-2025-women",
+      "raceId": "t100-singapore",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2025/results"
+    },
+    {
+      "id": "t100-singapore-2025-men",
+      "raceId": "t100-singapore",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2025/results"
+    },
+    {
+      "id": "t100-san-francisco-2025",
+      "raceId": "t100-san-francisco",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/san-francisco-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2025/results"
+    },
+    {
+      "id": "t100-vancouver-2025",
+      "raceId": "t100-vancouver",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/vancouver-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/vancouver-t100/2025/results"
+    },
+    {
+      "id": "t100-london-2025",
+      "raceId": "t100-london",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/london-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/london-t100/2025/results"
+    },
+    {
+      "id": "t100-french-riviera-2025",
+      "raceId": "t100-french-riviera",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/french-riviera-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2025/results"
+    },
+    {
+      "id": "t100-spain-2025",
+      "raceId": "t100-spain",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/spain-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/spain-t100/2025/results"
+    },
+    {
+      "id": "t100-wollongong-2025",
+      "raceId": "t100-wollongong",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/wollongong-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/wollongong-t100/2025/results"
+    },
+    {
+      "id": "t100-dubai-2025",
+      "raceId": "t100-dubai",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2025/results"
+    },
+    {
+      "id": "t100-qatar-2025",
+      "raceId": "t100-qatar",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/qatar-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/qatar-t100/2025/results"
+    },
+    {
+      "id": "challenge-roth-2024",
+      "raceId": "challenge-roth",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/challenge-roth/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/challenge-roth/2024/results"
+    },
+    {
+      "id": "challenge-roth-2025",
+      "raceId": "challenge-roth",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/challenge-roth/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/challenge-roth/2025/results"
+    },
+    {
+      "id": "challenge-roth-2026",
+      "raceId": "challenge-roth",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/challenge-roth/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/challenge-roth/2026/results"
+    },
+    {
+      "id": "ironman-new-zealand-2026",
+      "raceId": "ironman-new-zealand",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-new-zealand/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-new-zealand/2026/results"
+    },
+    {
+      "id": "ironman-70-3-geelong-2026",
+      "raceId": "ironman-70-3-geelong",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-geelong/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-geelong/2026/results"
+    },
+    {
+      "id": "ironman-70-3-oceanside-2026",
+      "raceId": "ironman-70-3-oceanside",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-california/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-california/2026/results"
+    },
+    {
+      "id": "ironman-texas-2026",
+      "raceId": "ironman-texas",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-texas/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-texas/2026/results"
+    },
+    {
+      "id": "ironman-70-3-aix-en-provence-2026",
+      "raceId": "ironman-70-3-aix-en-provence",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-pays-daix/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-pays-daix/2026/results"
+    },
+    {
+      "id": "ironman-hamburg-2026",
+      "raceId": "ironman-hamburg",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-hamburg/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hamburg/2026/results"
+    },
+    {
+      "id": "ironman-70-3-pennsylvania-2026",
+      "raceId": "ironman-70-3-pennsylvania",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/ironman-703-pennsylvania/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-703-pennsylvania/2026/results"
+    },
+    {
+      "id": "ironman-70-3-elsinore-2026",
+      "raceId": "ironman-70-3-elsinore",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-elsinore/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-elsinore/2026/results"
+    },
+    {
+      "id": "ironman-frankfurt-2026",
+      "raceId": "ironman-frankfurt",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-germany/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-germany/2026/results"
+    },
+    {
+      "id": "ironman-70-3-swansea-2026",
+      "raceId": "ironman-70-3-swansea",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-swansea/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-swansea/2026/results"
+    },
+    {
+      "id": "ironman-lake-placid-2026",
+      "raceId": "ironman-lake-placid",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-lake-placid/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-lake-placid/2026/results"
+    },
+    {
+      "id": "ironman-70-3-boise-2026",
+      "raceId": "ironman-70-3-boise",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/ironman-703-boise/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-703-boise/2026/results"
+    },
+    {
+      "id": "ironman-kalmar-2026",
+      "raceId": "ironman-kalmar",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-sweden/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-sweden/2026/results"
+    },
+    {
+      "id": "ironman-70-3-zell-am-see-2026",
+      "raceId": "ironman-70-3-zell-am-see",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-zell-am-see/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-zell-am-see/2026/results"
+    },
+    {
+      "id": "ironman-70-3-world-championship-2026-women",
+      "raceId": "ironman-70-3-world-championship",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results"
+    },
+    {
+      "id": "ironman-70-3-world-championship-2026-men",
+      "raceId": "ironman-70-3-world-championship",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results"
+    },
+    {
+      "id": "ironman-world-championship-kona-2026",
+      "raceId": "ironman-world-championship-kona",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-hawaii/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hawaii/2026/results"
+    },
+    {
+      "id": "t100-gold-coast-2026",
+      "raceId": "t100-gold-coast",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results"
+    },
+    {
+      "id": "t100-singapore-2026",
+      "raceId": "t100-singapore",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results"
+    },
+    {
+      "id": "t100-spain-2026",
+      "raceId": "t100-spain",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/spain-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results"
+    },
+    {
+      "id": "t100-san-francisco-2026",
+      "raceId": "t100-san-francisco",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results"
+    },
+    {
+      "id": "t100-vancouver-2026",
+      "raceId": "t100-vancouver",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results"
+    },
+    {
+      "id": "t100-french-riviera-2026",
+      "raceId": "t100-french-riviera",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results"
+    },
+    {
+      "id": "t100-dubai-2026",
+      "raceId": "t100-dubai",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results"
+    },
+    {
+      "id": "t100-saudi-arabia-2026",
+      "raceId": "t100-saudi-arabia",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/saudi-arabia-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/saudi-arabia-t100/2026/results"
+    },
+    {
+      "id": "t100-qatar-2026",
+      "raceId": "t100-qatar",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results"
+    }
+  ],
+  "views": [
+    {
+      "id": -1,
+      "raceId": "ironman-70-3-oceanside",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-california/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-california/2024/results"
+    },
+    {
+      "id": -2,
+      "raceId": "ironman-texas",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-texas/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-texas/2024/results"
+    },
+    {
+      "id": -3,
+      "raceId": "ironman-70-3-st-george",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-st-george/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-st-george/2024/results"
+    },
+    {
+      "id": -4,
+      "raceId": "ironman-70-3-mallorca",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-mallorca/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-mallorca/2024/results"
+    },
+    {
+      "id": -5,
+      "raceId": "ironman-70-3-chattanooga",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-chattanooga/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-chattanooga/2024/results"
+    },
+    {
+      "id": -6,
+      "raceId": "ironman-hamburg",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-hamburg/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hamburg/2024/results"
+    },
+    {
+      "id": -7,
+      "raceId": "ironman-70-3-boulder",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-boulder/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-boulder/2024/results"
+    },
+    {
+      "id": -8,
+      "raceId": "ironman-cairns",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-cairns/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-cairns/2024/results"
+    },
+    {
+      "id": -9,
+      "raceId": "ironman-70-3-mont-tremblant",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-mont-tremblant/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-mont-tremblant/2024/results"
+    },
+    {
+      "id": -10,
+      "raceId": "ironman-70-3-les-sables",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-les-sables-dolonne/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-les-sables-dolonne/2024/results"
+    },
+    {
+      "id": -11,
+      "raceId": "ironman-vitoria-gasteiz",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-vitoria-gasteiz/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-vitoria-gasteiz/2024/results"
+    },
+    {
+      "id": -12,
+      "raceId": "ironman-lake-placid",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-lake-placid/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-lake-placid/2024/results"
+    },
+    {
+      "id": -13,
+      "raceId": "ironman-frankfurt",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-germany/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-germany/2024/results"
+    },
+    {
+      "id": -14,
+      "raceId": "ironman-70-3-tallinn",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-tallinn/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-tallinn/2024/results"
+    },
+    {
+      "id": -15,
+      "raceId": "ironman-70-3-zell-am-see",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-zell-am-see/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-zell-am-see/2024/results"
+    },
+    {
+      "id": -16,
+      "raceId": "ironman-world-championship-nice",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2024/results"
+    },
+    {
+      "id": -17,
+      "raceId": "ironman-world-championship-kona",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-hawaii/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hawaii/2024/results"
+    },
+    {
+      "id": -18,
+      "raceId": "ironman-70-3-western-australia",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/ironman-703-western-australia/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-703-western-australia/2024/results"
+    },
+    {
+      "id": -19,
+      "raceId": "ironman-70-3-world-championship-taupo",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results"
+    },
+    {
+      "id": -20,
+      "raceId": "ironman-70-3-world-championship-taupo",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2024/results"
+    },
+    {
+      "id": -21,
+      "raceId": "ironman-70-3-geelong",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-geelong/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-geelong/2025/results"
+    },
+    {
+      "id": -22,
+      "raceId": "ironman-south-africa",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-south-africa/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-south-africa/2025/results"
+    },
+    {
+      "id": -23,
+      "raceId": "ironman-70-3-oceanside",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-california/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-california/2025/results"
+    },
+    {
+      "id": -24,
+      "raceId": "ironman-texas",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-texas/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-texas/2025/results"
+    },
+    {
+      "id": -25,
+      "raceId": "ironman-70-3-venice-jesolo",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-jesolo/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-jesolo/2025/results"
+    },
+    {
+      "id": -26,
+      "raceId": "ironman-70-3-st-george",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-st-george/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-st-george/2025/results"
+    },
+    {
+      "id": -27,
+      "raceId": "ironman-70-3-aix-en-provence",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-pays-daix/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-pays-daix/2025/results"
+    },
+    {
+      "id": -28,
+      "raceId": "ironman-hamburg",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-hamburg/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hamburg/2025/results"
+    },
+    {
+      "id": -29,
+      "raceId": "ironman-70-3-eagleman",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-eagleman/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-eagleman/2025/results"
+    },
+    {
+      "id": -30,
+      "raceId": "ironman-cairns",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-cairns/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-cairns/2025/results"
+    },
+    {
+      "id": -31,
+      "raceId": "ironman-frankfurt",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-germany/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-germany/2025/results"
+    },
+    {
+      "id": -32,
+      "raceId": "ironman-70-3-swansea",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-swansea/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-swansea/2025/results"
+    },
+    {
+      "id": -33,
+      "raceId": "ironman-lake-placid",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-lake-placid/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-lake-placid/2025/results"
+    },
+    {
+      "id": -34,
+      "raceId": "ironman-70-3-zell-am-see",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-zell-am-see/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-zell-am-see/2025/results"
+    },
+    {
+      "id": -35,
+      "raceId": "ironman-world-championship-nice",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-nice-world-championships/2025/results"
+    },
+    {
+      "id": -36,
+      "raceId": "ironman-world-championship-kona",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-hawaii/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hawaii/2025/results"
+    },
+    {
+      "id": -37,
+      "raceId": "ironman-70-3-world-championship-marbella",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results"
+    },
+    {
+      "id": -38,
+      "raceId": "ironman-70-3-world-championship-marbella",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2025/results"
+    },
+    {
+      "id": -39,
+      "raceId": "t100-miami",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/miami-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/miami-t100/2024/results"
+    },
+    {
+      "id": -40,
+      "raceId": "t100-singapore",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2024/results"
+    },
+    {
+      "id": -41,
+      "raceId": "t100-singapore",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2024/results"
+    },
+    {
+      "id": -42,
+      "raceId": "t100-san-francisco",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/san-francisco-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2024/results"
+    },
+    {
+      "id": -43,
+      "raceId": "t100-london",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/london-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/london-t100/2024/results"
+    },
+    {
+      "id": -44,
+      "raceId": "t100-london",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/london-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/london-t100/2024/results"
+    },
+    {
+      "id": -45,
+      "raceId": "t100-ibiza",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/ibiza-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ibiza-t100/2024/results"
+    },
+    {
+      "id": -46,
+      "raceId": "t100-lake-las-vegas",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/lake-las-vegas-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/lake-las-vegas-t100/2024/results"
+    },
+    {
+      "id": -47,
+      "raceId": "t100-dubai",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2024/results"
+    },
+    {
+      "id": -48,
+      "raceId": "t100-dubai",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2024/results"
+    },
+    {
+      "id": -49,
+      "raceId": "t100-singapore",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2025/results"
+    },
+    {
+      "id": -50,
+      "raceId": "t100-singapore",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2025/results"
+    },
+    {
+      "id": -51,
+      "raceId": "t100-san-francisco",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/san-francisco-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2025/results"
+    },
+    {
+      "id": -52,
+      "raceId": "t100-vancouver",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/vancouver-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/vancouver-t100/2025/results"
+    },
+    {
+      "id": -53,
+      "raceId": "t100-london",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/london-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/london-t100/2025/results"
+    },
+    {
+      "id": -54,
+      "raceId": "t100-french-riviera",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/french-riviera-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2025/results"
+    },
+    {
+      "id": -55,
+      "raceId": "t100-spain",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/spain-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/spain-t100/2025/results"
+    },
+    {
+      "id": -56,
+      "raceId": "t100-wollongong",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/wollongong-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/wollongong-t100/2025/results"
+    },
+    {
+      "id": -57,
+      "raceId": "t100-dubai",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2025/results"
+    },
+    {
+      "id": -58,
+      "raceId": "t100-qatar",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/qatar-t100/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/qatar-t100/2025/results"
+    },
+    {
+      "id": -59,
+      "raceId": "challenge-roth",
+      "year": 2024,
+      "url": "https://stats.protriathletes.org/race/challenge-roth/2024/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/challenge-roth/2024/results"
+    },
+    {
+      "id": -60,
+      "raceId": "challenge-roth",
+      "year": 2025,
+      "url": "https://stats.protriathletes.org/race/challenge-roth/2025/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/challenge-roth/2025/results"
+    },
+    {
+      "id": 1,
+      "raceId": "ironman-new-zealand",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-new-zealand/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-new-zealand/2026/results"
+    },
+    {
+      "id": 2,
+      "raceId": "ironman-70-3-geelong",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-geelong/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-geelong/2026/results"
+    },
+    {
+      "id": 3,
+      "raceId": "ironman-70-3-oceanside",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-california/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-california/2026/results"
+    },
+    {
+      "id": 4,
+      "raceId": "ironman-texas",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-texas/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-texas/2026/results"
+    },
+    {
+      "id": 5,
+      "raceId": "ironman-70-3-aix-en-provence",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-pays-daix/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-pays-daix/2026/results"
+    },
+    {
+      "id": 6,
+      "raceId": "ironman-hamburg",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-hamburg/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hamburg/2026/results"
+    },
+    {
+      "id": 7,
+      "raceId": "ironman-70-3-pennsylvania",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/ironman-703-pennsylvania/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-703-pennsylvania/2026/results"
+    },
+    {
+      "id": 8,
+      "raceId": "ironman-70-3-elsinore",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-elsinore/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-elsinore/2026/results"
+    },
+    {
+      "id": 9,
+      "raceId": "ironman-frankfurt",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-germany/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-germany/2026/results"
+    },
+    {
+      "id": 10,
+      "raceId": "ironman-70-3-swansea",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-swansea/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-swansea/2026/results"
+    },
+    {
+      "id": 11,
+      "raceId": "ironman-lake-placid",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-lake-placid/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-lake-placid/2026/results"
+    },
+    {
+      "id": 12,
+      "raceId": "ironman-70-3-boise",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/ironman-703-boise/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/ironman-703-boise/2026/results"
+    },
+    {
+      "id": 13,
+      "raceId": "ironman-kalmar",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-sweden/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-sweden/2026/results"
+    },
+    {
+      "id": 14,
+      "raceId": "ironman-70-3-zell-am-see",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-zell-am-see/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-zell-am-see/2026/results"
+    },
+    {
+      "id": 15,
+      "raceId": "ironman-70-3-world-championship",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results"
+    },
+    {
+      "id": 16,
+      "raceId": "ironman-70-3-world-championship",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-703-world-championship/2026/results"
+    },
+    {
+      "id": 17,
+      "raceId": "ironman-world-championship-kona",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/im-hawaii/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/im-hawaii/2026/results"
+    },
+    {
+      "id": 18,
+      "raceId": "t100-gold-coast",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/gold-coast-t100/2026/results"
+    },
+    {
+      "id": 19,
+      "raceId": "t100-singapore",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/singapore-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/singapore-t100/2026/results"
+    },
+    {
+      "id": 20,
+      "raceId": "t100-spain",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/spain-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results"
+    },
+    {
+      "id": 21,
+      "raceId": "t100-san-francisco",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/san-francisco-t100/2026/results"
+    },
+    {
+      "id": 22,
+      "raceId": "t100-vancouver",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/vancouver-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/vancouver-t100/2026/results"
+    },
+    {
+      "id": 23,
+      "raceId": "t100-french-riviera",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/french-riviera-t100/2026/results"
+    },
+    {
+      "id": 24,
+      "raceId": "t100-dubai",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/dubai-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/dubai-t100/2026/results"
+    },
+    {
+      "id": 25,
+      "raceId": "t100-saudi-arabia",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/saudi-arabia-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/saudi-arabia-t100/2026/results"
+    },
+    {
+      "id": 26,
+      "raceId": "t100-qatar",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results"
+    },
+    {
+      "id": -2700,
+      "raceId": "challenge-roth",
+      "year": 2026,
+      "url": "https://stats.protriathletes.org/race/challenge-roth/2026/results",
+      "resolverUrl": "https://stats.protriathletes.org/race/challenge-roth/2026/results"
+    }
+  ]
+}

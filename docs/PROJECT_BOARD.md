@@ -4,6 +4,30 @@
 
 Приоритеты: **P0** — критический инцидент; **P1** — ближайший приоритет; **P2** — плановая работа; **P3** — улучшение без срочности.
 
+## CAL-04F — LOCAL QUALIFICATION PASS / PUBLICATION REVIEW, 2026-11-28
+
+Stable pre-CAL fixture87 historical rows,8/8 URL checks in dirty/staged/clean disposable states;168 targeted tests qualified,Production2026/Preview2027 builds and short browser smoke PASS. Preserves CAL-DATA-01/CAL-03D/E; four recovery packages hash-verified. Original PNGs/gallery excluded from publication. Local candidate qualification only: final immutable package requires a separately approved committed SHA. No candidate commit or publication. [Qualification report](audits/cal04f-stable-baseline-and-consolidated-candidate.md).
+
+## CAL-03D — INTEGRATED (LOCAL) / COMPOSITIONS ACCEPTED VIA CAL-03E, 2026-11-28
+
+21 owner-approved illustrative PNGs +63 WebP variants integrated;4 reuse mappings retained;25/25 coverage,zero neutral fallbacks. Integrity/mapping/Showcase tests and one build PASS;400 responsive renders (with48 corrected Chrome carousel captures),25 navigation checks,zero runtime errors. Gallery and per-race crop/branding/performance concerns are recorded in the audit. Owner composition acceptance recorded by CAL-03E below; device/loading QA remains pending. [Integration audit](audits/cal03d-artwork-integration.md). No publication/deployment; CAL-DATA-01 corrections preserved.
+
+## CAL-03E — owner composition acceptance · 2026-11-28
+
+Owner reviewed the CAL-03D gallery and **accepts current rendered compositions for all25 races for Preview preparation**:21 new illustrations +4 reuse mappings. No regeneration/redesign required. Preserve all three Kona alternatives (`kona-bike-lava`, `kona-swim-start`, `kona-finish-alii`). This supersedes earlier pending-composition statements; historical observations and approval snapshots are retained, not erased.
+
+Accepted visual exceptions: partial athlete/equipment/wheel/landmark/architecture cropping; subject overlap with existing gradients; portrait/landscape/wide differences; generated decorative branding. Pennsylvania retains its illustrative clock and bib: neither is actual race-result evidence. Texas's511,976-byte largest WebP is an **accepted provisional performance exception**, subject to Preview loading checks. Generated scenes remain illustrative, not documentary evidence.
+
+Still **PENDING**, not PASS: physical iPhone Safari and Telegram Mini App; DPR2–3 visual quality; increased text size; real-device landscape; Preview image loading/performance; remaining Kona alternatives on-device. Text readability, controls, image integrity, distortion and loading requirements are unchanged.
+
+GO for the next consolidated candidate preparation from the artwork-acceptance perspective. No publication/deployment authorization; immutable package qualification remains blocked separately by CAL-04F.
+
+[Acceptance record](design/2027-artwork-acceptance.json) · [Audit and CAL-04F root cause](audits/cal03d-artwork-integration.md#cal-04f--separate-test-baseline-blocker).
+
+## CAL-DATA-01 — DONE (LOCAL) / OWNER REVIEW, 2026-11-28
+
+Official IRONMAN schedule:16 editions2027, approved dates/geography/designations; Tours June6, Mont-Tremblant June20. Duplicate official HTML table still lists June21: owner-approved June20 retained explicitly. No T100/Roth/history/IDs/artwork/profile changes. [Source audit](audits/cal-data01-ironman-2027.md). 31/31 focused tests PASS; one Preview2027 build/typecheck, targeted lint/diff PASS;1170 athletes/4633 results unchanged. Separate source qualification/publication/deployment required; CAL-04F regression-baseline blocker remains outside this task. No package modification.
+
 ## SEASON-2027 — Preparation & Release Pipeline
 
 Актуальный локальный checkpoint: 2026-11-21. Не означает публикацию или Production readiness.

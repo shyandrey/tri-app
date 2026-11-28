@@ -31,16 +31,17 @@ test('Calendar defaults to same primary as Home; explicit historical selection r
 test('all 25 edition titles, dates, series, distances and gender match approved master',()=>{
  data.calendar2027Views.forEach((r,i)=>{const m=master.races[i];assert.equal(r.name,m.name);assert.equal(r.series,m.series);assert.equal(r.distance,m.distance);assert.equal(r.dateISO,m.dateStart);assert.equal(r.dateEndISO,m.dateEnd);assert.equal(r.gender,m.gender==='TBD'?'UNKNOWN':'WPRO+MPRO')})
 })
-test('neutral 2027 continental names, historical titles unchanged',()=>{
- for(const [id,name] of [['ironman-texas','IRONMAN Texas'],['ironman-70-3-pennsylvania','IRONMAN 70.3 Pennsylvania'],['ironman-frankfurt','IRONMAN Frankfurt']]){
-  const r=data.calendar2027Views.find(r=>r.raceId===id);assert.equal(r.name,name);assert.equal(r.designation,'regular')
-  assert.match(data.allRaceEditionViews.find(r=>r.raceId===id&&r.year===2026).name,/Championship/)
+test('verified 2027 championships and regular Pennsylvania; historical titles unchanged',()=>{
+ for(const [id,designation] of [['ironman-70-3-muscat','continental_championship'],['ironman-texas','continental_championship'],['ironman-70-3-pennsylvania','regular'],['ironman-frankfurt','continental_championship']]){
+  const r=data.calendar2027Views.find(r=>r.raceId===id);assert.equal(r.name,master.races.find(m=>m.key===id).name);assert.equal(r.designation,designation)
+  if(id!=='ironman-70-3-muscat')assert.match(data.allRaceEditionViews.find(r=>r.raceId===id&&r.year===2026).name,/Championship/)
  }
  assert.equal(classification.getRaceDesignation(data.calendar2027Views.find(r=>r.raceId==='t100-qatar')),'series_final')
 })
-test('edition artwork never leaks Nice into Chattanooga or unapproved 2027; neutral fallback',()=>{
+test('edition artwork covers2027, never leaks Nice into Chattanooga; unknown fallback',()=>{
  const nice=data.allRaceEditionViews.find(r=>r.editionId==='ironman-70-3-world-championship-2026-men')
  assert.ok(images.showcaseImageKeys(nice).every(k=>k.startsWith('nice-')));assert.ok(images.pickShowcaseImage(nice))
- for(const r of data.calendar2027Views.filter(r=>!['ironman-world-championship','t100-french-riviera','t100-saudi-arabia','t100-qatar'].includes(r.raceId))){assert.deepEqual(images.showcaseImageKeys(r),[]);assert.equal(images.pickShowcaseImage(r),undefined)}
+ for(const r of data.calendar2027Views)assert.ok(images.pickShowcaseImage(r),r.editionId)
+ assert.ok(images.showcaseImageKeys(data.calendar2027Views.find(r=>r.raceId==='ironman-70-3-world-championship')).every(k=>!k.startsWith('nice-')))
  assert.deepEqual(images.showcaseImageKeys({raceId:nice.raceId,editionId:'unknown'}),[])
 })

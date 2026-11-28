@@ -6,7 +6,7 @@ import {createServer} from 'vite'
 import {assertBrowserPortFree,waitForBrowserTarget,stopBrowser} from './preview-browser-readiness.mjs'
 const out=process.env.TRI_CAL02_EVIDENCE??'/private/tmp/300w-cal02-browser'
 await fs.mkdir(out,{recursive:true})
-const server=await createServer({server:{host:'127.0.0.1',port:5198,strictPort:true},logLevel:'silent'});await server.listen()
+const server=await createServer({mode:'season2027-preview',server:{host:'127.0.0.1',port:5198,strictPort:true},logLevel:'silent'});await server.listen()
 let browser,socket;const errors=[],startup={observations:[],stderr:'',exit:null}
 try{
  await assertBrowserPortFree()

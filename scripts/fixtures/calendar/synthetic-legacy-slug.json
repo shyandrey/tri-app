@@ -1,0 +1,8 @@
+{
+  "provenance": "Synthetic test scenario only; not verified 2027 race evidence. Historical lookup independently pinned by historical-pto-2024-2026.json.",
+  "raceId": "t100-spain",
+  "historicalYear": 2026,
+  "historicalUrl": "https://stats.protriathletes.org/race/spain-t100/2026/results",
+  "futureYear": 2027,
+  "unverifiedUrl": "https://stats.protriathletes.org/race/synthetic-unverified/2027/results"
+}

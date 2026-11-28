@@ -33,3 +33,6 @@ dist-ssr
 !.dev.vars.example
 .env*
 !.env.example
+
+# CAL-04F: owner originals remain local/private; only optimized variants are published.
+/src/assets/showcase/2027/

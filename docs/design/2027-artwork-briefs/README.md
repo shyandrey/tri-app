@@ -44,3 +44,21 @@ Report the failing race/revision, source and final crop paths, critical boxes, v
 For all10 NEW and any future Showcase preparation, follow the original checklist in full. Approval binds exact source/optimized files, revision/hashes and **final rendered previews with UI**, not the master. Record portrait/landscape/tablet, both themes, actual insets/DPR, longest text and physical iPhone Safari/Telegram results. The earlier B2 smoke at390/1024 was functional qualification of existing artwork/fallbacks, **not acceptance of NEW artwork or the full design matrix**. Challenge Roth includes both Home and Card crops. Unknown rights, references, anatomy or failed crops block artwork acceptance; no fictitious PASS.
 
 No image generation/download, new artwork standard, runtime architecture change, build, Git publication or deployment in this addendum. Neutral fallback remains until approved delivery/integration.
+
+
+## CAL-03D delivery update — 2026-11-28
+
+The historical inventory above is preserved. Current local delivery: **21 NEW GENERATED / ARTISTICALLY APPROVED +4 REUSE APPROVED**, all25 mapped;zero neutral fallbacks. This replaces the old15 USE/10 NEW sourcing classification for delivery reporting. Original artwork approval does not approve final UI crops. All25 await owner rendered-crop review; wide-crop/overlay, generated branding and Pennsylvania race-clock concerns remain. See [integration inventory and gallery instructions](../../audits/cal03d-artwork-integration.md). No publication/deployment or artistic edits.
+
+
+## CAL-03E — owner composition acceptance · 2026-11-28
+
+Owner reviewed the CAL-03D gallery and **accepts current rendered compositions for all25 races for Preview preparation**:21 new illustrations +4 reuse mappings. No regeneration/redesign required. Preserve all three Kona alternatives (`kona-bike-lava`, `kona-swim-start`, `kona-finish-alii`). This supersedes earlier pending-composition statements; historical observations and approval snapshots are retained, not erased.
+
+Accepted visual exceptions: partial athlete/equipment/wheel/landmark/architecture cropping; subject overlap with existing gradients; portrait/landscape/wide differences; generated decorative branding. Pennsylvania retains its illustrative clock and bib: neither is actual race-result evidence. Texas's511,976-byte largest WebP is an **accepted provisional performance exception**, subject to Preview loading checks. Generated scenes remain illustrative, not documentary evidence.
+
+Still **PENDING**, not PASS: physical iPhone Safari and Telegram Mini App; DPR2–3 visual quality; increased text size; real-device landscape; Preview image loading/performance; remaining Kona alternatives on-device. Text readability, controls, image integrity, distortion and loading requirements are unchanged.
+
+GO for the next consolidated candidate preparation from the artwork-acceptance perspective. No publication/deployment authorization; immutable package qualification remains blocked separately by CAL-04F.
+
+[Current approval record](../2027-artwork-acceptance.json). Earlier inventory classifications and pending entries are historical.

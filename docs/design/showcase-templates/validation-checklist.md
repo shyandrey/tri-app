@@ -19,11 +19,11 @@ Use with the [technical specification](../../ds02-showcase-technical-templates.m
 
 ## Owner visual checks (cannot be certified by file metadata)
 
-- [ ] Entire required anatomy and bicycle wheels remain visible at every intended crop; no false sense of safety from a single yellow marker in the schematic.
-- [ ] Series/race logos are readable; no crop through lettering; no conflict with Back or open button.
-- [ ] Landmarks/geography survive cropping and are consistent with references.
+- [ ] Review athlete anatomy and bicycle wheels in final crops. Complete visibility is recommended, not an unconditional rejection rule; record owner-approved partial cropping instead of silently treating it as a defect. A schematic marker does not establish approval.
+- [ ] Review logos/lettering and document owner-accepted decorative-branding cropping; no conflict with Back or open controls. UI text readability remains mandatory.
+- [ ] Review landmark/geography visibility and reference consistency; record accepted partial cropping without treating illustrations as factual evidence.
 - [ ] Equipment, posture, race discipline, non-drafting spacing where applicable, transitions and time-of-day lighting look plausible.
-- [ ] Home text is readable over gradients; important subjects avoid longest localized overlay blocks and rounded corners.
+- [ ] Home text stays readable over gradients; review subject overlap with overlays/rounded corners and record owner-approved composition exceptions.
 - [ ] Optimized WebP retains acceptable texture, lettering, skin/equipment detail and gradients at intended DPR.
 - [ ] No unexpected crop, blank adjacent frame or unacceptable softness on orientation/series change.
 - [ ] Physical iPhone Safari and Telegram Mini App review recorded, including device/insets and result. Emulation is not equivalent.
@@ -34,3 +34,16 @@ Use with the [technical specification](../../ds02-showcase-technical-templates.m
 - [ ] Delivery form complete; rights/reference provenance recorded; generated artwork identified as illustrative.
 - [ ] If ratio/crop/identity/reference/artwork differs, STOP and report; no silent artistic cropping, regeneration, substitution or UI changes.
 - [ ] Integration, Preview and Production authorized separately. Preserve rollback originals and archive; raw evidence not uploaded without authorization.
+
+
+## CAL-03E — owner composition acceptance · 2026-11-28
+
+Owner reviewed the CAL-03D gallery and **accepts current rendered compositions for all25 races for Preview preparation**:21 new illustrations +4 reuse mappings. No regeneration/redesign required. Preserve all three Kona alternatives (`kona-bike-lava`, `kona-swim-start`, `kona-finish-alii`). This supersedes earlier pending-composition statements; historical observations and approval snapshots are retained, not erased.
+
+Accepted visual exceptions: partial athlete/equipment/wheel/landmark/architecture cropping; subject overlap with existing gradients; portrait/landscape/wide differences; generated decorative branding. Pennsylvania retains its illustrative clock and bib: neither is actual race-result evidence. Texas's511,976-byte largest WebP is an **accepted provisional performance exception**, subject to Preview loading checks. Generated scenes remain illustrative, not documentary evidence.
+
+Still **PENDING**, not PASS: physical iPhone Safari and Telegram Mini App; DPR2–3 visual quality; increased text size; real-device landscape; Preview image loading/performance; remaining Kona alternatives on-device. Text readability, controls, image integrity, distortion and loading requirements are unchanged.
+
+GO for the next consolidated candidate preparation from the artwork-acceptance perspective. No publication/deployment authorization; immutable package qualification remains blocked separately by CAL-04F.
+
+[Collection acceptance record](../2027-artwork-acceptance.json). Do not tick pending device/performance checks on the strength of this composition decision.

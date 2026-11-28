@@ -97,3 +97,8 @@ Initial mapping stopped at 17 reused / 6 new / 2 unresolved (Spain and Chattanoo
 - `src/utils/raceDate.ts`
 - `src/utils/raceGender.ts`
 - `src/utils/raceLocation.ts`
+
+
+## CAL-DATA-01 source correction — 2026-11-28 (LOCAL)
+
+Historical tables above are preserved. [Official schedule audit](cal-data01-ironman-2027.md) supersedes IRONMAN2027 working fields: Tours June7→6; Mont-Tremblant June21→20; all16 explicit edition venues; Muscat/Texas/Frankfurt regional designations confirmed, Pennsylvania regular. Dedicated primary schedule matches owner table. Duplicate HTML still says June21 for Mont-Tremblant: external inconsistency remains, owner-approved runtime date June20 is explicit. Schedule URL is not an individual event or Stats PTO verification. T100/Roth and historical data unchanged. No publication/deployment.
