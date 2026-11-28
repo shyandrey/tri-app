@@ -1,0 +1,880 @@
+{
+  "encoder": {
+    "sharp": "0.35.4",
+    "webp": "1.6.0",
+    "settings": {
+      "widths": [
+        640,
+        1280,
+        1672
+      ],
+      "withoutEnlargement": true,
+      "quality": 88,
+      "alphaQuality": 100,
+      "effort": 4
+    }
+  },
+  "assets": [
+    {
+      "editionId": "ironman-70-3-muscat-2027",
+      "path": "originals/ironman-70-3-muscat-2027.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2281928,
+      "sha256": "a7457bc33e575f7634947bafb9bccf4ae545cece9df50d30d2a40a9c483bce52",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-muscat-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-muscat-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-muscat-2027-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 166784,
+          "format": "webp",
+          "sha256": "1966a9be7eb2881d1ad06876bf3279d45f4f82add1aa39d0b5b76e2293818905"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-muscat-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-muscat-2027-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 233236,
+          "format": "webp",
+          "sha256": "e34c2ab0fa03de6a46c03071cc592b581da287cc16ec1d5bc9ba4082cc36edcc"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-muscat-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-muscat-2027-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 61142,
+          "format": "webp",
+          "sha256": "02be8c038d35f1c3f625083026905c5104dbf9cc6438fc194d19773f8a403563"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-new-zealand-2027",
+      "path": "originals/ironman-new-zealand-2027.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2413224,
+      "sha256": "823da706b438e0c6b71d66af2462c4a4e73b9bd435a53afd90180203bcc3e80a",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-new-zealand-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-new-zealand-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-new-zealand-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 191562,
+          "format": "webp",
+          "sha256": "ec90c73e08eb09bdb9e8ea3215d0a63680631ff32fbf53dd0be9acca6ba33163"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-new-zealand-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-new-zealand-2027-1672.webp",
+          "width": 1671,
+          "height": 941,
+          "bytes": 266348,
+          "format": "webp",
+          "sha256": "cd90633c620156ff38a84d155c874d130b653ddf52aceb932cb8be2e2eea2309"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-new-zealand-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-new-zealand-2027-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 66028,
+          "format": "webp",
+          "sha256": "ff359868f96a56f9bde00eaee776ba2438a4cee600638071b05f1d2b0a41d2c5"
+        }
+      ]
+    },
+    {
+      "editionId": "t100-gold-coast-2027",
+      "path": "originals/t100-gold-coast-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2517510,
+      "sha256": "cc7ef47e4adacf422741c2521003938ff5ae3307df2daa8c9baa542215b62892",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/t100-gold-coast-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/t100-gold-coast-2027.png",
+          "file": "src/assets/optimized/showcase/t100-gold-coast-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 209312,
+          "format": "webp",
+          "sha256": "07bd167db8276152e8b293f0136b313ecdc6caadbc48b862720fc3ccd609f7f2"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-gold-coast-2027.png",
+          "file": "src/assets/optimized/showcase/t100-gold-coast-2027-1672.webp",
+          "width": 1670,
+          "height": 941,
+          "bytes": 287172,
+          "format": "webp",
+          "sha256": "8052f80fc8a60faf723f87f0bf0ae6a187d151f9297b6ee667f641a739d91117"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-gold-coast-2027.png",
+          "file": "src/assets/optimized/showcase/t100-gold-coast-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 77392,
+          "format": "webp",
+          "sha256": "5a63a5579c9e6fc2267c6db4dfbbe655d7138da135d44b159cd2771839abe404"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-geelong-2027",
+      "path": "originals/ironman-70-3-geelong-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2614016,
+      "sha256": "4308652c82892d954f2739b0d2bc023a109c49bed37763117000716cbb94a743",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-geelong-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-geelong-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-geelong-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 239666,
+          "format": "webp",
+          "sha256": "aa1ba6d840268e2b21a711cc9741d63b891b53913c03c0fb864d9d413174b9a5"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-geelong-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-geelong-2027-1672.webp",
+          "width": 1670,
+          "height": 941,
+          "bytes": 346442,
+          "format": "webp",
+          "sha256": "5c04c3d084ce9ee288e6834e91c94f4dd8987f33b934aa175e95fda11e93ee92"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-geelong-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-geelong-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 83896,
+          "format": "webp",
+          "sha256": "5a3fbc2d14b041b3f65a6674ddd4d761c182ef3c48cbd8aa3668a9123cfd5e86"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-oceanside-2027",
+      "path": "originals/ironman-70-3-oceanside-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2486145,
+      "sha256": "384fb2c5ee8c47cc04979375cb54613c048a7c9cca2be153cfd73111e7776cae",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-oceanside-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-oceanside-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-oceanside-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 195770,
+          "format": "webp",
+          "sha256": "fc5a7ce971d48e801c922db254d1ad5f494d9f4785cd04547ce62a655cc63081"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-oceanside-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-oceanside-2027-1672.webp",
+          "width": 1670,
+          "height": 941,
+          "bytes": 282788,
+          "format": "webp",
+          "sha256": "6cd46b16a848c0fec429be923beeb65b47d60f064bcfb91b679ae4f213014fd5"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-oceanside-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-oceanside-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 72760,
+          "format": "webp",
+          "sha256": "21fc44b41060059dec8e78d6e320a1341ac21b6a8dc2c10376c5c2ae9741574c"
+        }
+      ]
+    },
+    {
+      "editionId": "t100-singapore-2027",
+      "path": "originals/t100-singapore-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2409098,
+      "sha256": "6d3c48127dd2b2981be1fe9e4ef3cfa198bdca4d5d260c34d8f6b771f41f6fa8",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/t100-singapore-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/t100-singapore-2027.png",
+          "file": "src/assets/optimized/showcase/t100-singapore-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 200572,
+          "format": "webp",
+          "sha256": "5aeebe7941d8b266ee07eac3afa47ed37be7408395fc1681862fed15a01e49e3"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-singapore-2027.png",
+          "file": "src/assets/optimized/showcase/t100-singapore-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 280908,
+          "format": "webp",
+          "sha256": "f3dcc6e9c859830305528190de3c8333afbb5dc8554158098721797b71525cd0"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-singapore-2027.png",
+          "file": "src/assets/optimized/showcase/t100-singapore-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 75614,
+          "format": "webp",
+          "sha256": "1704c605d9b86071f1d6751d5683d66e05bf49dc198ba6fdca94c919b4fb7003"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-valencia-2027",
+      "path": "originals/ironman-70-3-valencia-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2422442,
+      "sha256": "01f870ac8889569f27a8caa8c33588f7904c7e9aa84f74425249dea41eb943d0",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-valencia-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-valencia-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-valencia-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 178082,
+          "format": "webp",
+          "sha256": "448f40df76f6cbe5a252287af75224956c3d2d1099f5acf17d72dfe7a9b50dd7"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-valencia-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-valencia-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 251190,
+          "format": "webp",
+          "sha256": "0c7213a6740ac1914ffe0d95d666939fee42dd7a8cbb918329e80aef0321e970"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-valencia-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-valencia-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 66052,
+          "format": "webp",
+          "sha256": "0bad931f2049626d5c084390fb3e2c186dd45ea7dc35996a5dfce10dac48156f"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-texas-2027",
+      "path": "originals/ironman-texas-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 3229696,
+      "sha256": "a9a06b1f4e8c2837e191cee0bf4a8b0a12556f1b1e4b0269532a1b4c6c2dddaa",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-texas-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-texas-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-texas-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 353106,
+          "format": "webp",
+          "sha256": "18ad86d75780ec5ef659379039674bea7de6629eddb98cefd2986ae5acc3c2c8"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-texas-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-texas-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 511976,
+          "format": "webp",
+          "sha256": "3abe47b4f5443d6de3234d3afb636a82b7b80d799ac13060679f4c0b35766dd1"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-texas-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-texas-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 113184,
+          "format": "webp",
+          "sha256": "7ead6be952caf0ea0d2abcf2292c885e98d3597bab9d2c8c5dd98955ed9adce5"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-lanzarote-2027",
+      "path": "originals/ironman-lanzarote-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2662562,
+      "sha256": "320a54e1f9d39c7842d832fa469a35de333db0a9be36b28cfc1eab6548a3e551",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-lanzarote-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-lanzarote-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-lanzarote-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 234362,
+          "format": "webp",
+          "sha256": "be7e9fb283f25be8a2a3708e9028b9f688e2b04942ba29c1f0b9f03b1905a082"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-lanzarote-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-lanzarote-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 329514,
+          "format": "webp",
+          "sha256": "3d72961e99b46e95342d2e64d19744dd7f693c178bd78dc218ee4062346a6736"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-lanzarote-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-lanzarote-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 83442,
+          "format": "webp",
+          "sha256": "f5d7157393e96d5a0efcd1875bbc699b4a45ee88198d151c7414cd5d0830b63b"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-pennsylvania-2027",
+      "path": "originals/ironman-70-3-pennsylvania-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2552056,
+      "sha256": "e815b0916e93aad5fe81eafcee2ffd04dc6aaaced2891bca8a6ed5c9bf791e02",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-pennsylvania-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-pennsylvania-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-pennsylvania-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 228022,
+          "format": "webp",
+          "sha256": "70982a65ee5027af03397633886c529940531fbea737e8ffd3fc84f0b4faf835"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-pennsylvania-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-pennsylvania-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 324020,
+          "format": "webp",
+          "sha256": "c7fea592bf78a1eab1000f03e7cd145e8733b4f8c588250e8f80741f0b2a8840"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-pennsylvania-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-pennsylvania-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 85260,
+          "format": "webp",
+          "sha256": "a62db111bbcd2cb5d951d833e00e375b47ad4e0d042c94d85570dd528df74292"
+        }
+      ]
+    },
+    {
+      "editionId": "t100-san-francisco-2027",
+      "path": "originals/t100-san-francisco-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2345574,
+      "sha256": "3db07ab74de65cc0ea84507ce5600b27210e36834636443fba67b14b740b5f06",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/t100-san-francisco-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/t100-san-francisco-2027.png",
+          "file": "src/assets/optimized/showcase/t100-san-francisco-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 159294,
+          "format": "webp",
+          "sha256": "a4c8170b580c05a3eeecce49f1d608c670e37db9b6d984b240532a60da011118"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-san-francisco-2027.png",
+          "file": "src/assets/optimized/showcase/t100-san-francisco-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 226102,
+          "format": "webp",
+          "sha256": "75ed15a48ff31d3d2870d948b8de29fe5dfbdfb2249bb8fe3e23b9e3958751d4"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-san-francisco-2027.png",
+          "file": "src/assets/optimized/showcase/t100-san-francisco-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 58828,
+          "format": "webp",
+          "sha256": "93166fd0562ebabcc04fb41f2e1cb34df5f2fd982765a6e4ad65331e0ad6ba0f"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-tours-metropole-2027",
+      "path": "originals/ironman-70-3-tours-metropole-2027.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2663026,
+      "sha256": "a9e778c590dea066cbbf4eb55361ea1250ebb075df82ebe0275942fddbc276b4",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-tours-metropole-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-tours-metropole-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-tours-metropole-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 252514,
+          "format": "webp",
+          "sha256": "624305dca669fbbf8a690accaaff99676275270b31bebe2ec21c3e9eb520fdae"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-tours-metropole-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-tours-metropole-2027-1672.webp",
+          "width": 1671,
+          "height": 941,
+          "bytes": 357568,
+          "format": "webp",
+          "sha256": "bc549623c0496fe384a4963fec4d2228df6849b297670ff5d5ef19b82301f5db"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-tours-metropole-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-tours-metropole-2027-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 90356,
+          "format": "webp",
+          "sha256": "e4634aa93bc816a1dc48e3ec7e09022adccbfbe5c6061a09d25d6da79410c973"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-mont-tremblant-2027",
+      "path": "originals/ironman-70-3-mont-tremblant-2027.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2681229,
+      "sha256": "bf4b1c97bb817c1011206185aa774ea0bb4aa538163e8ab1b1bb11ebb650d31d",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-mont-tremblant-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-mont-tremblant-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-mont-tremblant-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 251172,
+          "format": "webp",
+          "sha256": "4d90baf81a38a660ca811f7066b728fa3554754efb9dc24b999dfae8dddf4455"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-mont-tremblant-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-mont-tremblant-2027-1672.webp",
+          "width": 1671,
+          "height": 941,
+          "bytes": 354778,
+          "format": "webp",
+          "sha256": "810a6794a07b3440da8dfee81d8bdb7c81dc0ae54d0c89b6576cd5c281754ecd"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-mont-tremblant-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-mont-tremblant-2027-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 89724,
+          "format": "webp",
+          "sha256": "fad92a66857056e0136ba6fa76efc844f05572bbd96da8f175308b49f6cb096e"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-frankfurt-2027",
+      "path": "originals/ironman-frankfurt-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2533231,
+      "sha256": "7945d8b3e8a36e20f915924d05eefec9f1a58d529d120c9b2159a1358d1ae8af",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-frankfurt-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-frankfurt-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-frankfurt-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 231712,
+          "format": "webp",
+          "sha256": "952ef2bdca0b446f26695cbb8a043ebb765bfd60261b6ced1b6aa8fb2c394432"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-frankfurt-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-frankfurt-2027-1672.webp",
+          "width": 1670,
+          "height": 941,
+          "bytes": 328836,
+          "format": "webp",
+          "sha256": "7d1f573ff8de7b4059481caeda79ff024289bfe4df223cab9338327ac5562c7e"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-frankfurt-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-frankfurt-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 83678,
+          "format": "webp",
+          "sha256": "74ed8c2dd280feab9a886aec2a87f54d5e585a324920fd171d7e49755bfa60cd"
+        }
+      ]
+    },
+    {
+      "editionId": "challenge-roth-2027",
+      "path": "originals/challenge-roth-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2978585,
+      "sha256": "a259250ba40e75f05241a7380e669df8a37c2ee263ddd05c131c3cde8e530387",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/challenge-roth-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/challenge-roth-2027.png",
+          "file": "src/assets/optimized/showcase/challenge-roth-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 291132,
+          "format": "webp",
+          "sha256": "1ddd813c6d82ace9919c082905c74e7ade3a5fdb0d997c44abdba1d6cbab398b"
+        },
+        {
+          "source": "src/assets/showcase/2027/challenge-roth-2027.png",
+          "file": "src/assets/optimized/showcase/challenge-roth-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 409206,
+          "format": "webp",
+          "sha256": "4344e47da74b7b2030e955d813e5bfc6c6d2cbe3ee1b66ca4b7477dcb8daddb7"
+        },
+        {
+          "source": "src/assets/showcase/2027/challenge-roth-2027.png",
+          "file": "src/assets/optimized/showcase/challenge-roth-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 104500,
+          "format": "webp",
+          "sha256": "8dea59f41bfa3ba7e7a408dd7e6ee83d749df389a1aa04e64cd47e2ccaae119a"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-jonkoping-2027",
+      "path": "originals/ironman-70-3-jonkoping-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2379427,
+      "sha256": "03080d86efaea5601232f92e61175ea03b2445a9f9e2f5731425f122e43cdbf4",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-jonkoping-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-jonkoping-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-jonkoping-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 201052,
+          "format": "webp",
+          "sha256": "5e6572fd24cb734709dc8ff310552b8283ad2a67e41657b5d5ebfa716231caa9"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-jonkoping-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-jonkoping-2027-1672.webp",
+          "width": 1670,
+          "height": 941,
+          "bytes": 272126,
+          "format": "webp",
+          "sha256": "fdda72cf778e763cab1045890bb4bf9255d30a8251c8e3cdae964ce334693ab0"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-jonkoping-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-jonkoping-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 77130,
+          "format": "webp",
+          "sha256": "952b2918cb6063658b082c456b4e58934b92df7b5565b0f57c8fc46ac483e083"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-lake-placid-2027",
+      "path": "originals/ironman-lake-placid-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2510209,
+      "sha256": "8d2f30c6129ee0fad4ab1dc106b1a6a2690ea48a10b30d9322a77e024ff3dc41",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-lake-placid-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-lake-placid-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-lake-placid-2027-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 225848,
+          "format": "webp",
+          "sha256": "aa90f6adb42e048ddef23bf78eaf65aa2ed882351ac9fa7fcbb4851a7b8284a5"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-lake-placid-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-lake-placid-2027-1672.webp",
+          "width": 1670,
+          "height": 941,
+          "bytes": 309438,
+          "format": "webp",
+          "sha256": "1b83484a8088d04427ca0e0e154c4585caac7ce1504f7cf7c2304b68179898e8"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-lake-placid-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-lake-placid-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 83674,
+          "format": "webp",
+          "sha256": "d94e689187df0db8a1d695a08b00daceb68835c49f3651a756342ac5974799a1"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-leipzig-2027",
+      "path": "originals/ironman-70-3-leipzig-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2757081,
+      "sha256": "a9e86089e1e37282f082a4aec9f4e7595844bde7e4ed1cf8d0f78ac8615b4094",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-leipzig-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-leipzig-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-leipzig-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 259044,
+          "format": "webp",
+          "sha256": "fffb3386210429ebca3ab24d498d9c05e26af1d0d804c764bcab30cad099bb75"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-leipzig-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-leipzig-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 370292,
+          "format": "webp",
+          "sha256": "65623a9e1a1131bff4bb64da935bd5c5f2eec0277fd630072c3a7df17d014c2a"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-leipzig-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-leipzig-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 88706,
+          "format": "webp",
+          "sha256": "31f68bcf41356c9b8151dab2ce0f2abe8ee26ab7fb1e77971ae81f1229611a7e"
+        }
+      ]
+    },
+    {
+      "editionId": "t100-vancouver-2027",
+      "path": "originals/t100-vancouver-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2884056,
+      "sha256": "84663116325bf13fb9fd882dd3e9b1c68cd52b3900cfced8785223d665e5e974",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/t100-vancouver-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/t100-vancouver-2027.png",
+          "file": "src/assets/optimized/showcase/t100-vancouver-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 291054,
+          "format": "webp",
+          "sha256": "b669a94a18206a6d1b56cd0d8df8ca952feb8ea787dabd364e249182ecf04508"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-vancouver-2027.png",
+          "file": "src/assets/optimized/showcase/t100-vancouver-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 416468,
+          "format": "webp",
+          "sha256": "2ae8498c51538c8e5f247e692b71ac769db12383e7f05e8debe54f8ea64db6fd"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-vancouver-2027.png",
+          "file": "src/assets/optimized/showcase/t100-vancouver-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 96776,
+          "format": "webp",
+          "sha256": "cc1e6ec23251ae12f9043172e4a0349f4c768105c6c4b2699310120d7cdc6487"
+        }
+      ]
+    },
+    {
+      "editionId": "ironman-70-3-world-championship-2027",
+      "path": "originals/ironman-70-3-world-championship-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2576587,
+      "sha256": "e5b94e49ce7113c916335468afa03a91eedc9e6f1819c90d1fe9aeb3a9d38883",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/ironman-70-3-world-championship-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-world-championship-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-world-championship-2027-1280.webp",
+          "width": 1280,
+          "height": 722,
+          "bytes": 255172,
+          "format": "webp",
+          "sha256": "5d3b6784b24d25e995fd8b737560b5b758c72bd3623b335e800609330f01d4a1"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-world-championship-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-world-championship-2027-1672.webp",
+          "width": 1670,
+          "height": 942,
+          "bytes": 359126,
+          "format": "webp",
+          "sha256": "f2b8ae65f4b589398bc31474ce4d8abf5453727b503d9b7ca8ef64ae3c497eae"
+        },
+        {
+          "source": "src/assets/showcase/2027/ironman-70-3-world-championship-2027.png",
+          "file": "src/assets/optimized/showcase/ironman-70-3-world-championship-2027-640.webp",
+          "width": 640,
+          "height": 361,
+          "bytes": 92400,
+          "format": "webp",
+          "sha256": "903a6701037a00beebc5e98b94c7d3dc2faba6de6788c92fe623611453ee9cd4"
+        }
+      ]
+    },
+    {
+      "editionId": "t100-spain-2027",
+      "path": "originals/t100-spain-2027.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2674538,
+      "sha256": "a1156ce2f09023429ed3233eb9fd45dca227602b559aa8723d66173700fafaa9",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending",
+      "source": "src/assets/showcase/2027/t100-spain-2027.png",
+      "optimized": [
+        {
+          "source": "src/assets/showcase/2027/t100-spain-2027.png",
+          "file": "src/assets/optimized/showcase/t100-spain-2027-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 251438,
+          "format": "webp",
+          "sha256": "9b721294653b354bdc182bf2d443c3068d80a6588f8e65792ff056f280acd972"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-spain-2027.png",
+          "file": "src/assets/optimized/showcase/t100-spain-2027-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 354666,
+          "format": "webp",
+          "sha256": "4ededcaf12896258471102ec9982e4036cc83ba33dd78fe6b4a67639885f9a0b"
+        },
+        {
+          "source": "src/assets/showcase/2027/t100-spain-2027.png",
+          "file": "src/assets/optimized/showcase/t100-spain-2027-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 93146,
+          "format": "webp",
+          "sha256": "d399ec4f39a95f56d9e53ffbcffaacf53e54575a29782fa4c62489ff0f3ad1a3"
+        }
+      ]
+    }
+  ]
+}

@@ -81,7 +81,7 @@ Start with **12 CSS px** breathing room inside the visible crop and **8 CSS px**
 
 Use the existing [SVG/PNG gallery](showcase-templates/index.html) and [acceptance checklist](showcase-templates/validation-checklist.md). Gray is source/crop loss, cyan visible crop, green candidate interior, red UI exclusions, yellow illustrative critical subject area, purple decorative bleed. Yellow is not a guarantee that a whole athlete fits. Mark actual athlete/equipment/logo/landmark bounding boxes for each scene.
 
-Validate those boxes inside every intended visible crop minus expanded UI overlays. Include Home rounded corners, longest localized titles/tags/date/location, larger text, gradients and circular action; include Rankings Back, branding and tablet exception. Include Telegram/iOS top/right/left insets and orientation changes. Preserve required anatomy, complete bicycle wheels, logos and important geography. If they cannot fit, seek a different composition before approval rather than stretching, silently clipping or moving UI.
+Validate those boxes inside every intended visible crop minus expanded UI overlays. Include Home rounded corners, longest localized titles/tags/date/location, larger text, gradients and circular action; include Rankings Back, branding and tablet exception. Include Telegram/iOS top/right/left insets and orientation changes. Full athlete anatomy, complete bicycle wheels, logos and important geography are recommended composition objectives, not unconditional rejection criteria. Partial subject/equipment/landmark cropping or UI-gradient overlap is acceptable when the owner approves the actual rendered composition. Record exceptions; do not silently regenerate, stretch, alter UI geometry or claim device/loading QA from artistic approval.
 
 ## 7. Race identity and references
 
@@ -160,3 +160,16 @@ Use the linked [detailed checklist](showcase-templates/validation-checklist.md):
 Mechanical checks cannot certify anatomy, rights, geography or visual quality. Safari and Telegram physical-device review must record device/result separately from emulation. Passing tests never substitutes for owner visual approval.
 
 Open per-delivery decisions: actual references/rights, critical subject boxes, DPR/quality tradeoff, export sizes, budget exceptions, archive/backup location and device matrix. Home multi-composition implementation remains a separate future development task. This consolidated document and both handoff/brief templates are owner-approved under DS-02C (2026-10-25); individual future artwork still requires its own approval. No code, mapping, artwork or infrastructure change is part of DS-02B.
+
+
+## CAL-03E — owner composition acceptance · 2026-11-28
+
+Owner reviewed the CAL-03D gallery and **accepts current rendered compositions for all25 races for Preview preparation**:21 new illustrations +4 reuse mappings. No regeneration/redesign required. Preserve all three Kona alternatives (`kona-bike-lava`, `kona-swim-start`, `kona-finish-alii`). This supersedes earlier pending-composition statements; historical observations and approval snapshots are retained, not erased.
+
+Accepted visual exceptions: partial athlete/equipment/wheel/landmark/architecture cropping; subject overlap with existing gradients; portrait/landscape/wide differences; generated decorative branding. Pennsylvania retains its illustrative clock and bib: neither is actual race-result evidence. Texas's511,976-byte largest WebP is an **accepted provisional performance exception**, subject to Preview loading checks. Generated scenes remain illustrative, not documentary evidence.
+
+Still **PENDING**, not PASS: physical iPhone Safari and Telegram Mini App; DPR2–3 visual quality; increased text size; real-device landscape; Preview image loading/performance; remaining Kona alternatives on-device. Text readability, controls, image integrity, distortion and loading requirements are unchanged.
+
+GO for the next consolidated candidate preparation from the artwork-acceptance perspective. No publication/deployment authorization; immutable package qualification remains blocked separately by CAL-04F.
+
+[Current collection acceptance record](2027-artwork-acceptance.json). This owner clarification governs composition recommendations above; technical readability, controls, integrity, non-distortion and loading requirements remain mandatory.

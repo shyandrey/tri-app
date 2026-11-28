@@ -1,0 +1,73 @@
+{
+  "task": "CAL-03E",
+  "date": "2026-11-28",
+  "authority": "Explicit owner decision in CAL-03E request after CAL-03D gallery review",
+  "scope": "Current rendered compositions for all25 races accepted for Preview preparation only; no publication/deployment authorization",
+  "coverage": 25,
+  "newIllustrations": 21,
+  "reuseMappings": 4,
+  "compositionAcceptance": "ACCEPTED",
+  "exceptions": [
+    "Partial athlete, bicycle/wheel, landmark and architecture cropping",
+    "Subject overlap with existing UI gradients",
+    "Portrait/landscape/wide composition differences",
+    "Generated decorative branding",
+    "Pennsylvania illustrative clock and bib retained; never sporting-result evidence",
+    "Texas largest variant511976 bytes: provisional performance exception subject to Preview loading checks"
+  ],
+  "pendingQA": [
+    "Physical iPhone Safari and Telegram Mini App review",
+    "DPR 2–3 visual quality",
+    "Increased text size",
+    "Real-device landscape behavior",
+    "Preview image loading/performance",
+    "Remaining Kona alternatives on-device"
+  ],
+  "preserveKonaAlternatives": [
+    "kona-bike-lava",
+    "kona-swim-start",
+    "kona-finish-alii"
+  ],
+  "evidence": [
+    {
+      "path": "docs/design/2027-artwork-delivery.json",
+      "sha256": "344ff89e08ce801bda1ec562a6854d2a17d768410a1d09ce80902369ba3dc0bd"
+    },
+    {
+      "path": "docs/design/2027-artwork-optimized.json",
+      "sha256": "857a926da183a0f3ab7c37ac1d1141d2c0d94510a83a88a12ecba3be9355e07e"
+    },
+    {
+      "path": "src/data/showcaseImages.ts",
+      "sha256": "18b5d2d742f902ccdfd67ce87c15794f157e502ddd239f7a84c2a1e4733e17d7"
+    }
+  ],
+  "editionIds": [
+    "ironman-70-3-muscat-2027",
+    "ironman-new-zealand-2027",
+    "t100-gold-coast-2027",
+    "ironman-70-3-geelong-2027",
+    "ironman-70-3-oceanside-2027",
+    "t100-singapore-2027",
+    "ironman-70-3-valencia-2027",
+    "ironman-texas-2027",
+    "ironman-lanzarote-2027",
+    "ironman-70-3-pennsylvania-2027",
+    "t100-san-francisco-2027",
+    "ironman-70-3-tours-metropole-2027",
+    "ironman-70-3-mont-tremblant-2027",
+    "ironman-frankfurt-2027",
+    "challenge-roth-2027",
+    "ironman-70-3-jonkoping-2027",
+    "ironman-lake-placid-2027",
+    "ironman-70-3-leipzig-2027",
+    "t100-vancouver-2027",
+    "ironman-70-3-world-championship-2027",
+    "t100-spain-2027",
+    "ironman-world-championship-2027",
+    "t100-french-riviera-2027",
+    "t100-saudi-arabia-2027",
+    "t100-qatar-2027"
+  ],
+  "note": "Delivery and optimized manifests retain their historical pending fields as CAL-03D snapshots; this later owner record supersedes composition-pending status only. Device and performance QA remain pending."
+}

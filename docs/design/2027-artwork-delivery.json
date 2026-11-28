@@ -1,0 +1,242 @@
+{
+  "season": 2027,
+  "assets": [
+    {
+      "editionId": "ironman-70-3-muscat-2027",
+      "path": "originals/ironman-70-3-muscat-2027.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2281928,
+      "sha256": "a7457bc33e575f7634947bafb9bccf4ae545cece9df50d30d2a40a9c483bce52",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-new-zealand-2027",
+      "path": "originals/ironman-new-zealand-2027.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2413224,
+      "sha256": "823da706b438e0c6b71d66af2462c4a4e73b9bd435a53afd90180203bcc3e80a",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "t100-gold-coast-2027",
+      "path": "originals/t100-gold-coast-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2517510,
+      "sha256": "cc7ef47e4adacf422741c2521003938ff5ae3307df2daa8c9baa542215b62892",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-geelong-2027",
+      "path": "originals/ironman-70-3-geelong-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2614016,
+      "sha256": "4308652c82892d954f2739b0d2bc023a109c49bed37763117000716cbb94a743",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-oceanside-2027",
+      "path": "originals/ironman-70-3-oceanside-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2486145,
+      "sha256": "384fb2c5ee8c47cc04979375cb54613c048a7c9cca2be153cfd73111e7776cae",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "t100-singapore-2027",
+      "path": "originals/t100-singapore-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2409098,
+      "sha256": "6d3c48127dd2b2981be1fe9e4ef3cfa198bdca4d5d260c34d8f6b771f41f6fa8",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-valencia-2027",
+      "path": "originals/ironman-70-3-valencia-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2422442,
+      "sha256": "01f870ac8889569f27a8caa8c33588f7904c7e9aa84f74425249dea41eb943d0",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-texas-2027",
+      "path": "originals/ironman-texas-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 3229696,
+      "sha256": "a9a06b1f4e8c2837e191cee0bf4a8b0a12556f1b1e4b0269532a1b4c6c2dddaa",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-lanzarote-2027",
+      "path": "originals/ironman-lanzarote-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2662562,
+      "sha256": "320a54e1f9d39c7842d832fa469a35de333db0a9be36b28cfc1eab6548a3e551",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-pennsylvania-2027",
+      "path": "originals/ironman-70-3-pennsylvania-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2552056,
+      "sha256": "e815b0916e93aad5fe81eafcee2ffd04dc6aaaced2891bca8a6ed5c9bf791e02",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "t100-san-francisco-2027",
+      "path": "originals/t100-san-francisco-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2345574,
+      "sha256": "3db07ab74de65cc0ea84507ce5600b27210e36834636443fba67b14b740b5f06",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-tours-metropole-2027",
+      "path": "originals/ironman-70-3-tours-metropole-2027.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2663026,
+      "sha256": "a9e778c590dea066cbbf4eb55361ea1250ebb075df82ebe0275942fddbc276b4",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-mont-tremblant-2027",
+      "path": "originals/ironman-70-3-mont-tremblant-2027.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2681229,
+      "sha256": "bf4b1c97bb817c1011206185aa774ea0bb4aa538163e8ab1b1bb11ebb650d31d",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-frankfurt-2027",
+      "path": "originals/ironman-frankfurt-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2533231,
+      "sha256": "7945d8b3e8a36e20f915924d05eefec9f1a58d529d120c9b2159a1358d1ae8af",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "challenge-roth-2027",
+      "path": "originals/challenge-roth-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2978585,
+      "sha256": "a259250ba40e75f05241a7380e669df8a37c2ee263ddd05c131c3cde8e530387",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-jonkoping-2027",
+      "path": "originals/ironman-70-3-jonkoping-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2379427,
+      "sha256": "03080d86efaea5601232f92e61175ea03b2445a9f9e2f5731425f122e43cdbf4",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-lake-placid-2027",
+      "path": "originals/ironman-lake-placid-2027.png",
+      "width": 1670,
+      "height": 941,
+      "bytes": 2510209,
+      "sha256": "8d2f30c6129ee0fad4ab1dc106b1a6a2690ea48a10b30d9322a77e024ff3dc41",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-leipzig-2027",
+      "path": "originals/ironman-70-3-leipzig-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2757081,
+      "sha256": "a9e86089e1e37282f082a4aec9f4e7595844bde7e4ed1cf8d0f78ac8615b4094",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "t100-vancouver-2027",
+      "path": "originals/t100-vancouver-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2884056,
+      "sha256": "84663116325bf13fb9fd882dd3e9b1c68cd52b3900cfced8785223d665e5e974",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "ironman-70-3-world-championship-2027",
+      "path": "originals/ironman-70-3-world-championship-2027.png",
+      "width": 1670,
+      "height": 942,
+      "bytes": 2576587,
+      "sha256": "e5b94e49ce7113c916335468afa03a91eedc9e6f1819c90d1fe9aeb3a9d38883",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    },
+    {
+      "editionId": "t100-spain-2027",
+      "path": "originals/t100-spain-2027.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2674538,
+      "sha256": "a1156ce2f09023429ed3233eb9fd45dca227602b559aa8723d66173700fafaa9",
+      "provenance": "AI-generated illustrative artwork; not documentary evidence",
+      "artisticApproval": "owner approved in chat",
+      "finalCropApproval": "pending"
+    }
+  ],
+  "reuseEditionIds": [
+    "ironman-world-championship-2027",
+    "t100-french-riviera-2027",
+    "t100-saudi-arabia-2027",
+    "t100-qatar-2027"
+  ]
+}

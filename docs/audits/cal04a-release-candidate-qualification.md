@@ -252,3 +252,8 @@ The current exact proposed allowlist is the55 paths in the historical CAL-04A ta
 **57 total:25 modified +32 new.** Other correction files were already allowlisted. Recheck scope and upstream compatibility before any separately authorized publication. No generated/build/evidence files belong in the commit.
 
 Remaining gaps are unchanged:25 official calendar source URLs,9 event ranges awaiting exact PRO days,9 unknown genders,8 missing cities/6 countries and inherited geography review;11 missing approved-reuse assets +10 NEW artwork. These are explicit owner-approved working-calendar/Preview limitations, not falsely verified facts. Future source review must not infer URLs solely from syntax or historical slugs. A clean committed exact revision and immutable package qualification are still required after publication approval. No results/SOF/dates/gender/IDs/ranking/version/master/artwork changes; no Git publication, deployment or infrastructure operations.
+
+
+## CAL-DATA-01 source correction — 2026-11-28 (LOCAL)
+
+Historical tables above are preserved. [Official schedule audit](cal-data01-ironman-2027.md) supersedes IRONMAN2027 working fields: Tours June7→6; Mont-Tremblant June21→20; all16 explicit edition venues; Muscat/Texas/Frankfurt regional designations confirmed, Pennsylvania regular. Dedicated primary schedule matches owner table. Duplicate HTML still says June21 for Mont-Tremblant: external inconsistency remains, owner-approved runtime date June20 is explicit. Schedule URL is not an individual event or Stats PTO verification. T100/Roth and historical data unchanged. No publication/deployment.

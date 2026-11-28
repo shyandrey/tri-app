@@ -1,7 +1,7 @@
 import master from '../../data/calendar/2027-master.json'
 import type { RaceDesignation, RaceEdition, RaceEntity } from '../types/Race'
 
-// Reviewed identity decisions. Master bytes/dates/provenance are retained unchanged.
+// Stable reviewed identities; edition facts and schedule provenance come from the master.
 const identities: Record<string, string> = {
   'gold-coast-t100': 't100-gold-coast',
   'singapore-t100': 't100-singapore',
@@ -24,10 +24,11 @@ calendar2027Entities.push({ id: 'ironman-world-championship', name: 'IRONMAN Wor
 const formatDate = (iso: string) => new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`))
 export const calendar2027Editions: RaceEdition[] = master.races.map((entry, index) => {
   const raceId = identities[entry.key] ?? entry.key
-  const designation: RaceDesignation = raceId === 'ironman-70-3-world-championship' ? 'world_championship_70_3'
+  const designation: RaceDesignation = (entry.designation as RaceDesignation | undefined) ?? (raceId === 'ironman-70-3-world-championship' ? 'world_championship_70_3'
     : raceId === 'ironman-world-championship' ? 'world_championship_ironman'
-      : raceId === 't100-qatar' ? 'series_final' : 'regular'
-  const venue = raceId === 't100-spain' ? { city: 'Марбелья', country: 'Испания' }
+      : raceId === 't100-qatar' ? 'series_final' : 'regular')
+  const venue = entry.city && entry.country ? { city: entry.city, country: entry.country }
+    : raceId === 't100-spain' ? { city: 'Марбелья', country: 'Испания' }
     : raceId === 'ironman-70-3-world-championship' ? { city: 'Чаттануга', country: 'США' }
       : raceId === 'ironman-world-championship' ? { city: 'Кона', country: 'США' } : {}
   return {
