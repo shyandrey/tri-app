@@ -13,16 +13,8 @@ function areAdjacentDates(a: string, b: string) {
   return diffDays <= 1
 }
 
-function formatCombinedDate(first: RaceEditionView, second: RaceEditionView) {
-  const firstMatch = first.date.match(/^(\d{1,2})\s+(.+)$/)
-  const secondMatch = second.date.match(/^(\d{1,2})\s+(.+)$/)
-
-  if (firstMatch && secondMatch && firstMatch[2] === secondMatch[2]) {
-    return `${firstMatch[1]}–${secondMatch[1]} ${firstMatch[2]}`
-  }
-
-  return `${first.date} – ${second.date}`
-}
+// Keep the later start for Showcase timing while displaying the full event range.
+export type HomeRace = RaceEditionView & { displayDateStartISO?: string }
 
 function hasSamePresentationIdentity(a: RaceEditionView, b: RaceEditionView) {
   if (a.raceId === b.raceId) return true
@@ -47,7 +39,7 @@ function canGroupForHome(a: RaceEditionView, b: RaceEditionView) {
 }
 
 export function groupRacesForHome(races: RaceEditionView[]) {
-  const grouped: RaceEditionView[] = []
+  const grouped: HomeRace[] = []
   const used = new Set<number>()
 
   races.forEach((race, index) => {
@@ -67,7 +59,7 @@ export function groupRacesForHome(races: RaceEditionView[]) {
 
     grouped.push({
       ...first,
-      date: formatCombinedDate(first, second),
+      displayDateStartISO: first.dateISO,
       dateISO: second.dateISO,
       gender: 'WPRO+MPRO',
     })
@@ -76,4 +68,11 @@ export function groupRacesForHome(races: RaceEditionView[]) {
   })
 
   return grouped
+}
+
+export function homeRaceDisplayDates(race: HomeRace) {
+  return {
+    dateISO: race.displayDateStartISO ?? race.dateISO,
+    dateEndISO: race.displayDateStartISO ? race.dateISO : race.dateEndISO,
+  }
 }

@@ -70,7 +70,7 @@ test('Spain three edition venues; new races have only available history', () => 
 test('UNKNOWN is explicit and never normalizes to both genders', () => {
   assert.equal(future.filter(r => r.gender === 'UNKNOWN').length, 9)
   assert.equal(genders.normalizeRaceGender('UNKNOWN'), 'UNKNOWN')
-  assert.equal(genders.getRaceGenderLabel('UNKNOWN'), 'Категории уточняются')
+  assert.equal(genders.getRaceGenderLabel('UNKNOWN'), null)
   assert.equal(home.groupRacesForHome(future).length, 25)
 })
 test('2024–2027 selectable; 2027 has all 25 including Roth, historical Roth is first-class after CAL-03B2', () => {

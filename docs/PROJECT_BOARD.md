@@ -4,6 +4,16 @@
 
 Приоритеты: **P0** — критический инцидент; **P1** — ближайший приоритет; **P2** — плановая работа; **P3** — улучшение без срочности.
 
+## CAL-06.2 — READY FOR FINAL OWNER REVIEW (LOCAL), 2026-12-01
+
+Owner approved the CAL-06 visual review. Compact localized dates now share one formatter, and Gold Coast displays «20 – 21 марта» in Showcase, Home and Calendar on the refreshed localhost review server. Focused regressions, typechecks and lint passed. Calendar data and version 1.1.0 were preserved. Git publication and release preparation await explicit owner authorization.
+
+## CAL-06 — READY FOR OWNER REVIEW (LOCAL), 2026-12-01
+
+Local candidate `1.1.0` from deployed Preview SHA `c9bb826` on `cal06-season2027-refinement`. Date and category presentation, Calendar season segments, and 2027 standings availability work passed both profile builds, app and Worker typechecks, lint, 103 focused tests, and Chromium browser checks. The [T100 fact-check](audits/cal06-t100-2027-fact-check.md) records the Gold Coast PRO gaps and April/November Saudi Arabia entries. Calendar and sporting data were preserved.
+
+Landscape overlap clears with ordinary scrolling and the Calendar control remains reachable. Physical iPhone Safari and Telegram acceptance remains open. Replace Calendar's segmented control with a scalable season picker when 2028 is added. Git publication and deployment require separate authorization.
+
 ## CAL-04F — LOCAL QUALIFICATION PASS / PUBLICATION REVIEW, 2026-11-28
 
 Stable pre-CAL fixture87 historical rows,8/8 URL checks in dirty/staged/clean disposable states;168 targeted tests qualified,Production2026/Preview2027 builds and short browser smoke PASS. Preserves CAL-DATA-01/CAL-03D/E; four recovery packages hash-verified. Original PNGs/gallery excluded from publication. Local candidate qualification only: final immutable package requires a separately approved committed SHA. No candidate commit or publication. [Qualification report](audits/cal04f-stable-baseline-and-consolidated-candidate.md).

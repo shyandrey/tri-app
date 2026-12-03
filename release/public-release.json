@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "description": "Первый релиз 300W",
+  "version": "1.1.0",
+  "description": "Добавлен сезон 2027",
   "approval": {
     "status": "approved",
-    "reference": "UI-08B — owner request, Required UI (2026-11-17)",
-    "sha256": "513c15b4d8ef6fda387e7de699d83a28a81d9d883c9ae95564a88b6392596049"
+    "reference": "CAL-06 REL-01 / REL-02 — owner brief, local implementation (2026-12-01)",
+    "sha256": "61468a2e6f09dd70ea928846b3e4b27d7da3f6fb6f3bb733df099cfe8556fd0e"
   }
 }

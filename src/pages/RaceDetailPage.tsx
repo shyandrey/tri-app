@@ -1,3 +1,4 @@
+import { getRaceDateText, isUsableRaceDate } from '../utils/raceDate'
 import { useContext, useMemo } from 'react'
 import type { FeedbackContext } from '../../shared/feedback'
 import { genericFeedbackContext } from '../../shared/feedback'
@@ -124,7 +125,7 @@ function RaceDetailPage({ onFeedback, race, raceEditions, allResults, athletes, 
     month: '2-digit',
     day: '2-digit',
   }).format(new Date())
-  const isFutureRace = activeRace.dateISO > todayISO
+  const isFutureRace = isUsableRaceDate(activeRace.dateISO) && activeRace.dateISO > todayISO
   const daysUntilRace = isFutureRace ? getDaysUntilRace(activeRace.dateISO) : 0
 
   const findEditionForGender = (editions: Race[], gender: ResultGender) =>
@@ -164,9 +165,7 @@ function RaceDetailPage({ onFeedback, race, raceEditions, allResults, athletes, 
       <section className={`section race-detail-page ${hasResults ? 'race-detail-page--table' : ''}`}>
         <div className="race-detail">
           <h1>{activeRace.name}</h1>
-          <p className="race-detail-meta">{activeRace.date} {currentYear} · {location || 'Место уточняется'}</p>
-          {activeRace.dateEndISO && activeRace.dateEndISO !== activeRace.dateISO && <p>Даты мероприятия. День профессионального старта уточняется.</p>}
-          {activeRace.gender === 'UNKNOWN' && <p>Категории PRO уточняются.</p>}
+          <p className="race-detail-meta">{getRaceDateText(activeRace, { includeYear: true })} · {location || 'Место уточняется'}</p>
 
           {years.length > 1 && (
             <div className="race-season-switcher" aria-label="Сезон гонки">

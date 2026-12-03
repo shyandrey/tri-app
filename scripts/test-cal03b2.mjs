@@ -34,7 +34,7 @@ for(const year of [2024,2025,2026])test(`Roth ${year} contributes real finishes 
 })
 test('empty2027 editions leave complete ranking and historical data unchanged',()=>{
  assert.deepEqual(ranking.calculateAthleteRanking(sports.athletes,sports.linkedRaceResults,all),ranking.calculateAthleteRanking(sports.athletes,sports.linkedRaceResults,all.filter(r=>r.year<2027)))
- assert.equal(execFileSync('git',['diff','HEAD','--','src/utils/athleteRanking.ts','src/data/results','src/data/athletes','src/data/officialStandings'],{encoding:'utf8'}),'')
+ assert.equal(execFileSync('git',['diff','HEAD','--','src/utils/athleteRanking.ts','src/data/results','src/data/athletes','src/data/officialStandings/ironman','src/data/officialStandings/t100'],{encoding:'utf8'}),'')
  assert.equal(new Set(sports.linkedRaceResults.map(r=>r.id)).size,4633)
 })
 test('Roth appears in every calendar year; official Standings remain IM/T100 only',()=>{

@@ -2,6 +2,7 @@
 .app.app--official-rankings { --series-ironman-accent:#ED174B; --series-t100-accent:#43D7D0; --rank-accent:var(--series-ironman-accent); padding:0 0 calc(120px + env(safe-area-inset-bottom)); }
 .app.app--official-rankings[data-series="T100"] { --rank-accent:var(--series-t100-accent); }
 .standings-content { padding-inline:var(--tri-page-gutter,20px); }
+.standings-empty { margin: 0; padding: 24px 16px; border-radius: 14px; background: var(--rank-card); color: var(--rank-text); text-align: center; line-height: 1.5; }
 .standings-showcase { --showcase-safe-top:max(env(safe-area-inset-top,0px),var(--tg-safe-area-inset-top,0px)); position:relative; isolation:isolate; height:calc(calc(100vw / 2.35) + var(--showcase-safe-top) + var(--tg-content-safe-area-inset-top,0px)); overflow:hidden; touch-action:pan-y pinch-zoom; }
 .standings-showcase__art { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; object-position:var(--portrait-position); user-select:none; }
 .standings-series { display:flex; justify-content:center; min-height:44px; }

@@ -27,7 +27,7 @@ test('package, generated UI metadata, release notes and actual health agree', as
   assert.match(ui,/publicRelease.description/)
   assert.equal(publicRelease.version,pkg.version)
   assert.doesNotMatch(ui,/currentRelease|current-release|CHANGELOG/)
-  assert.equal(currentRelease.title,'Первый релиз 300W')
+  assert.equal(currentRelease.title,'Добавлен сезон 2027')
 })
 test('0.0.0 selects Unreleased, even when published history exists', () => {
   for (const fixture of [unreleased,published]) {

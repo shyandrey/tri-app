@@ -1,7 +1,8 @@
-import { getRaceDayLabel, getMoscowDateISO } from '../utils/raceDate'
+import { getRaceDateText, getRaceDayLabel, getMoscowDateISO } from '../utils/raceDate'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { usePageState } from '../navigation/usePageState'
 import type { RaceEditionView } from '../types/Race'
+import { homeRaceDisplayDates, type HomeRace } from '../utils/homeRacePresentation'
 import { CalendarIcon, LocationIcon } from './AppIcons'
 import { pickShowcaseImage } from '../data/showcaseImages'
 import { getRaceGenderLabel } from '../utils/raceGender'
@@ -9,7 +10,7 @@ import './HomeShowcase.css'
 
 type HomeShowcaseProps = {
   today?: string
-  races: RaceEditionView[]
+  races: HomeRace[]
   onRaceClick: (race: RaceEditionView) => void
   getRaceName: (name: string) => string
 }
@@ -141,6 +142,7 @@ export default function HomeShowcase({ today = getMoscowDateISO(), races, onRace
           const [seriesName, locationName] = splitShowcaseName(showcaseName)
           const showcaseImage = imageByEditionId.get(race.editionId)
           const genderLabel = getRaceGenderLabel(race.gender)
+          const dayLabel = getRaceDayLabel(race.dateISO, today)
 
           return (
             <article
@@ -160,7 +162,7 @@ export default function HomeShowcase({ today = getMoscowDateISO(), races, onRace
               />}
               <div className="showcase-card__shade" aria-hidden="true" />
               <div className="showcase-card__content">
-                <span className="showcase-card__eyebrow">{race.dateKind?.startsWith('event_weekend') ? 'Даты мероприятия' : getRaceDayLabel(race.dateISO, today)}</span>
+                {dayLabel && <span className="showcase-card__eyebrow">{dayLabel}</span>}
                 <div className="showcase-card__tag-row">
                   <span className="showcase-card__tag">{race.series}</span>
                   {genderLabel && <span className="showcase-card__tag">{genderLabel}</span>}
@@ -170,7 +172,7 @@ export default function HomeShowcase({ today = getMoscowDateISO(), races, onRace
                   <span className="showcase-card__title-part">{locationName}</span>
                 </h2>
                 <div className="showcase-card__meta">
-                  <p><CalendarIcon /> <span>{race.date}</span></p>
+                  <p><CalendarIcon /> <span>{getRaceDateText(homeRaceDisplayDates(race))}</span></p>
                   <p><LocationIcon /> <span>{[race.city, race.country].filter(Boolean).join(', ')}</span></p>
                 </div>
               </div>

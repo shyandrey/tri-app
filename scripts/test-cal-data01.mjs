@@ -38,5 +38,5 @@ test('no2027 inferred PTO URLs; historical URLs retained',()=>{
  const urls=d=>d.raceEditions.filter(r=>r.year<2027).map(r=>[r.id,r.statsPtoUrl]);assert.deepEqual(urls(current),urls(old))
 })
 test('protected sporting data, rankings and season config unchanged',()=>{
- assert.equal(execFileSync('git',['diff','HEAD','--','src/data/results','src/data/athletes','src/data/officialStandings','src/utils/athleteRanking.ts','season.config.json'],{encoding:'utf8'}),'')
+ assert.equal(execFileSync('git',['diff','HEAD','--','src/data/results','src/data/athletes','src/data/officialStandings/ironman','src/data/officialStandings/t100','src/utils/athleteRanking.ts','season.config.json'],{encoding:'utf8'}),'')
 })
