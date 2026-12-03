@@ -5,7 +5,7 @@ import {validatePublicRelease,publicReleaseDigest} from './public-release.mjs'
 import {publicRelease} from '../.generated/public-release.ts'
 const record=JSON.parse(await fs.readFile('release/public-release.json','utf8'))
 const pkg=JSON.parse(await fs.readFile('package.json','utf8'))
-test('reviewed current public metadata matches version and generated payload',()=>{assert.deepEqual(validatePublicRelease(record,pkg.version),publicRelease);assert.deepEqual(Object.keys(publicRelease),['version','description']);assert.equal(publicRelease.description,'Первый релиз 300W')})
+test('reviewed current public metadata matches version and generated payload',()=>{assert.deepEqual(validatePublicRelease(record,pkg.version),publicRelease);assert.deepEqual(Object.keys(publicRelease),['version','description']);assert.equal(publicRelease.description,'Добавлен сезон 2027')})
 test('version bump without matching reviewed public metadata fails closed',()=>assert.throws(()=>validatePublicRelease(record,'1.0.2'),/version/))
 test('missing and pending approvals rejected',()=>{for(const approval of [undefined,{...record.approval,status:'pending'},{...record.approval,reference:''}])assert.throws(()=>validatePublicRelease({...record,approval},pkg.version))})
 test('modified text or version cannot reuse previous approval digest',()=>{assert.throws(()=>validatePublicRelease({...record,description:'Changed'},pkg.version),/changed since approval/);assert.throws(()=>validatePublicRelease({...record,version:'1.0.2'},'1.0.2'),/changed since approval/)})

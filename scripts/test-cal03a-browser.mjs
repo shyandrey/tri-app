@@ -34,15 +34,15 @@ try{
   assert.equal(await js("document.querySelector('[aria-label=\"Сезон\"] [aria-pressed=true]').textContent"),'2027')
   await js("[...document.querySelectorAll('[aria-label=\"Сезон\"] button')].find(b=>b.textContent==='2027').click()")
   await until("document.querySelectorAll('.race-card').length===25")
-  assert.ok(await js("document.body.textContent.includes('Категории уточняются')"))
-  assert.ok(await js("document.body.innerText.includes('18 сентября – 19 сентября')"))
+  assert.equal(await js("document.body.textContent.includes('Категории уточняются')"), false)
+  assert.ok(await js("document.body.innerText.includes('18 – 19 сентября')"))
   await send('Page.captureScreenshot',{format:'png'}).then(r=>fs.writeFile(out+`/calendar-${width}.png`,Buffer.from(r.data,'base64')))
   await go('#/race/ironman-70-3-world-championship-2027');await until("document.querySelector('.race-detail-meta')?.textContent.includes('Чаттануга')")
   for(const [year,city] of [[2024,'Таупо'],[2025,'Марбелья'],[2026,'Ницца'],[2027,'Чаттануга']]){
    await js(`[...document.querySelectorAll('.race-season-switcher__year')].find(b=>b.textContent==='${year}').click()`)
    await until(`document.querySelector('.race-detail-meta')?.textContent.includes('${city}')`)
   }
-  assert.ok(await js("document.body.innerText.includes('День профессионального старта уточняется')"))
+  assert.equal(await js("document.body.innerText.includes('День профессионального старта уточняется')"), false)
   await send('Page.captureScreenshot',{format:'png'}).then(r=>fs.writeFile(out+`/worlds-${width}.png`,Buffer.from(r.data,'base64')))
   await go('#/race/t100-spain-2027');await until("document.querySelector('.race-detail-meta')?.textContent.includes('Марбелья')")
   for(const [year,city] of [[2025,'Оропеса'],[2026,'Памплона'],[2027,'Марбелья']]){

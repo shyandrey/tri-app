@@ -9,10 +9,50 @@ export function getMoscowDateISO() {
   }).format(new Date())
 }
 
-export function isRaceFinished(race: Race) {
-  const today = getMoscowDateISO()
+export const raceDatePendingLabel = 'Дата уточняется'
 
-  return (race.dateEndISO ?? race.dateISO) < today
+export function isUsableRaceDate(date?: string): date is string {
+  if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false
+  const parsed = new Date(date)
+  return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === date
+}
+
+const raceDateFormatters = new Map<string, Intl.DateTimeFormat>()
+
+export function getRaceDateText(
+  race: Pick<Race, 'dateISO' | 'dateEndISO'>,
+  { locale = 'ru-RU', includeYear = false }: { locale?: string; includeYear?: boolean } = {},
+) {
+  const russian = new Intl.Locale(locale).language === 'ru'
+  const start = isUsableRaceDate(race.dateISO) ? race.dateISO : undefined
+  const end = isUsableRaceDate(race.dateEndISO) ? race.dateEndISO : undefined
+  const first = start ?? end
+  if (!first) return russian ? raceDatePendingLabel : 'Date to be confirmed'
+
+  const last = end && end > first ? end : first
+  const crossYear = first.slice(0, 4) !== last.slice(0, 4)
+  const showYear = crossYear || (includeYear && !russian)
+  const key = `${locale}/${showYear}`
+  let formatter = raceDateFormatters.get(key)
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat(locale, {
+      day: 'numeric', month: 'long', timeZone: 'UTC', ...(showYear ? { year: 'numeric' } : {}),
+    })
+    raceDateFormatters.set(key, formatter)
+  }
+
+  const label = first === last
+    ? formatter.format(new Date(first))
+    : formatter.formatRange(new Date(first), new Date(last))
+  if (!russian) return label
+
+  const spaced = label.replace(/\s*–\s*/g, ' – ')
+  return includeYear && !crossYear ? `${spaced} ${first.slice(0, 4)}` : spaced
+}
+
+export function isRaceFinished(race: Race, today = getMoscowDateISO()) {
+  const last = isUsableRaceDate(race.dateEndISO) ? race.dateEndISO : race.dateISO
+  return isUsableRaceDate(last) && last < today
 }
 
 export function isRaceUpcoming(race: Race) {
@@ -20,6 +60,7 @@ export function isRaceUpcoming(race: Race) {
 }
 
 export function getRaceDayLabel(dateISO: string, today = getMoscowDateISO()) {
+  if (!isUsableRaceDate(dateISO)) return null
   if (dateISO === today) return 'Сегодня!'
   const tomorrow = new Date(`${today}T00:00:00Z`)
   tomorrow.setUTCDate(tomorrow.getUTCDate() + 1)

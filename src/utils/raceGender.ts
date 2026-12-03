@@ -4,9 +4,8 @@ export function normalizeRaceGender(gender?: RaceGender): RaceGender {
   return gender ?? 'ALL'
 }
 
-export function getRaceGenderLabel(gender: RaceGender) {
+export function getRaceGenderLabel(gender: RaceGender = 'ALL') {
   if (gender === 'WPRO') return 'WOMEN'
   if (gender === 'MPRO') return 'MEN'
-  if (gender === 'UNKNOWN') return 'Категории уточняются'
   return null
 }

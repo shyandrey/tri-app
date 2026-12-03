@@ -36,7 +36,7 @@ try{
  await js("document.querySelector('.bottom-nav button[aria-label=\"Ещё\"]').click()")
  await until("!!document.querySelector('details.more-release')")
  assert.equal(await js("document.querySelector('details.more-release').open"),false)
- assert.ok(await js("document.querySelector('.more-release summary').innerText.includes('Версия 1.0.1')"))
+ assert.ok(await js("document.querySelector('.more-release summary').innerText.includes('Версия 1.1.0')"))
  await js("document.querySelector('.more-release summary').click()")
  assert.equal(await js("document.querySelector('details.more-release').open"),true)
  assert.ok(await js("document.querySelector('.more-release-title').getBoundingClientRect().height>0"))

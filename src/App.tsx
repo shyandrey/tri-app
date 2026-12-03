@@ -1,6 +1,6 @@
 import { selectPrimarySeason } from './config/season'
 import { useEffect, useState } from 'react'
-import { getMoscowDateISO } from './utils/raceDate'
+import { getMoscowDateISO, getRaceDateText, isRaceFinished } from './utils/raceDate'
 import LatestNews from './components/LatestNews'
 import FeedbackPage from './pages/FeedbackPage'
 import { genericFeedbackContext } from '../shared/feedback'
@@ -27,7 +27,7 @@ import BottomNav from './components/BottomNav'
 import MorePage from './pages/MorePage'
 import HomeShowcase from './components/HomeShowcase'
 import { AthleteIcon, CalendarIcon, GearIcon, PointsTableIcon, ChevronRightIcon, LightningIcon } from './components/AppIcons'
-import { groupRacesForHome } from './utils/homeRacePresentation'
+import { groupRacesForHome, homeRaceDisplayDates } from './utils/homeRacePresentation'
 import SportsRoute from './sports/SportsRoute'
 import { sportsArea } from './sports/loader'
 
@@ -100,8 +100,8 @@ function AppScreen({ route, navigate, back }: { route: Route; navigate: (route: 
   })
 
   const futureHomeRaces = groupRacesForHome(selectPrimarySeason(races).filter(isRaceInCalendar))
-    .filter((race) => (race.dateEndISO ?? race.dateISO) >= today)
-    .sort((a, b) => new Date(a.dateISO).getTime() - new Date(b.dateISO).getTime())
+    .filter((race) => !isRaceFinished(race, today))
+    .sort((a, b) => (a.dateISO || a.dateEndISO || '￿').localeCompare(b.dateISO || b.dateEndISO || '￿'))
   const showcaseRaces = futureHomeRaces.slice(0, 5)
   const upcomingRaces = futureHomeRaces.slice(0, 3)
 
@@ -137,7 +137,7 @@ function AppScreen({ route, navigate, back }: { route: Route; navigate: (route: 
             <button onClick={() => navigateSection('calendar')}>Все <ChevronRightIcon className="home-races-section__chevron" /></button>
           </div>
           {upcomingRaces.map((race) => (
-            <RaceCard edition={race} key={race.editionId} distance={race.distance} series={race.series} name={race.name} date={race.date} city={race.city} country={race.country} gender={race.gender} onClick={() => openRace(race)} />
+            <RaceCard edition={race} key={race.editionId} distance={race.distance} series={race.series} name={race.name} date={getRaceDateText(homeRaceDisplayDates(race))} city={race.city} country={race.country} gender={race.gender} onClick={() => openRace(race)} />
           ))}
         </section>
 

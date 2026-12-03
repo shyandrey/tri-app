@@ -47,7 +47,7 @@ function RaceCard({
   onClick,
 }: RaceCardProps) {
   const rothArtwork = series === 'Challenge' && edition ? pickShowcaseImage(edition) : undefined
-  const genderLabel = gender ? getRaceGenderLabel(gender) : null
+  const genderLabel = getRaceGenderLabel(gender)
   const genderSymbol = gender === 'WPRO' ? '♀︎' : gender === 'MPRO' ? '♂︎' : null
 
   const seriesImage =

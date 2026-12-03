@@ -13,7 +13,7 @@ import t2026women from './t100/2026-women.json'
 
 export type OfficialSeries = 'IRONMAN_PRO_SERIES' | 'T100'
 export type StandingGender = 'M' | 'W'
-export const standingSeasons = [2024, 2025, 2026] as const
+export const standingSeasons = [2024, 2025, 2026, 2027] as const
 export type StandingSeason = typeof standingSeasons[number]
 export type OfficialRow = { officialRank: number; athleteName: string; nationalityNormalized: string; officialPoints: number; athleteId: number }
 export type OfficialTable = { series: OfficialSeries; seasonYear: number; gender: StandingGender; seasonStatus: string; acceptedAt: string; rows: OfficialRow[] }
@@ -29,3 +29,18 @@ export const officialStandings: OfficialTable[] = registries.map(d => ({
   }),
 }))
 export const seriesTitles = { IRONMAN_PRO_SERIES: 'IRONMAN Pro Series', T100: 'T100 Triathlon World Tour' }
+
+export function resolveStandingSeason(
+  tables: readonly OfficialTable[],
+  activeSeason: number,
+  series: OfficialSeries,
+  gender: StandingGender,
+  selectedSeason: number,
+): StandingSeason {
+  const explicit = standingSeasons.find(year => year === selectedSeason)
+  if (explicit !== undefined) return explicit
+  const eligible = standingSeasons.filter(year => year <= activeSeason)
+  return eligible.findLast(year => tables.some(table =>
+    table.seasonYear === year && table.series === series && table.gender === gender && table.rows.length > 0,
+  )) ?? eligible.at(-1) ?? standingSeasons[0]
+}

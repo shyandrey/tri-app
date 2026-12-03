@@ -7,7 +7,7 @@ import RaceCard from '../components/RaceCard'
 import type { RaceEditionView, RaceGender } from '../types/Race'
 import type { Page } from '../types/Page'
 import BottomNav from '../components/BottomNav'
-import { isRaceFinished, isRaceUpcoming } from '../utils/raceDate'
+import { getRaceDateText, isRaceFinished, isRaceUpcoming } from '../utils/raceDate'
 import { getRaceDesignation, getChampionshipNavigationGroup } from '../utils/raceChampionshipGroup'
 
 export type CalendarViewState = {
@@ -31,7 +31,7 @@ type CalendarPageProps = {
 
 type RaceCardItem = {
   race: RaceEditionView
-  displayDate: string
+  displayDateEndISO?: string
   displayGender: RaceGender
 }
 
@@ -42,35 +42,6 @@ const seriesFilters = [
 ] as const
 
 const DAY_MS = 86_400_000
-const russianMonthsGenitive = [
-  'января',
-  'февраля',
-  'марта',
-  'апреля',
-  'мая',
-  'июня',
-  'июля',
-  'августа',
-  'сентября',
-  'октября',
-  'ноября',
-  'декабря',
-] as const
-
-const getRussianMonthGenitive = (date: Date) => russianMonthsGenitive[date.getUTCMonth()]
-
-const formatEventDateRange = (first: RaceEditionView, second: RaceEditionView) => {
-  const firstDate = new Date(`${first.dateISO}T00:00:00Z`)
-  const secondDate = new Date(`${second.dateISO}T00:00:00Z`)
-  const firstDay = firstDate.getUTCDate()
-  const secondDay = secondDate.getUTCDate()
-  const firstMonth = getRussianMonthGenitive(firstDate)
-  const secondMonth = getRussianMonthGenitive(secondDate)
-
-  if (firstDate.getUTCMonth() === secondDate.getUTCMonth()) return `${firstDay}–${secondDay} ${secondMonth}`
-  return `${firstDay} ${firstMonth} – ${secondDay} ${secondMonth}`
-}
-
 const getRaceSearchTags = (race: RaceEditionView) => {
   const tags: string[] = []
   const championshipGroup = getChampionshipNavigationGroup(race)
@@ -120,12 +91,12 @@ const groupRaceEventCards = (source: RaceEditionView[]): RaceCardItem[] => {
       const [first, second] = race.dateISO <= pair.dateISO ? [race, pair] : [pair, race]
       used.add(index)
       used.add(pairIndex)
-      items.push({ race: first, displayDate: formatEventDateRange(first, second), displayGender: 'WPRO+MPRO' })
+      items.push({ race: first, displayDateEndISO: second.dateISO, displayGender: 'WPRO+MPRO' })
       continue
     }
 
     used.add(index)
-    items.push({ race, displayDate: race.date, displayGender: race.gender })
+    items.push({ race, displayGender: race.gender })
   }
 
   return items
@@ -209,15 +180,16 @@ function CalendarPage({ races, dataStatus = 'ready', searchRaces = races, viewSt
   }
 
   const renderRaceCard = (item: RaceCardItem, showYear = false) => {
-    const { race, displayDate, displayGender } = item
+    const { race, displayDateEndISO, displayGender } = item
+    const dateText = getRaceDateText({ dateISO: race.dateISO, dateEndISO: displayDateEndISO ?? race.dateEndISO }, { includeYear: showYear })
     return (
       <RaceCard
-        key={`${race.raceId}-${race.year}-${displayDate}`}
+        key={`${race.raceId}-${race.year}-${dateText}`}
         edition={race}
         distance={race.distance}
         series={race.series}
         name={race.name}
-        date={`${displayDate}${showYear ? ` ${race.year}` : ''}`}
+        date={dateText}
         city={race.city}
         country={race.country}
         gender={displayGender}
@@ -237,7 +209,7 @@ function CalendarPage({ races, dataStatus = 'ready', searchRaces = races, viewSt
             <button type="button" className="calendar-search-clear" aria-label="Очистить поиск" onClick={() => updateViewState({ search: '' })}>×</button>
           )}
         </div>
-        <div className="calendar-time-filters" aria-label="Сезон">
+        <div className="calendar-time-filters calendar-season-filters" role="group" aria-label="Сезон">
           {seasons.map(year => <button key={year} aria-pressed={season === year} className={season === year ? 'filter-active' : ''} onClick={() => updateViewState({ season: year })}>{year}</button>)}
         </div>
         <div className="calendar-time-filters">
