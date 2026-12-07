@@ -1,12 +1,12 @@
 # Версии и история релизов 300W
 
-Текущая версия — **1.0.1**; Production и deployed Preview имеют разные SHA, указанные в [Project Board](PROJECT_BOARD.md#текущий-статус--2026-11-17). UI-08D завершён: public disclosure опубликован и проверен. Git tags `v1.0.0` / `v1.0.1` фиксируют исходные version releases и не перемещаются на последующие data/UI deployments той же версии.
+Версии различаются по окружению: по CAL-07E observation 2026-12-04 Production — **1.0.1 / сезон 2026**, Preview — **1.1.0 / сезон 2027**. Это датированное evidence, не свежая live-проверка; SHA и текущий scope см. [CURRENT STATE](PROJECT_BOARD.md#current-state). `package.json` описывает выбранную source revision, не автоматически оба deployment. Исторические version tags не перемещаются на последующие data/UI releases.
 
 Текущий release path: согласование version/description → синхронизация package/lock и approved public metadata → checks по scope → разрешённая Git publication → exact-SHA `release:prepare/preflight/deploy/smoke` по [runbook](deployment-cloudflare.md#universal-manual-release-cli-post-devops-01). `release:qualify` — read-only, не разрешение publish. Technical CHANGELOG сохраняется отдельно. CI manual-only; теги и release announcements требуют собственного разрешения.
 
 ## UI-08B — действующая политика публичного описания (2026-11-17)
 
-- `package.json` задаёт версию; `release/public-release.json` содержит только публичные version/description и запись согласования. Для текущей `1.0.1` текст «Первый релиз 300W» прямо задан владельцем в задаче UI-08B. Это основание текущего согласования, не реконструкция прошлых approvals.
+- `package.json` задаёт версию; `release/public-release.json` содержит только публичные version/description и запись согласования. Для исторического согласования `1.0.1` текст «Первый релиз 300W» прямо задан владельцем в задаче UI-08B. Это основание текущего согласования, не реконструкция прошлых approvals.
 - About импортирует `.generated/public-release.ts`: только version/description, без approval evidence и технических notes. По умолчанию видна версия; описание открывается нативным disclosure. CHANGELOG и `.generated/current-release.ts` остаются внутренними данными, не источником публичного текста.
 - При **каждом изменении версии** сначала подготовить предложенный публичный текст и запросить явное согласование владельца точной пары version/description. До него запрещена публикация новой версии или текста. Те же требования действуют для правки публичного описания без смены версии. Не выводить текст автоматически из commits или CHANGELOG.
 - Только после фактического approval записать `approval.status: approved`, точную ссылку/идентификатор решения в `approval.reference` и SHA256 от UTF-8 `JSON.stringify({version, description})` (порядок ключей именно такой). Для черновика использовать status `pending`; не копировать старое согласование на новую версию.

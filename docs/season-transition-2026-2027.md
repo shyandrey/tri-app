@@ -1,5 +1,8 @@
 # Season transition 2026 → 2027
 
+**Current-state clarification (2026-12-07):** the scope policy below remains historical authority, but its October implementation descriptions are not current status. Approved CAL-02–CAL-07E subsequently integrated 2027, Roth visibility/history/artwork and explicit profiles; Preview is accepted. Production remains 2026. Use [CURRENT STATE](PROJECT_BOARD.md#current-state) and the [manual Season Switch gate](deployment-cloudflare.md#season-2027--mandatory-manual-production-release-gate). CAL-08 remains on hold for verified Qatar 2026 results/standings and separate owner release authorization. No product-scope expansion or new deployment is authorized by this clarification.
+
+
 Согласованная product policy, 2026-10-12. **DOCUMENTED**, не реализация сезона и не разрешение на запись данных/deploy. Источники спортивных данных регулирует [Data Source Policy V2](scripts.md#data-source-policy); последовательность approvals — [canonical workflow](scripts.md#canonical-workflow).
 
 ## Scope — DOCUMENTED
@@ -8,7 +11,7 @@
 
 Challenge Roth утверждён как отдельная гонка, не новая серия/кнопка фильтра. Создание edition 2027 требует отдельного approval. Она должна отображаться в общем календаре, поиске по `Roth`, `Challenge Roth`, `DATEV Challenge Roth`, стандартной detail page и Home showcase с собственными изображениями. Не добавлять Roth/Challenge Family filter и не относить Roth к IRONMAN или T100. Видимость старых Roth editions не расширять автоматически без согласованного scope.
 
-## Архитектура — IMPLEMENTED
+## Архитектура — historical implementation snapshot (2026-10-12)
 
 | Область | Source of truth и текущее поведение |
 | --- | --- |

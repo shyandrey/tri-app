@@ -87,6 +87,10 @@ Commands below are real package scripts or direct test files. Run only the check
 
 `check:release` includes build/lint and current checks; do not rerun them without reason after a successful unchanged gate. A browser infrastructure failure is not a product PASS. Historical/non-gating failures must retain their actual status. The release policy still contains historical country wording/allowlists; this handbook does not change its code. TECH-01 full-regeneration FAIL is independent of release-gate PASS.
 
+## Task completion and continuity
+
+Use the existing [Board checkpoint and Definition of Done](PROJECT_BOARD.md#maintenance-rules) at meaningful milestones. Record exact source identity, uncommitted scope, actual QA/evidence, open decisions and next action. GitHub is the primary committed-document source; live MCP reads may differ and require edit-then-review discipline. Do not duplicate already valid unaffected qualification. Read-only tasks return a checkpoint without repository edits unless authorized.
+
 ## Publication and recovery
 
 Follow [deployment runbook](deployment-cloudflare.md) for exact targets, binding/secret-name inspection, full asset checks, rollback and D1 recovery. Preview and production need separate authorization. Use the same reviewed clean revision for both. Documentation-only later HEADs do not prove production runs that HEAD.
