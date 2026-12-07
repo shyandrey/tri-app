@@ -6,7 +6,7 @@ Feedback implementation extends this baseline; see [Feedback setup and privacy](
 
 Use the [universal manual release CLI](#universal-manual-release-cli-post-devops-01): approved exact SHA → `release:prepare` (one build/immutable package) → `release:preflight` → one authorized `release:deploy` → `release:smoke`. `release:qualify` inspects an already published SHA read-only and cannot authorize deployment. No automatic retry/rollback. GitHub Actions are manual-only (`workflow_dispatch`); Auto Deploy remains disabled. Never dispatch CI or enable deployment as an incidental maintenance step.
 
-Production is `tri-app` at `https://300w.app`; Preview is `tri-app-preview` at `https://preview.300w.app`, with separate bindings/D1. Current verified SHA/version and completion evidence: [Project Board](PROJECT_BOARD.md#текущий-статус--2026-11-17). Recovery packages: [private storage and limitations](recovery-storage.md).
+Production is `tri-app` at `https://300w.app`; Preview is `tri-app-preview` at `https://preview.300w.app`, with separate bindings/D1. Current verified SHA/version and completion evidence: [Project Board](PROJECT_BOARD.md#current-state). Recovery packages: [private storage and limitations](recovery-storage.md).
 
 Older direct `deploy:*` examples and environment snapshots below are historical procedures, not the default release path. Preserve them for evidence; do not combine a rebuild with an already qualified immutable artifact.
 
@@ -198,7 +198,7 @@ The pre-existing package.json had incorrect react-hooks/react-refresh plugin ran
 
 Migrations 0002–0004 add Feedback delivery fields, News ingestion watermarks/media groups and News source provenance. The webhook performs UPSERT by channel/message and ignores stale updates using event time and update ID. UNIQUE prevents duplicate rows, but authentication, ordering and idempotent side effects still belong to the handler. SQL constraints complement, not replace, API validation. There are no foreign keys to athlete/race tables: that catalog remains versioned frontend data, not duplicated in D1.
 
-## Environment boundaries
+## Historical environment boundaries (branch labels are not current task guidance)
 
 | Environment | Branch | Worker | D1 | Status |
 | --- | --- | --- | --- | --- |

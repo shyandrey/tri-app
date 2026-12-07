@@ -1,6 +1,45 @@
 # 300W — Project Board
 
-Обновлено: 2026-11-18. Текущий post-release план; исторические checkpoints ниже сохранены без изменений и не отражают текущий статус Production. Запись задачи не означает разрешение на Git-операции, deployment, удаление файлов или инфраструктурные изменения.
+## CURRENT STATE
+
+Updated **2026-12-07 (Europe/Moscow)**. Deployment observations below are **2026-12-04 CAL-07E evidence**, not fresh live checks. Git heads were read on December 7. Task records and checks never authorize publication or deployment.
+
+### Environments and Git
+
+| Environment | Version / primary season | Recorded deployed SHA |
+| --- | --- | --- |
+| Production — `tri-app`, https://300w.app | 1.0.1 / 2026 | `a0dc39d09abcfa817df6b2887f21ad13f7d2b09a` |
+| Preview — `tri-app-preview`, https://preview.300w.app | 1.1.0 / 2027 (`preview2027`) | `7f842575cd5a668cc3943c372f571a57841ee552` |
+
+Remote `preview` is `7f842575cd5a668cc3943c372f571a57841ee552` (PR #29 merged). Remote `main` and clean daily checkout `~/Projects/300W` remain `23c5e52e8c0ccec1dea29cd94d6185568ec4543a`. **Neither a branch name nor current Git HEAD identifies a deployed environment.** Production is an earlier approved release; Preview contains prepared 2027 work. Select task-specific source/environment only with owner direction; no daily baseline transition is authorized. Existing practice remains scoped publication into `preview` and separately authorized exact-SHA manual releases, not automatic deployment on merge.
+
+### Accepted work and remaining dependencies
+
+**CAL-02–CAL-07E completed:** implemented, reviewed, committed and deployed to Preview; owner accepted 12/12 iPhone Safari/Telegram checks. This does not mean deployed to Production. Scope includes 25 calendar events (16 IRONMAN Pro Series, 8 T100, 1 Roth), historical editions/results, 25/25 Showcase artwork, explicit season profiles and compact dates. Preview public text: «Добавлен сезон 2027». [CAL-04F evidence](audits/cal04f-stable-baseline-and-consolidated-candidate.md) and [CAL-06 source follow-up](audits/cal06-t100-2027-fact-check.md) retain detailed limitations.
+
+**CAL-08 — HOLD:** import and verify official Qatar T100 2026 final results and final TOP 10 M/W standings; preserve IDs, positions, points and ties; verify 2026 completeness and ranking outputs under the existing formula. Then reconcile final 2026 data/hotfixes with prepared 2027 code and review the exact prospective release. No season switch based on race completion or date.
+
+Outstanding: Gold Coast 2027 PRO date/gender and Saudi April/November championship details; DATA-QA-01 localization provenance for Sara Sandrini, Brooke Gillies and Enzo Bourdon; scalable Calendar picker for 2028; independent backup/restore work (OPS-BACKUP-01 deferred); future CI/CD separately scoped. Older backlog requires reconfirmation; do not invent facts or close findings silently.
+
+### Release gate and active workstream
+
+Production 2026 → 2027 requires a separate **Deployment Request and explicit Owner Approval** naming SHA, version, environment/Worker, change scope, profile, Preview QA, 2026 closure, preflight requirements, risks and rollback candidate. Only then fresh preflight and one manual upload. Preview acceptance, CI PASS and Git merge are not authorization. No automatic retry, rollback or fallback. [Manual release/season gate](deployment-cloudflare.md#season-2027--mandatory-manual-production-release-gate); [sports workflow](HOWTO-UPDATE-SPORTS-DATA.md).
+
+Dev Bridge Standard v0.5.0 provides approved direct read-only daily-source review; Lite v0.2.0 is synthetic-only. Manual selection; no automatic downgrade. Remote 5D and focused 5E pagination accepted December 6; no fresh runtime verification here. Committed canonical docs come from GitHub at an identified revision; MCP is for approved live local source, not a complete documentation mirror.
+
+**Current Focus — OPS-MCP-05B.5F.1:** documentation publication / PR REVIEW PENDING. Owner approved the seven-file scope for commit, push and PR into `preview`; **merge is not authorized**. Task branch `docs/context-continuity-5f1`, base `7f842575cd5a668cc3943c372f571a57841ee552`, isolated candidate `/private/tmp/300w-context-continuity-20261207`. The PR/commit record supplies the resulting revision; no self-referential SHA is required here. Baseline transition remains suspended.
+
+Pending owner decisions: independent ChatGPT PR review, then separate merge approval; future task-specific source baseline; Qatar data preparation/publication scope; later CAL-08 release identity/profile and deployment approval. **Next acceptance:** after an authorized merge, a new ChatGPT conversation must initialize from GitHub's current `preview` README, this CURRENT STATE and AGENTS, identifying both environments, source revision, next task and authorization limits. Until merge, new chats must distinguish published docs from this PR. No CAL-08 or daily-checkout transition.
+
+Supporting operational evidence: local **CAL-07E Release Closeout and Production Handover**, dated December 4, retained beside the clean CAL-07 checkout under `~/300W-Candidates/cal04f-consolidated/.cal05a-postmerge/cal07e-closeout/CAL-07E-closeout.md`. It is unpublished evidence, not a GitHub document. Request it if needed; do not reconstruct it from old board checkpoints. [Developer handbook](maintenance-developer.md), [owner handbook](maintenance-owner.md), [version policy](versioning.md), [recovery](recovery-storage.md).
+
+### OPS-MCP-05B.5F.1 — documentation checkpoint
+
+2026-12-07 · IMPLEMENTED / OWNER-APPROVED SCOPE / PR REVIEW PENDING. Seven Markdown files only, on `docs/context-continuity-5f1` from the base above. Commit and PR metadata identify publication progress and exact revision externally; this entry does not assert merge or new-chat acceptance. Qualification: scoped diff/whitespace, added local references and initialization checklist; build/browser/security suites NOT RUN (documentation-only). Earlier local qualification remains in `/private/tmp/300w-context-continuity-20261207-review/CONTEXT-DOCUMENTATION-QUALIFICATION.md`; final qualification belongs in the PR description. Next: independent review → explicit owner merge approval → new-chat Context Initialization acceptance. Runtime changes, baseline transition and Season Switch remain unauthorized.
+
+## Historical checkpoints
+
+The entries below retain original observation dates and scope. CURRENT STATE above supersedes conflicting current-status wording; historical authorization never grants a new action.
 
 Приоритеты: **P0** — критический инцидент; **P1** — ближайший приоритет; **P2** — плановая работа; **P3** — улучшение без срочности.
 
@@ -852,6 +891,21 @@ DATA-05C — BROWSER VERIFIED / PR PUBLICATION AUTHORIZED (2026-11-15). Dubai41 
 - **Links:** [provenance](../src/data/athletes/countryEnrichment.json), [policy](scripts.md#data-source-policy), [identity regression tests](../scripts/test-current-athletes.mjs).
 
 ## Maintenance rules
+
+### Continuous Handoff and Definition of Done
+
+At each meaningful work unit, decision, blockage or review checkpoint, maintain the relevant existing task entry; do not wait for the conversation to end. Record as applicable:
+
+- Task/status and last-updated date.
+- Checkout, branch/base SHA; candidate commit or explicit uncommitted scope.
+- Completed work, evidence links and commands/checks actually run.
+- NOT RUN/BLOCKED items, unresolved issues and owner decisions.
+- Concrete next action and remaining authorization boundary.
+
+Distinguish implemented, reviewed, committed, deployed and accepted states. HEAD alone does not identify uncommitted content. Keep one current checkpoint per task and preserve significant earlier evidence by reference. Update environment facts only from dated evidence, never inferred from Git state. Keep CURRENT STATE compact; details belong in existing domain/task evidence. A local checkpoint is not yet published: record whether it is uncommitted, on a pushed task branch/PR, or merged into the canonical `preview` documentation. New chats use GitHub at a recorded revision; unpublished updates require the explicit PR revision or necessary attached evidence. Use commit/PR metadata for resulting SHAs rather than recursive documentation-only commits.
+
+Definition of Done includes an accurate resumable checkpoint, applicable validation and clear remaining limitations—not just a final chat message. If interrupted, the latest completed checkpoint is the recovery point, not proof that subsequent work finished. Read-only tasks must not mutate this document without authorization: return the checkpoint in the response or an already approved evidence location. No checkpoint authorizes commits, deployment or new scope.
+
 
 1. Читать эту доску перед существенной development/maintenance задачей.
 2. Обновлять соответствующую запись при старте работы, блокировке, передаче на review или завершении; указывать конкретный next action и evidence/дату для проверок.
