@@ -1,3 +1,4 @@
+import SeasonCarousel from '../components/SeasonCarousel'
 import { primarySeason } from '../config/season'
 import { isRaceInCalendar } from '../data/raceEditions'
 import { isCalendarSeasonCompleted } from '../data/calendarSeasons'
@@ -209,9 +210,7 @@ function CalendarPage({ races, dataStatus = 'ready', searchRaces = races, viewSt
             <button type="button" className="calendar-search-clear" aria-label="Очистить поиск" onClick={() => updateViewState({ search: '' })}>×</button>
           )}
         </div>
-        <div className="calendar-time-filters calendar-season-filters" role="group" aria-label="Сезон">
-          {seasons.map(year => <button key={year} aria-pressed={season === year} className={season === year ? 'filter-active' : ''} onClick={() => updateViewState({ season: year })}>{year}</button>)}
-        </div>
+        <SeasonCarousel seasons={seasons} season={season} onSelect={year => updateViewState({ season: year })} />
         <div className="calendar-time-filters">
           <button className={timeFilter === 'upcoming' ? 'filter-active' : ''} onClick={() => updateViewState({ timeFilter: 'upcoming' })}>Предстоящие</button>
           <button className={timeFilter === 'finished' ? 'filter-active' : ''} onClick={() => updateViewState({ timeFilter: 'finished' })}>Прошедшие</button>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Season carousel isolated test fixture</title></head>
+<body><div id="fixture" style="width:390px;max-width:100%"></div>
+<script type="module">
+import React from 'react'
+import { createRoot } from 'react-dom/client'
+import SeasonCarousel from '/src/components/SeasonCarousel.tsx'
+import '/src/theme-refinements.css'
+const root = createRoot(document.getElementById('fixture'))
+const state = { seasons: [], season: 2026 }
+const changes = []
+function render() {
+  root.render(React.createElement(SeasonCarousel, { ...state, onSelect(year) { changes.push(year); state.season = year; render() } }))
+}
+window.carouselFixture = { changes, set(seasons, season) { state.seasons = seasons; state.season = season; render() } }
+render()
+</script></body></html>
