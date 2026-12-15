@@ -34,12 +34,15 @@ test('unmatched profiles/names remain proposals with no invented IDs or translit
 test('DNS/DSQ retained by existing parser/proposal mechanism',()=>{
  const p=structuredClone(parsed);p.groups[0].rows[0].result.position='DNS';p.groups[0].rows[1].result.position='DSQ';const r=prepareRace(p,editions,[],athletes,normalize,[]);assert.equal(r.counts.WPRO.DNS,1);assert.equal(r.counts.WPRO.DSQ,1)
 })
+const dubaiStandings=JSON.parse(await fs.readFile('scripts/fixtures/official-standings/t100-post-dubai-2026.json','utf8'))
 const tables=[]
 for(const [g,sex]of [['M','men'],['W','women']]){
  const html=await fs.readFile(`scripts/fixtures/official-standings/t100-2026-post-dubai-${sex}.html`,'utf8')
- const approved=JSON.parse(await fs.readFile(`src/data/officialStandings/t100/2026-${sex}.json`))
+ const approved=dubaiStandings.tables.find(t=>t.gender===g)
+ assert.equal(hash(html),approved.snapshotSha256)
  test('fresh T100 '+g+' exact source TOP10 and approved stable IDs',()=>{
   const t=parseFreshTop10(html,g,2026),a=approved.rows.map(r=>({id:r.athleteId,nameEn:r.athleteName,gender:g,countryCode:r.nationalityNormalized})),m=approved.rows.map(r=>({id:r.athleteId,url:r.athleteSourceUrl,approvedBy:'owner'}))
+  assert.deepEqual(t.rows,approved.rows.map(({athleteId,...row})=>row))
   const matched=matchStandings(t,a,m,normalize);assert.deepEqual(matched.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints]),approved.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints]));assert.throws(()=>matchStandings(t,a.slice(1),m,normalize));assert.throws(()=>matchStandings(t,[...a,a[0]],m,normalize))
  })
  test('T100 '+g+' rejects wrong season/missing table/points',()=>{assert.throws(()=>parseFreshTop10(html,g,2025));assert.throws(()=>parseFreshTop10('',g,2026));assert.throws(()=>parseFreshTop10(html.replace('class="points">','class="missing">'),g,2026))})

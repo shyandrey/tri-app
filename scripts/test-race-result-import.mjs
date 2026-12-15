@@ -51,7 +51,7 @@ const athletes=currentAthletes.filter(a=>a.id<=dubaiBaseline.maxAthleteId)
 const raceResults=currentResults.slice(0,dubaiBaseline.resultsCount)
 const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex')
 assert.equal(currentAthletes.length,1170)
-assert.equal(currentResults.length,4633)
+assert.equal(currentResults.length,4676)
 assert.equal(digest(athletes),dubaiBaseline.athletesSha256)
 assert.equal(digest(raceResults),dubaiBaseline.resultsSha256)
 const allRaceEditionViews=currentEditions.map(e=>{
@@ -353,7 +353,8 @@ function historicalCalendarEditions(editions) {
    assert.equal(e.gender,'WPRO+MPRO')
    assert.equal(e.date,'11–12 декабря')
    assert.deepEqual(e.professionalDates,{women:'2026-12-11',men:'2026-12-12'})
-   const {professionalDates,...historical}=e
+   assert.deepEqual(e.sof,{women:94.76,men:93.72})
+   const {professionalDates,sof,...historical}=e
    return {...historical,gender:'ALL',date:'11 декабря'}
   }
   if(e.editionId!=='t100-dubai-2026')return e
@@ -415,4 +416,9 @@ test('Missing localization is reported without blocking verified source rows or 
  assert.deepEqual(proposed.matches,original.matches)
  assert.ok(proposed.localizationReview.length>0)
  assert.ok(proposed.localizationReview.every(r=>r.status==='LOCALIZATION_REVIEW_REQUIRED'&&r.blocking===false))
+})
+
+for(const sof of [{women:94.75,men:93.72},{women:94.76,men:93.71},{women:94.76},{women:94.76,men:93.72,other:90},undefined])test('Qatar SOF historical projection rejects '+JSON.stringify(sof),()=>{
+ const editions=structuredClone(allRaceEditionViews);editions.find(e=>e.editionId==='t100-qatar-2026').sof=sof
+ assert.throws(()=>historicalCalendarEditions(editions),assert.AssertionError)
 })

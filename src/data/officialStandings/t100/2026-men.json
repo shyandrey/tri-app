@@ -6,208 +6,208 @@
   "gender": "M",
   "seasonStatus": "LIVE",
   "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-  "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-  "verifiedAt": "2026-11-15",
+  "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+  "verifiedAt": "2026-12-15",
   "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
   "provenance": {
     "type": "OFFICIAL_HTML_SNAPSHOT",
     "htmlVerified": true,
-    "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-    "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b",
+    "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+    "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d",
     "localApplicationApproval": {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "scope": "OWNER_AUTHORIZED_TOP10_LOCAL_CANDIDATE_ONLY"
     }
   },
   "rows": [
     {
       "officialRank": 1,
+      "officialPoints": 160,
       "athleteName": "Hayden Wilde",
       "nationality": "NZ",
       "nationalityNormalized": "NZ",
-      "officialPoints": 105,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/hayden-wilde",
       "athleteId": 3,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
       }
     },
     {
       "officialRank": 2,
+      "officialPoints": 109,
       "athleteName": "Kyle Smith",
       "nationality": "NZ",
       "nationalityNormalized": "NZ",
-      "officialPoints": 63,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/kyle-smith",
       "athleteId": 32,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
       }
     },
     {
       "officialRank": 3,
-      "athleteName": "Jake Birtwhistle",
-      "nationality": "AU",
-      "nationalityNormalized": "AU",
-      "officialPoints": 59,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/jake-birtwhistle",
-      "athleteId": 17,
-      "identityStatus": "CONFIRMED",
-      "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
-      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
-      "provenance": {
-        "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
-      }
-    },
-    {
-      "officialRank": 4,
-      "athleteName": "Menno Koolhaas",
-      "nationality": "NL",
-      "nationalityNormalized": "NL",
-      "officialPoints": 57,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/menno-koolhaas",
-      "athleteId": 10,
-      "identityStatus": "CONFIRMED",
-      "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
-      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
-      "provenance": {
-        "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
-      }
-    },
-    {
-      "officialRank": 5,
+      "officialPoints": 92,
       "athleteName": "Rico Bogen",
       "nationality": "DE",
       "nationalityNormalized": "DE",
-      "officialPoints": 55,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/rico-bogen",
       "athleteId": 5,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
       }
     },
     {
-      "officialRank": 6,
-      "athleteName": "Mika Noodt",
-      "nationality": "DE",
-      "nationalityNormalized": "DE",
-      "officialPoints": 52,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/mika-noodt",
-      "athleteId": 4,
-      "identityStatus": "CONFIRMED",
-      "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
-      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
-      "provenance": {
-        "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
-      }
-    },
-    {
-      "officialRank": 7,
+      "officialRank": 4,
+      "officialPoints": 90,
       "athleteName": "Lasse Nygaard Priester",
       "nationality": "DE",
       "nationalityNormalized": "DE",
-      "officialPoints": 49,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/lasse-nygaard-priester",
       "athleteId": 11,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
       }
     },
     {
-      "officialRank": 8,
-      "athleteName": "Samuel Dickinson",
-      "nationality": "GB",
-      "nationalityNormalized": "GB",
-      "officialPoints": 47,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/samuel-dickinson",
-      "athleteId": 9,
+      "officialRank": 5,
+      "officialPoints": 85,
+      "athleteName": "Mika Noodt",
+      "nationality": "DE",
+      "nationalityNormalized": "DE",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/mika-noodt",
+      "athleteId": 4,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
       }
     },
     {
-      "officialRank": 9,
-      "athleteName": "Gregor Payet",
-      "nationality": "LU",
-      "nationalityNormalized": "LU",
-      "officialPoints": 44,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/gregor-payet",
-      "athleteId": 19,
+      "officialRank": 6,
+      "officialPoints": 84,
+      "athleteName": "Menno Koolhaas",
+      "nationality": "NL",
+      "nationalityNormalized": "NL",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/menno-koolhaas",
+      "athleteId": 10,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
       }
     },
     {
-      "officialRank": 10,
+      "officialRank": 7,
+      "officialPoints": 72,
       "athleteName": "Henry Räppo",
       "nationality": "EE",
       "nationalityNormalized": "EE",
-      "officialPoints": 42,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/henry-raeppo",
       "athleteId": 93,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-men.html",
-        "snapshotSha256": "43231b10702f2ca173b9349086a56a17c359838ab97a06fdd7ebf15f26eb677b"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
+      }
+    },
+    {
+      "officialRank": 8,
+      "officialPoints": 68,
+      "athleteName": "Gregor Payet",
+      "nationality": "LU",
+      "nationalityNormalized": "LU",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/gregor-payet",
+      "athleteId": 19,
+      "identityStatus": "CONFIRMED",
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
+      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
+      "provenance": {
+        "type": "OFFICIAL_HTML_SNAPSHOT",
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
+      }
+    },
+    {
+      "officialRank": 9,
+      "officialPoints": 59,
+      "athleteName": "Jake Birtwhistle",
+      "nationality": "AU",
+      "nationalityNormalized": "AU",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/jake-birtwhistle",
+      "athleteId": 17,
+      "identityStatus": "CONFIRMED",
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
+      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
+      "provenance": {
+        "type": "OFFICIAL_HTML_SNAPSHOT",
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
+      }
+    },
+    {
+      "officialRank": 10,
+      "officialPoints": 55,
+      "athleteName": "Kurt McDonald",
+      "nationality": "AU",
+      "nationalityNormalized": "AU",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/kurt-mcdonald",
+      "athleteId": 18,
+      "identityStatus": "CONFIRMED",
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
+      "sourceObservedAt": "2026-12-15T13:36:51.572Z",
+      "verifiedAt": "2026-12-15",
+      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
+      "provenance": {
+        "type": "OFFICIAL_HTML_SNAPSHOT",
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/men.html",
+        "snapshotSha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d"
       }
     }
   ]

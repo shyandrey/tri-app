@@ -21,6 +21,8 @@ const bundle=files=>({manifest:{schemaVersion:1,files:Object.fromEntries(Object.
 const fixture=await stage(root)
 const index='src/data/results/index.ts',gen='src/data/athletes/resultAthletes.generated.ts',loc='src/data/athletes/athleteLocalization.json',maps='src/data/athletes/ptoProfileMappings.json'
 await write(fixture,index,(await read(fixture,index)).replace("import { dubai2026Results } from './2026/t100/dubai'\n",'').replace('  ...dubai2026Results,\n',''))
+// Historical Dubai fixture only: exclude later Qatar participation; runtime is untouched.
+await write(fixture,index,(await read(fixture,index)).replace("import { qatar2026Results } from './2026/t100/qatar'\n",'').replace('  ...qatar2026Results,\n',''))
 await write(fixture,gen,(await read(fixture,gen)).split('\n').filter(l=>!/["']?id["']?\s*:\s*2001[678]\b/.test(l)).join('\n'))
 const newAthletes=[{nameEn:'Brooke Gillies',nameRu:'Брук Гиллис',countryCode:'GB',profileUrl:'https://stats.protriathletes.org/athlete/brooke-gillies',identityConfirmed:true},{nameEn:'Enzo Bourdon',nameRu:'Энцо Бурдон',countryCode:'FR',profileUrl:'https://stats.protriathletes.org/athlete/enzo-bourdon',identityConfirmed:true},{nameEn:'Sara Sandrini',nameRu:'Сара Сандрини',countryCode:'IT',profileUrl:'https://stats.protriathletes.org/athlete/sara-sandrini',identityConfirmed:true}]
 const names=JSON.parse(await read(fixture,loc));for(const a of newAthletes)delete names[a.nameEn];await write(fixture,loc,json(names))
