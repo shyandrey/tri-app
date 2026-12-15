@@ -1,6 +1,6 @@
 // Iteration 1 only: write a new external review bundle, never runtime registries.
 import {testContext} from './sports-test-context.mjs'
-import {sealBundle} from './sports-candidate.mjs'
+import {sealBundle,readBundle,verifyBundle} from './sports-candidate.mjs'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import assert from 'node:assert/strict'
@@ -13,12 +13,16 @@ import {parseFreshTop10,serialize} from './prepare-t100-standings.mjs'
 export const hash=x=>createHash('sha256').update(typeof x==='string'?x:JSON.stringify(x)).digest('hex')
 export function parseArgs(args){
  const o={mode:args[0],race:[]};assert.ok(['results','t100'].includes(o.mode),'Mode results or t100 required')
- for(let i=1;i<args.length;i+=2){const k=args[i]?.slice(2),v=args[i+1];assert.ok(args[i]?.startsWith('--')&&['url','race','out','season','after-race','freshness','review','html','test-only','men-html','women-html','fixture-provenance'].includes(k)&&v&&!v.startsWith('--'),'Invalid argument');if(k==='race')o.race.push(v);else{assert.ok(!Object.hasOwn(o,k),'Duplicate option');o[k]=v}}
+ for(let i=1;i<args.length;i+=2){const k=args[i]?.slice(2),v=args[i+1];assert.ok(args[i]?.startsWith('--')&&['url','race','out','season','after-race','freshness','review','html','test-only','men-html','women-html','fixture-provenance','resume-live-bundle'].includes(k)&&v&&!v.startsWith('--'),'Invalid argument');if(k==='race')o.race.push(v);else{assert.ok(!Object.hasOwn(o,k),'Duplicate option');o[k]=v}}
  assert.ok(o.out&&path.isAbsolute(o.out),'New absolute external --out directory required')
  if(o.mode==='results'){o.url=validateSourceURL(o.url);assert.ok(o.race.length&&new Set(o.race).size===o.race.length,'Unique edition IDs required')}
  else{assert.match(o.season??'',/^20\d{2}$/);o.season=Number(o.season);o['after-race']=validateSourceURL(o['after-race']);assert.equal(Number(new URL(o['after-race']).pathname.split('/')[3]),o.season)}
  if(o['men-html']||o['women-html']||o['fixture-provenance'])assert.ok(o.mode==='t100'&&o['test-only']==='true'&&o['men-html']&&o['women-html']&&o['fixture-provenance'],'Offline T100 requires explicit --test-only true and both HTML/provenance inputs')
  if(o['test-only'])assert.equal(o['test-only'],'true')
+ if(o['resume-live-bundle']){
+  assert.ok(o.mode==='t100'&&o.freshness&&path.isAbsolute(o['resume-live-bundle']),'Resume requires t100, absolute bundle path and freshness')
+  for(const key of ['test-only','men-html','women-html','fixture-provenance','html','url','review'])assert.ok(!o[key],'Resume cannot use offline/test/standalone inputs')
+ }
  return o
 }
 export async function fetchSource(url,fetcher=fetch){
@@ -76,6 +80,36 @@ export function verifyFreshness(evidence,tables,afterRace,now=Date.now()){
  assert.equal(evidence.tables?.length,2)
  for(const t of tables){const e=evidence.tables.find(x=>x.sourceUrl===t.sourceUrl);assert.ok(e&&e.sha256===t.source.sha256,'Changed source since freshness review');assert.ok(e.evidenceUrl&&e.explanation,'Missing post-race freshness evidence');const url=new URL(e.evidenceUrl);assert.ok(url.protocol==='https:'&&['stats.protriathletes.org','t100triathlon.com','protriathletes.org','www.protriathletes.org'].includes(url.hostname),'Freshness evidence must be official')}
 }
+export const freshnessBlocker='Post-race freshness not proven: review both snapshot hashes against official post-race evidence and rerun with --freshness; no fallback to old snapshots'
+// Hashes establish local integrity, not a cryptographic proof of network origin.
+export function resumeLiveTables(bundle,o,base,protectedHashes,data,mappings,freshness,now=Date.now()){
+ verifyBundle(bundle)
+ const expected=['men.html','women.html','standings-proposal.json','freshness-template.json','integrity.json','review.json','review.md'].sort()
+ assert.deepEqual(Object.keys(bundle.files).sort(),expected,'Not a canonical freshness-only capture')
+ const parse=name=>JSON.parse(bundle.files[name]),report=parse('review.json'),integrity=parse('integrity.json'),proposal=parse('standings-proposal.json'),template=parse('freshness-template.json')
+ assert.ok(!report.testOnly&&!integrity.testOnly&&!proposal.testOnly,'Test-only bundle forbidden')
+ assert.equal(report.kind,'t100');assert.equal(report.status,'BLOCKED');assert.deepEqual(report.blockers,[freshnessBlocker],'Unrelated preparation blocker')
+ assert.equal(report.sourceMode,'LIVE_GET');assert.equal(report.source,'https://stats.protriathletes.org/t100/standings/{men,women}')
+ assert.equal(report.year,o.season);assert.equal(report.afterRace,o['after-race']);assert.equal(template.afterRace,o['after-race'])
+ assert.equal(report.base,base,'Stale Git baseline');assert.equal(integrity.base,base,'Stale integrity baseline');assert.deepEqual(integrity.protectedFiles,protectedHashes,'Protected source drift')
+ assert.equal(integrity.athletesHash,hash(data.athletes));assert.equal(integrity.resultsHash,hash(data.results))
+ assert.equal(proposal.schemaVersion,1);assert.equal(proposal.approval,'PENDING');assert.equal(proposal.tables.length,2);assert.equal(template.tables.length,2)
+ const tables=[]
+ for(const [gender,sex]of [['M','men'],['W','women']]){
+  const url=`https://stats.protriathletes.org/t100/standings/${sex}`,html=bundle.files[sex+'.html'],old=proposal.tables.find(t=>t.gender===gender),bound=template.tables.find(t=>t.sourceUrl===url)
+  assert.ok(old&&bound,'Missing professional source');assert.equal(old.sourceUrl,url);assert.equal(old.seasonYear,o.season)
+  assert.deepEqual(Object.keys(old.source).sort(),['method','mode','observedAt','sha256','url'].sort(),'Unexpected source provenance')
+  assert.equal(old.source.mode,'LIVE_GET');assert.equal(old.source.method,'OFFICIAL_HTML');assert.equal(old.source.url,url)
+  assert.equal(old.source.sha256,hash(html));assert.equal(bound.sha256,hash(html))
+  const observed=Date.parse(old.source.observedAt)
+  assert.ok(Number.isFinite(observed)&&observed<=now&&now-observed<=86400000,'Stale/future snapshot')
+  assert.ok(Date.parse(freshness?.reviewedAt)>=observed,'Review predates snapshot')
+  const t=matchStandings(parseFreshTop10(html,gender,o.season),data.athletes,mappings,data.normalize);t.source=old.source
+  validateStandingsReview(t);assert.deepEqual(t,old,'Stored proposal differs from exact source replay');tables.push(t)
+ }
+ verifyFreshness(freshness,tables,o['after-race'],now)
+ return tables
+}
 async function runtime(){const server=await createServer({server:{middlewareMode:true,hmr:false,watch:null},appType:'custom',logLevel:'silent'});try{
  const a=await server.ssrLoadModule('/src/data/athletes/index.ts'),r=await server.ssrLoadModule('/src/data/results/index.ts'),e=await server.ssrLoadModule('/src/data/raceEditions.ts'),n=await server.ssrLoadModule('/src/data/athleteIdentity.ts');return {athletes:a.athletes,results:r.raceResults,editions:e.allRaceEditionViews,normalize:n.normalizeAthleteIdentityName}
  }finally{await server.close()}}
@@ -84,7 +118,7 @@ export function reviewMarkdown(r){return `# Sports update — Iteration 1\n\nSta
 async function main(){
  const o=parseArgs(process.argv.slice(2));const context=await testContext();if(o['test-only'])assert.ok(context,'Test-only mode requires committed isolated fixture context');const offline=Boolean(o['men-html']);const fixture=offline?JSON.parse(await fs.readFile(o['fixture-provenance'],'utf8')):null;if(offline)assert.ok(!o.freshness,'Offline fixture cannot claim live freshness');const root=await fs.realpath('.'),out=path.resolve(o.out);const parent=await fs.realpath(path.dirname(out));assert.ok(parent!==root&&!parent.startsWith(root+path.sep),'Review output must be outside repository');await fs.mkdir(out) // refuse overwrite
  const base=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),before=await protectedFiles(),data=await runtime(),mappings=JSON.parse(await fs.readFile('src/data/athletes/ptoProfileMappings.json')).mappings
- const report={schemaVersion:1,...(context?{testOnly:context}:{}),kind:o.mode,base,source:o.url??'https://stats.protriathletes.org/t100/standings/{men,women}',year:o.season??Number(new URL(o.url).pathname.split('/')[3]),status:'BLOCKED',blockers:[],warnings:[],validation:{build:'NOT RUN',source:'PENDING',stableIDs:'PENDING'},files:[],runtimeTargets:[]}
+ const report={schemaVersion:1,...(context?{testOnly:context}:{}),kind:o.mode,base,...(o.mode==='t100'?{sourceMode:offline?'TEST_ONLY_OFFLINE':'LIVE_GET',afterRace:o['after-race']} : {}),source:o.url??'https://stats.protriathletes.org/t100/standings/{men,women}',year:o.season??Number(new URL(o.url).pathname.split('/')[3]),status:'BLOCKED',blockers:[],warnings:[],validation:{build:'NOT RUN',source:'PENDING',stableIDs:'PENDING'},files:[],runtimeTargets:[]}
  const save=async(name,value)=>{await fs.writeFile(path.join(out,name),typeof value==='string'?value:serialize(value),{flag:'wx'});report.files.push(name)}
  try{
  if(o.mode==='results'){
@@ -96,14 +130,17 @@ async function main(){
   await save('proposal.json',{sourceUrl:o.url,sourceSha256:hash(html),observedAt:new Date().toISOString(),sourceMode:o.html?'OFFLINE_SNAPSHOT':'LIVE_GET',title:parsed.title,dates:parsed.dates,editions,groups:parsed.groups,...p})
   if(o.html)report.warnings.push('Offline snapshot: current official availability not verified')
  }else{
+  const resumeBundle=o['resume-live-bundle']?await readBundle(o['resume-live-bundle']):null
+  const resumed=resumeBundle?resumeLiveTables(resumeBundle,o,base,before,data,mappings,JSON.parse(await fs.readFile(o.freshness))):null
+  assert.ok(!resumed||!context,'Test context cannot resume live data')
   const tables=[]
-  for(const [gender,sex]of [['M','men'],['W','women']]){const url=`https://stats.protriathletes.org/t100/standings/${sex}`,html=offline?await fs.readFile(o[sex+'-html'],'utf8'):await fetchSource(url);if(offline){const f=fixture.tables.find(t=>t.gender===gender);assert.ok(f&&f.sourceUrl===url&&f.snapshotSha256===hash(html)&&Number.isFinite(Date.parse(fixture.observedAt)),'Fixture provenance mismatch')}await save(sex+'.html',html);let t=matchStandings(parseFreshTop10(html,gender,o.season),data.athletes,mappings,data.normalize);t.source={method:'OFFICIAL_HTML',url,sha256:hash(html),observedAt:offline?fixture.observedAt:new Date().toISOString(),...(offline?{mode:'TEST_ONLY_OFFLINE',freshness:'NOT_ASSERTED'}:{})};validateStandingsReview(t);if(offline){const f=fixture.tables.find(r=>r.gender===gender);assert.deepEqual(t.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints,r.athleteName,r.nationalityNormalized]),f.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints,r.athleteName,r.nationalityNormalized]),'Fixture rows differ from provenance')}tables.push(t)}
+  for(const [gender,sex]of [['M','men'],['W','women']]){const url=`https://stats.protriathletes.org/t100/standings/${sex}`,html=resumed?resumeBundle.files[sex+'.html']:offline?await fs.readFile(o[sex+'-html'],'utf8'):await fetchSource(url);if(offline){const f=fixture.tables.find(t=>t.gender===gender);assert.ok(f&&f.sourceUrl===url&&f.snapshotSha256===hash(html)&&Number.isFinite(Date.parse(fixture.observedAt)),'Fixture provenance mismatch')}await save(sex+'.html',html);let t=matchStandings(parseFreshTop10(html,gender,o.season),data.athletes,mappings,data.normalize);t.source=resumed?resumed.find(t=>t.gender===gender).source:{method:'OFFICIAL_HTML',url,sha256:hash(html),observedAt:offline?fixture.observedAt:new Date().toISOString(),...(offline?{mode:'TEST_ONLY_OFFLINE',freshness:'NOT_ASSERTED'}:{mode:'LIVE_GET'})};validateStandingsReview(t);if(offline){const f=fixture.tables.find(r=>r.gender===gender);assert.deepEqual(t.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints,r.athleteName,r.nationalityNormalized]),f.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints,r.athleteName,r.nationalityNormalized]),'Fixture rows differ from provenance')}tables.push(t)}
   await save('standings-proposal.json',{schemaVersion:1,approval:'PENDING',tables})
   await save('freshness-template.json',{afterRace:o['after-race'],reviewedBy:null,reviewedAt:null,statement:null,tables:tables.map(t=>({sourceUrl:t.sourceUrl,sha256:t.source.sha256,evidenceUrl:null,explanation:null}))})
   report.counts={MPRO:{top10:10},WPRO:{top10:10}};report.existingAthleteMatches=20;report.runtimeTargets=tables.map(t=>`src/data/officialStandings/t100/${t.seasonYear}-${t.gender==='M'?'men':'women'}.json`)
   report.changes=await Promise.all(tables.map(async(t,i)=>{let previous=null;try{previous=JSON.parse(await fs.readFile(report.runtimeTargets[i]))}catch(e){if(e.code!=='ENOENT')throw e}return {gender:t.gender,before:previous?.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints])??null,after:t.rows.map(r=>[r.athleteId,r.officialRank,r.officialPoints])}}))
   if(offline){await save('fixture-provenance.json',fixture);report.warnings.push('TEST ONLY: historical snapshot, current freshness NOT asserted')}
-  else if(!o.freshness)report.blockers.push('Post-race freshness not proven: review both snapshot hashes against official post-race evidence and rerun with --freshness; no fallback to old snapshots')
+  else if(!o.freshness)report.blockers.push(freshnessBlocker)
   else { const freshness=JSON.parse(await fs.readFile(o.freshness)); verifyFreshness(freshness,tables,o['after-race']); await save('freshness.json',freshness) }
  }
  report.validation.source='PASS (strict parsing; identity/freshness blockers remain explicit)'
