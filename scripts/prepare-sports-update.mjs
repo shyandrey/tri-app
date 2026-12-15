@@ -29,7 +29,17 @@ export async function fetchSource(url,fetcher=fetch){
 export function selectEditions(ids,url,all,parsed,today=new Date().toISOString().slice(0,10)){
  const year=Number(new URL(url).pathname.split('/')[3])
  const editions=ids.map(id=>{const e=all.find(x=>x.editionId===id);assert.ok(e,'Missing edition: explicit review required '+id);assert.equal(e.statsPtoUrl,url,'Edition/source mismatch');assert.equal(Number(e.dateISO.slice(0,4)),year);assert.ok(e.dateISO<=today,'Future edition');
-  assert.ok(parsed.dates.some(d=>{const n=Date.parse(d+' UTC');return Number.isFinite(n)&&new Date(n).toISOString().slice(0,10)===e.dateISO}),'Source date/edition mismatch');return e})
+  const genders=e.gender==='WPRO'?['WPRO']:e.gender==='MPRO'?['MPRO']:e.gender==='WPRO+MPRO'?['WPRO','MPRO']:[]
+  assert.ok(genders.length,'Explicit professional coverage required')
+  for(const gender of genders){
+   const expected=e.professionalDates?.[gender==='WPRO'?'women':'men']??e.dateISO
+   assert.match(expected,/^\d{4}-\d{2}-\d{2}$/)
+   assert.equal(Number(expected.slice(0,4)),year,'Professional date/year mismatch');assert.ok(expected<=today,'Future professional race day')
+   const actual=parsed.professionalDates?.[gender]
+   if(parsed.professionalDates)assert.equal(actual,expected,'Source date/edition mismatch for '+gender)
+   else assert.ok(parsed.dates.length===1&&new Date(Date.parse(parsed.dates[0]+' UTC')).toISOString().slice(0,10)===expected,'Source date/edition mismatch')
+  }
+  return e})
  assert.equal(new Set(editions.map(e=>e.raceId)).size,1,'Mixed race identities')
  const genders=new Set(editions.flatMap(e=>e.gender==='MPRO'?['M']:e.gender==='WPRO'?['W']:e.gender==='WPRO+MPRO'?['M','W']:[]))
  assert.deepEqual([...genders].sort(),parsed.groups.map(g=>g.gender).sort(),'Full professional field coverage required')

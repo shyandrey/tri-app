@@ -11,6 +11,9 @@ export type RaceDistance =
 
 export type RaceGender = 'WPRO' | 'MPRO' | 'WPRO+MPRO' | 'ALL'
 
+// Verified professional race days; dateISO remains the event start.
+export type ProfessionalDates = { women?: string; men?: string }
+
 export type RaceEntity = {
   id: string
   name: string
@@ -28,6 +31,7 @@ export type RaceEdition = {
   series: RaceSeries
   date: string
   dateISO: string
+  professionalDates?: ProfessionalDates
 
   swim: string
   bike: string
@@ -50,6 +54,7 @@ export type Race = {
 
   date: string
   dateISO: string
+  professionalDates?: ProfessionalDates
 
   country: string
   city: string

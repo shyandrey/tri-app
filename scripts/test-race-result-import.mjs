@@ -342,7 +342,20 @@ for(const [label,mutate] of [
 // those fields back into the unchanged historical edition hash.
 function historicalCalendarEditions(editions) {
  assert.equal(editions.filter(e=>e.editionId==='t100-dubai-2026').length,1)
+ assert.equal(editions.filter(e=>e.editionId==='t100-qatar-2026').length,1)
  return editions.map(e=>{
+  // FIX-02: verify the exact approved delta, then project back to the
+  // unchanged historical hash. All other fields remain hash-protected.
+  if(e.editionId==='t100-qatar-2026'){
+   assert.equal(e.id,26)
+   assert.equal(e.raceId,'t100-qatar')
+   assert.equal(e.dateISO,'2026-12-11')
+   assert.equal(e.gender,'WPRO+MPRO')
+   assert.equal(e.date,'11–12 декабря')
+   assert.deepEqual(e.professionalDates,{women:'2026-12-11',men:'2026-12-12'})
+   const {professionalDates,...historical}=e
+   return {...historical,gender:'ALL',date:'11 декабря'}
+  }
   if(e.editionId!=='t100-dubai-2026')return e
   assert.equal(e.gender,'WPRO+MPRO')
   assert.equal(e.description,'Мужской и женский этап T100 Triathlon World Tour 2026 в Дубае.')
@@ -352,6 +365,16 @@ function historicalCalendarEditions(editions) {
 for(const field of ['id','raceId','dateISO','gender','description'])test(`CAL-01 historical edition guard rejects unexpected ${field}`,()=>{
  const editions=structuredClone(allRaceEditionViews)
  editions.find(e=>e.editionId==='t100-dubai-2026')[field]=field==='id'?-1:'Unexpected'
+ assert.throws(()=>{
+  const old=historicalCalendarEditions(editions).map(e=>{if(e.editionId!=='ironman-world-championship-kona-2026')return e;const {sof,...rest}=e;assert.deepEqual(sof,{women:96.82,men:92.79});return rest})
+  assert.equal(createHash('sha256').update(JSON.stringify(old)).digest('hex'),konaBaseline.editionsSha256)
+ },assert.AssertionError)
+})
+
+
+for(const field of ['id','raceId','editionId','dateISO','gender','date','professionalDates','description'])test(`FIX-02 historical edition guard rejects unexpected ${field}`,()=>{
+ const editions=structuredClone(allRaceEditionViews)
+ editions.find(e=>e.editionId==='t100-qatar-2026')[field]=field==='id'?-1:'Unexpected'
  assert.throws(()=>{
   const old=historicalCalendarEditions(editions).map(e=>{if(e.editionId!=='ironman-world-championship-kona-2026')return e;const {sof,...rest}=e;assert.deepEqual(sof,{women:96.82,men:92.79});return rest})
   assert.equal(createHash('sha256').update(JSON.stringify(old)).digest('hex'),konaBaseline.editionsSha256)

@@ -26,7 +26,9 @@ test('older dataset and appended completed race move clock automatically; DNF re
 })
 test('production ranking/sort/country strength are deterministic and share dataset clock defaults',()=>{
  const asOf=clock(athletes,raceResults,editions)
- assert.equal(asOf.toISOString(),'2026-10-10T12:00:00.000Z')
+ // Current reviewed dataset includes Dubai 2026 (41 results).
+ // Update this fixture expectation only with a reviewed results import.
+ assert.equal(asOf.toISOString(),'2026-11-14T12:00:00.000Z')
  const explicit=calculate(athletes,raceResults,editions,asOf)
  assert.deepEqual(calculate(athletes,raceResults,editions),explicit)
  assert.deepEqual(calculate(athletes,raceResults,editions),explicit)
