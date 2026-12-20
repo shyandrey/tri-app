@@ -14,6 +14,7 @@ const CURRENT_SEASON = 2026
 
 const currentSeasonSofByRaceId: Record<string, { women?: number; men?: number }> = {
   't100-dubai': { women: 92.11, men: 91.03 },
+  't100-qatar': { women: 94.76, men: 93.72 },
   'ironman-new-zealand': {"women":88.05,"men":83.63},
   'ironman-70-3-geelong': {"women":81.01,"men":92.19},
   'ironman-70-3-oceanside': {"women":92.75,"men":92.74},
@@ -53,6 +54,7 @@ const currentSeasonEditions: RaceEdition[] = legacyRaces.map((race) => ({
   series: race.series,
   date: race.date,
   dateISO: race.dateISO,
+  professionalDates: race.professionalDates,
   ...((getRaceId(race.id) === 't100-spain' || getRaceId(race.id).includes('world-championship')) ? { city: race.city, country: race.country } : {}),
   swim: race.swim,
   bike: race.bike,
@@ -140,6 +142,7 @@ function editionToView(edition: RaceEdition, index: number): RaceEditionView {
     distance: entity.distance,
     date: edition.date,
     dateISO: edition.dateISO,
+    professionalDates: edition.professionalDates,
     dateEndISO: edition.dateEndISO,
     dateKind: edition.dateKind,
     designation: getRaceDesignation(edition),

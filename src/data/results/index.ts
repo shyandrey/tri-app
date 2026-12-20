@@ -1,3 +1,4 @@
+import { qatar2026Results } from './2026/t100/qatar'
 import { dubai2026Results } from './2026/t100/dubai'
 import type { RaceResult } from '../../types/RaceResult'
 import { athleteCountryCodes } from '../athleteCountries'
@@ -156,6 +157,7 @@ const allResults = [
   ...frenchRiviera2026Results,
   ...kona2026Results,
   ...dubai2026Results,
+  ...qatar2026Results,
 ]
 
 // Result IDs are internal row identifiers, not source data. Assign them once after

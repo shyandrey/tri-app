@@ -35,7 +35,7 @@ for(const year of [2024,2025,2026])test(`Roth ${year} contributes real finishes 
 test('empty2027 editions leave complete ranking and historical data unchanged',()=>{
  assert.deepEqual(ranking.calculateAthleteRanking(sports.athletes,sports.linkedRaceResults,all),ranking.calculateAthleteRanking(sports.athletes,sports.linkedRaceResults,all.filter(r=>r.year<2027)))
  assert.equal(execFileSync('git',['diff','HEAD','--','src/utils/athleteRanking.ts','src/data/results','src/data/athletes','src/data/officialStandings/ironman','src/data/officialStandings/t100'],{encoding:'utf8'}),'')
- assert.equal(new Set(sports.linkedRaceResults.map(r=>r.id)).size,4633)
+ assert.equal(new Set(sports.linkedRaceResults.map(r=>r.id)).size,4676)
 })
 test('Roth appears in every calendar year; official Standings remain IM/T100 only',()=>{
  for(const season of [2024,2025,2026,2027]){const root=Calendar({races:data.calendarRaceEditions,searchRaces:all,viewState:{season,search:'',filter:'Все',timeFilter:'all',openArchiveYears:[]},onViewStateChange(){},onBack(){},onNavigate(){},onRaceClick(){}});const cards=[];function walk(n){if(Array.isArray(n))return n.forEach(walk);if(!n||typeof n!=='object')return;if(n.type?.name==='RaceCard')cards.push(n);walk(n.props?.children)}walk(root);assert.ok(cards.some(c=>/Challenge Roth/.test(c.props.name)))}

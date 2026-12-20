@@ -1,4 +1,5 @@
-import { getRaceDateText, getRaceDayLabel, getMoscowDateISO } from '../utils/raceDate'
+import { nearestUpcomingEdition, showcaseDayLabel } from './homeShowcaseLabel'
+import { getRaceDateText, getMoscowDateISO } from '../utils/raceDate'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { usePageState } from '../navigation/usePageState'
 import type { RaceEditionView } from '../types/Race'
@@ -35,6 +36,7 @@ function splitShowcaseName(name: string) {
 }
 
 export default function HomeShowcase({ today = getMoscowDateISO(), races, onRaceClick, getRaceName }: HomeShowcaseProps) {
+  const nearest = nearestUpcomingEdition(races, today)
   const trackRef = useRef<HTMLDivElement>(null)
   const cardRefs = useRef<Array<HTMLElement | null>>([])
   const activeIndexRef = useRef(0)
@@ -142,11 +144,11 @@ export default function HomeShowcase({ today = getMoscowDateISO(), races, onRace
           const [seriesName, locationName] = splitShowcaseName(showcaseName)
           const showcaseImage = imageByEditionId.get(race.editionId)
           const genderLabel = getRaceGenderLabel(race.gender)
-          const dayLabel = getRaceDayLabel(race.dateISO, today)
+          const dayLabel = showcaseDayLabel(race, today, nearest)
 
           return (
             <article
-              className={`showcase-card showcase-card--${index + 1}${showcaseImage ? ' showcase-card--has-image' : ''}`}
+              className={`showcase-card showcase-card--${index + 1}${showcaseImage ? ' showcase-card--has-image' : ''}${race.series === 'Challenge' ? ' showcase-card--roth' : ''}`}
               key={`showcase-${race.editionId}`}
               ref={(node) => { cardRefs.current[index] = node }}
               onClick={() => onRaceClick(race)}

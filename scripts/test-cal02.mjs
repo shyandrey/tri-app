@@ -99,7 +99,7 @@ test('historical and future deep links resolve exact editions and results still 
     assert.equal(await initialTelegramHash(() => '', { initDataUnsafe: { start_param: `race_${id}` } }, exists), `#/race/${id}`)
   }
   assert.ok(results.raceResults.every(r => all.some(e => e.editionId === r.raceEditionId)))
-  assert.equal(new Set(results.raceResults.map(r => r.id)).size, 4633)
+  assert.equal(new Set(results.raceResults.map(r => r.id)).size, 4676)
 })
 test('historical results, athlete registry, ranking and edition identity sources remain byte-identical', () => {
   const paths = ['src/data/results', 'src/data/athletes', 'src/data/raceIdentity.ts', 'src/data/races.ts', 'src/utils/athleteRanking.ts']
