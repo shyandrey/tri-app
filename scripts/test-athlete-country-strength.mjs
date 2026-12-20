@@ -107,11 +107,11 @@ test('Back restores legacy selection as canonical active chip, query, gender and
 
 test('production status uses full matching totals while only the visible slice is rendered',()=>{
  for(const [ui,visible,total] of [
-  [{genderFilter:'W'},50,417],
-  [{genderFilter:'W',athleteVisibleCount:100},100,417],
-  [{genderFilter:'M',countryFilter:'FR'},50,59],
+  [{genderFilter:'W'},50,419],
+  [{genderFilter:'W',athleteVisibleCount:100},100,419],
+  [{genderFilter:'M',countryFilter:'FR'},50,60],
   [{genderFilter:'W',countryFilter:'FR'},24,24],
-  [{countryFilter:'FR',athleteVisibleCount:100},83,83],
+  [{countryFilter:'FR',athleteVisibleCount:100},84,84],
  ]) {
   const html=render(ui)
   assert.equal((html.match(/class="athlete-card athlete-card--profile"/g)||[]).length,visible)

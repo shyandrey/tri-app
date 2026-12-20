@@ -43,3 +43,9 @@
 @media (prefers-reduced-motion: reduce) {
   .home-showcase__track { scroll-behavior: auto; }
 }
+
+/* Roth identity accent; photographic banners and shared card surfaces are retained. */
+.showcase-card--roth .showcase-card__tag:first-child {
+  color: #FF3542;
+  border-color: currentColor;
+}

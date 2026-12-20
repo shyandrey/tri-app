@@ -30,6 +30,22 @@ npm run sports:prepare -- t100 --season <year> \
 
 Команда читает официальные `/t100/standings/men` и `/women`, не PTO World Ranking. Первый проход без freshness выдаёт BLOCKED: fetch time не доказывает включение гонки. Проверьте сезон и post-race evidence, заполните копию `freshness-template.json` (`reviewedBy`, `reviewedAt`, `statement`, source evidence URL/explanation), сохранив hashes обоих HTML. Повторите команду в **новый** каталог с `--freshness /absolute/reviewed-freshness.json`. При изменении snapshots или истечении 24 часов требуется новая проверка; нельзя менять дату механически. Если официальные standings ещё не обновились — отложите их, не вычисляйте points самостоятельно.
 
+### Завершение review сохранённого LIVE snapshot
+
+Для нового live bundle, остановленного **только** на отсутствии freshness, используйте те же проверенные байты без повторного GET:
+
+```bash
+npm run sports:prepare -- t100 --season <year> \
+  --after-race https://stats.protriathletes.org/race/<verified-slug>/<year>/results \
+  --resume-live-bundle /absolute/original-live-review \
+  --freshness /absolute/reviewed-freshness.json \
+  --out /absolute/new-resumed-review
+```
+
+Сначала сравните сохранённые TOP10 с официальными post-race publications и заполните freshness с точными HTML SHA256. Resume проверяет readBundle/digests, LIVE_GET provenance, исходный after-race/season/URL, Git HEAD и полный набор protected hashes; повторно парсит HTML и сверяет весь proposal. Возраст обоих snapshots и freshness-review — не более24 часов; future timestamps и review до capture запрещены. Исходные observedAt сохраняются. Новый bundle запечатывается отдельно, старый не меняется. Canonical sports:plan/apply используют его обычным образом; resume не является разрешением на apply.
+
+Старые bundles без explicit live provenance, другие BLOCKED причины, test-only/offline inputs и standalone HTML не принимаются. После нового tooling commit нужен новый live capture; SHA/manifests старых bundles не переписывать. Хеши защищают целостность локальных evidence, но не являются цифровой подписью источника или owner approval. Нельзя нормализовать volatile HTML ради прохождения guard.
+
 Сохраняются официальные positions/order/points/ties, existing IDs, русские имена, flags и исторические сезоны. IRONMAN standings пока имеют только reviewed input interface; автоматический apply для них не реализован. По возможности включайте результаты и свежие T100 standings в один кандидат.
 
 ## Plan → approval → apply

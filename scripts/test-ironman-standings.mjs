@@ -48,7 +48,7 @@ test('all proposed IDs/genders/countries and independent historical tuples match
   try{
     const d=await server.ssrLoadModule('/src/sports/data.ts');const {localizeAthlete}=await server.ssrLoadModule('/src/data/athletes/localization.ts')
     const mappings=JSON.parse(await fs.readFile('src/data/athletes/ptoProfileMappings.json','utf8')).mappings
-    assert.equal(d.athletes.length,1167);assert.equal(d.linkedRaceResults.length,4592)
+    assert.equal(d.athletes.length,1170);assert.equal(d.linkedRaceResults.length,4676)
     const nameIds=new Map()
     for(const t of Object.values(tables))for(const r of t.rows){
       const a=d.athletes.find(a=>a.id===r.proposedAthleteId),e=approved.identityEvidence[r.athleteName];assert.ok(a)

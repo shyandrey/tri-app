@@ -1,0 +1,15 @@
+
+export function resolveStandingSeason(
+  tables: readonly OfficialTable[],
+  activeSeason: number,
+  series: OfficialSeries,
+  gender: StandingGender,
+  selectedSeason: number,
+): StandingSeason {
+  const explicit = standingSeasons.find(year => year === selectedSeason)
+  if (explicit !== undefined) return explicit
+  const eligible = standingSeasons.filter(year => year <= activeSeason)
+  return eligible.findLast(year => tables.some(table =>
+    table.seasonYear === year && table.series === series && table.gender === gender && table.rows.length > 0,
+  )) ?? eligible.at(-1) ?? standingSeasons[0]
+}

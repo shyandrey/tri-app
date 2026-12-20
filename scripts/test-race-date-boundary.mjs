@@ -44,3 +44,11 @@ for(const [instant,present] of [['2026-11-13T21:00:00.000Z',true],['2026-11-14T2
   assert.equal(html.includes('Saudi Arabia T100'),false)
  }
 })
+
+for(const [instant,present] of [['2026-12-11T21:00:00.000Z',true],['2026-12-12T20:59:59.999Z',true],['2026-12-12T21:00:00.000Z',false]])test(`Qatar Home/Showcase retain complete professional event at ${instant}`,t=>{
+ t.mock.timers.enable({apis:['Date'],now:new Date(instant)})
+ const home=renderToStaticMarkup(createElement(AppScreen,{route:{page:'home'},navigate(){},back(){}}))
+ assert.equal(home.includes('aria-label="Открыть Qatar T100 Final"'),present)
+ assert.equal(home.includes('aria-label="Открыть гонку: Qatar T100 Final, 11 – 12 декабря"'),present)
+ assert.equal(JSON.stringify(allRaceEditionViews),before)
+})

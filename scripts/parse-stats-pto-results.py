@@ -4,6 +4,7 @@ Python standard library only; stdin HTML -> stdout JSON. No network or writes.
 import json
 import re
 import sys
+from datetime import date
 from html.parser import HTMLParser
 
 
@@ -56,6 +57,34 @@ def time_value(value):
     if not re.fullmatch(r'(?:\d+:)?\d{1,2}:[0-5]\d', value):
         raise ValueError('Unknown time: ' + value)
     return value
+
+
+def source_dates(html):
+    headers = re.findall(r'<b>(Dates?):</b>\s*([^<]+)', html)
+    if len(headers) != 1:
+        raise ValueError('Missing or ambiguous source date header')
+    label, value = headers[0]
+    months = dict(zip('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(), range(1, 13)))
+
+    def iso(text):
+        match = re.fullmatch(r'(\d{1,2}) ([A-Z][a-z]{2}) (\d{4})', clean(text))
+        if not match or match[2] not in months:
+            raise ValueError('Malformed source date')
+        return date(int(match[3]), months[match[2]], int(match[1])).isoformat()
+
+    if label == 'Date':
+        iso(value)
+        return {'dates': [value]}
+    dates = {}
+    for part in value.split('|'):
+        match = re.fullmatch(r'\s*(.*?)\s+\((FPRO|WPRO|MPRO)\)\s*', part)
+        if not match:
+            raise ValueError('Malformed gender-specific date')
+        gender = 'WPRO' if match[2] == 'FPRO' else match[2]
+        if gender in dates:
+            raise ValueError('Duplicate gender-specific date')
+        dates[gender] = iso(match[1])
+    return {'dates': [], 'professionalDates': dates}
 
 
 def parse(html):
@@ -128,7 +157,7 @@ def parse(html):
         groups.append(group)
     if len({g['gender'] for g in groups}) != len(groups):
         raise ValueError('Duplicate gender tables')
-    return {'title': title[0], 'dates': re.findall(r'<b>Date:</b>\s*([^<]+)', html), 'groups': groups}
+    return {'title': title[0], **source_dates(html), 'groups': groups}
 
 
 if __name__ == '__main__':

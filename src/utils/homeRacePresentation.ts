@@ -73,6 +73,7 @@ export function groupRacesForHome(races: RaceEditionView[]) {
 export function homeRaceDisplayDates(race: HomeRace) {
   return {
     dateISO: race.displayDateStartISO ?? race.dateISO,
+    professionalDates: race.professionalDates,
     dateEndISO: race.displayDateStartISO ? race.dateISO : race.dateEndISO,
   }
 }

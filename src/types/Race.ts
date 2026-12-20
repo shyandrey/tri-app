@@ -13,6 +13,9 @@ export type RaceGender = 'WPRO' | 'MPRO' | 'WPRO+MPRO' | 'ALL' | 'UNKNOWN'
 
 export type RaceDesignation = 'regular' | 'world_championship_70_3' | 'world_championship_ironman' | 'continental_championship' | 'series_final'
 
+// Verified professional race days; dateISO remains the event start.
+export type ProfessionalDates = { women?: string; men?: string }
+
 export type RaceEntity = {
   id: string
   name: string
@@ -34,6 +37,7 @@ export type RaceEdition = {
   series: RaceSeries
   date: string
   dateISO: string
+  professionalDates?: ProfessionalDates
   dateEndISO?: string
   dateKind?: string
   designation?: RaceDesignation
@@ -61,6 +65,7 @@ export type Race = {
 
   date: string
   dateISO: string
+  professionalDates?: ProfessionalDates
   dateEndISO?: string
   dateKind?: string
   designation?: RaceDesignation

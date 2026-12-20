@@ -1,3 +1,4 @@
+import {projectMultiSeasonEditions} from './calendar-integrity-contract.mjs'
 import { projectHistoricalBiographies } from './approved-biography-contract.mjs'
 import test from 'node:test'
 import assert from 'node:assert/strict'
@@ -51,10 +52,10 @@ const athletes=currentAthletes.filter(a=>a.id<=dubaiBaseline.maxAthleteId)
 const raceResults=currentResults.slice(0,dubaiBaseline.resultsCount)
 const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex')
 assert.equal(currentAthletes.length,1170)
-assert.equal(currentResults.length,4633)
+assert.equal(currentResults.length,4676)
 assert.equal(digest(athletes),dubaiBaseline.athletesSha256)
 assert.equal(digest(raceResults),dubaiBaseline.resultsSha256)
-const allRaceEditionViews=currentEditions.map(e=>{
+const allRaceEditionViews=projectMultiSeasonEditions(currentEditions).map(e=>{
  if(e.editionId!=='t100-dubai-2026')return e
  assert.deepEqual(e.sof,{women:92.11,men:91.03})
  return {...e,sof:undefined}
@@ -342,7 +343,21 @@ for(const [label,mutate] of [
 // those fields back into the unchanged historical edition hash.
 function historicalCalendarEditions(editions) {
  assert.equal(editions.filter(e=>e.editionId==='t100-dubai-2026').length,1)
+ assert.equal(editions.filter(e=>e.editionId==='t100-qatar-2026').length,1)
  return editions.map(e=>{
+  // FIX-02: verify the exact approved delta, then project back to the
+  // unchanged historical hash. All other fields remain hash-protected.
+  if(e.editionId==='t100-qatar-2026'){
+   assert.equal(e.id,26)
+   assert.equal(e.raceId,'t100-qatar')
+   assert.equal(e.dateISO,'2026-12-11')
+   assert.equal(e.gender,'WPRO+MPRO')
+   assert.equal(e.date,'11–12 декабря')
+   assert.deepEqual(e.professionalDates,{women:'2026-12-11',men:'2026-12-12'})
+   assert.deepEqual(e.sof,{women:94.76,men:93.72})
+   const {professionalDates,sof,...historical}=e
+   return {...historical,gender:'ALL',date:'11 декабря'}
+  }
   if(e.editionId!=='t100-dubai-2026')return e
   assert.equal(e.gender,'WPRO+MPRO')
   assert.equal(e.description,'Мужской и женский этап T100 Triathlon World Tour 2026 в Дубае.')
@@ -352,6 +367,16 @@ function historicalCalendarEditions(editions) {
 for(const field of ['id','raceId','dateISO','gender','description'])test(`CAL-01 historical edition guard rejects unexpected ${field}`,()=>{
  const editions=structuredClone(allRaceEditionViews)
  editions.find(e=>e.editionId==='t100-dubai-2026')[field]=field==='id'?-1:'Unexpected'
+ assert.throws(()=>{
+  const old=historicalCalendarEditions(editions).map(e=>{if(e.editionId!=='ironman-world-championship-kona-2026')return e;const {sof,...rest}=e;assert.deepEqual(sof,{women:96.82,men:92.79});return rest})
+  assert.equal(createHash('sha256').update(JSON.stringify(old)).digest('hex'),konaBaseline.editionsSha256)
+ },assert.AssertionError)
+})
+
+
+for(const field of ['id','raceId','editionId','dateISO','gender','date','professionalDates','description'])test(`FIX-02 historical edition guard rejects unexpected ${field}`,()=>{
+ const editions=structuredClone(allRaceEditionViews)
+ editions.find(e=>e.editionId==='t100-qatar-2026')[field]=field==='id'?-1:'Unexpected'
  assert.throws(()=>{
   const old=historicalCalendarEditions(editions).map(e=>{if(e.editionId!=='ironman-world-championship-kona-2026')return e;const {sof,...rest}=e;assert.deepEqual(sof,{women:96.82,men:92.79});return rest})
   assert.equal(createHash('sha256').update(JSON.stringify(old)).digest('hex'),konaBaseline.editionsSha256)
@@ -392,4 +417,9 @@ test('Missing localization is reported without blocking verified source rows or 
  assert.deepEqual(proposed.matches,original.matches)
  assert.ok(proposed.localizationReview.length>0)
  assert.ok(proposed.localizationReview.every(r=>r.status==='LOCALIZATION_REVIEW_REQUIRED'&&r.blocking===false))
+})
+
+for(const sof of [{women:94.75,men:93.72},{women:94.76,men:93.71},{women:94.76},{women:94.76,men:93.72,other:90},undefined])test('Qatar SOF historical projection rejects '+JSON.stringify(sof),()=>{
+ const editions=structuredClone(allRaceEditionViews);editions.find(e=>e.editionId==='t100-qatar-2026').sof=sof
+ assert.throws(()=>historicalCalendarEditions(editions),assert.AssertionError)
 })

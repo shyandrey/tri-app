@@ -1,0 +1,20 @@
+{
+  "afterRace": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
+  "reviewedBy": "Codex; owner-authorized conditional freshness review, independently reviewed official publications supplied by owner",
+  "reviewedAt": "2026-12-15T13:37:01.087404+00:00",
+  "statement": "All 20 ranks and points exactly match official T100 2026 Final Season Standings published after Qatar. Name case/diacritics preserved; Jacob/Jake Birtwhistle verified using official WT profile and PTO profile, ID17 unchanged. Owner explicitly authorized freshness confirmation conditional on exact correspondence; this review confirms that condition. No points calculated.",
+  "tables": [
+    {
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/men",
+      "sha256": "e0361ba59619b0de73c2833bfa04b8aee322e8d851cb65a987233c88af1fc87d",
+      "evidenceUrl": "https://t100triathlon.com/media-releases/hayden-wilde-back-to-back-t100-world-champion-after-victory-at-the-qatar-t100-world-championship-final/",
+      "explanation": "Official publication explicitly labels 2026 Final Season Standings after Qatar. All ten ranks and points match the bound snapshot; comparison and source hashes retained in publication-comparison.json."
+    },
+    {
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
+      "sha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa",
+      "evidenceUrl": "https://t100triathlon.com/media-releases/julie-derron-2026-t100-world-champion-after-qatar-t100-victory/",
+      "explanation": "Official publication explicitly labels 2026 Final Season Standings after Qatar. All ten ranks and points match the bound snapshot; comparison and source hashes retained in publication-comparison.json."
+    }
+  ]
+}
