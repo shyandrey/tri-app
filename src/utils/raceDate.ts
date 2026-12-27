@@ -17,10 +17,22 @@ export function isUsableRaceDate(date?: string): date is string {
   return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === date
 }
 
+type RaceDates = Pick<Race, 'dateISO' | 'dateEndISO' | 'professionalDates'>
+
+// The event remains ongoing through its last verified professional race day.
+// Keep the explicit event end when it extends beyond those professional days.
+function getEventEndDate(race: RaceDates) {
+  let end = isUsableRaceDate(race.dateEndISO) ? race.dateEndISO : race.dateISO
+  for (const date of [race.professionalDates?.women, race.professionalDates?.men]) {
+    if (isUsableRaceDate(date) && (!isUsableRaceDate(end) || date > end)) end = date
+  }
+  return end
+}
+
 const raceDateFormatters = new Map<string, Intl.DateTimeFormat>()
 
 export function getRaceDateText(
-  race: Pick<Race, 'dateISO' | 'dateEndISO'>,
+  race: RaceDates,
   { locale = 'ru-RU', includeYear = false }: { locale?: string; includeYear?: boolean } = {},
 ) {
   const russian = new Intl.Locale(locale).language === 'ru'
@@ -29,7 +41,8 @@ export function getRaceDateText(
   const first = start ?? end
   if (!first) return russian ? raceDatePendingLabel : 'Date to be confirmed'
 
-  const last = end && end > first ? end : first
+  const eventEnd = getEventEndDate(race)
+  const last = isUsableRaceDate(eventEnd) && eventEnd > first ? eventEnd : first
   const crossYear = first.slice(0, 4) !== last.slice(0, 4)
   const showYear = crossYear || (includeYear && !russian)
   const key = `${locale}/${showYear}`
@@ -51,7 +64,7 @@ export function getRaceDateText(
 }
 
 export function isRaceFinished(race: Race, today = getMoscowDateISO()) {
-  const last = isUsableRaceDate(race.dateEndISO) ? race.dateEndISO : race.dateISO
+  const last = getEventEndDate(race)
   return isUsableRaceDate(last) && last < today
 }
 

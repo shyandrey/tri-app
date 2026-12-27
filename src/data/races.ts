@@ -456,8 +456,9 @@ export const races: Race[] = [
     name: 'Qatar T100 Final',
     series: 'Triathlon World Tour',
     distance: 'T100',
-    date: '11 декабря',
+    date: '11–12 декабря',
     dateISO: '2026-12-11',
+    professionalDates: { women: '2026-12-11', men: '2026-12-12' },
     country: 'Катар',
     city: 'Лусаил',
     swim: '2 км',
@@ -465,7 +466,7 @@ export const races: Race[] = [
     run: '18 км',
     description:
       'Финал T100 Triathlon World Tour 2026 с участием мужчин и женщин.',
-    gender: 'ALL',
+    gender: 'WPRO+MPRO',
     sourceUrl:
       'https://t100triathlon.com/pro-racing/',
   },

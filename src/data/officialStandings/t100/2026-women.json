@@ -6,208 +6,208 @@
   "gender": "W",
   "seasonStatus": "LIVE",
   "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-  "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-  "verifiedAt": "2026-11-15",
+  "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+  "verifiedAt": "2026-12-15",
   "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
   "provenance": {
     "type": "OFFICIAL_HTML_SNAPSHOT",
     "htmlVerified": true,
-    "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-    "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839",
+    "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+    "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa",
     "localApplicationApproval": {
-      "date": "2026-11-15",
+      "date": "2026-12-15",
       "scope": "OWNER_AUTHORIZED_TOP10_LOCAL_CANDIDATE_ONLY"
     }
   },
   "rows": [
     {
       "officialRank": 1,
-      "athleteName": "Georgia Taylor-Brown",
-      "nationality": "GB",
-      "nationalityNormalized": "GB",
-      "officialPoints": 96,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/georgia-taylor-brown",
-      "athleteId": 105,
-      "identityStatus": "CONFIRMED",
-      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
-      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
-      "provenance": {
-        "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
-      }
-    },
-    {
-      "officialRank": 2,
+      "officialPoints": 145,
       "athleteName": "Julie Derron",
       "nationality": "CH",
       "nationalityNormalized": "CH",
-      "officialPoints": 90,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/julie-derron",
       "athleteId": 102,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
+      }
+    },
+    {
+      "officialRank": 2,
+      "officialPoints": 126,
+      "athleteName": "Georgia Taylor-Brown",
+      "nationality": "GB",
+      "nationalityNormalized": "GB",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/georgia-taylor-brown",
+      "athleteId": 105,
+      "identityStatus": "CONFIRMED",
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
+      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
+      "provenance": {
+        "type": "OFFICIAL_HTML_SNAPSHOT",
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
       }
     },
     {
       "officialRank": 3,
-      "athleteName": "Nicole Van der Kaay",
-      "nationality": "NZ",
-      "nationalityNormalized": "NZ",
-      "officialPoints": 63,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/nicole-van-der-kaay",
-      "athleteId": 123,
-      "identityStatus": "CONFIRMED",
-      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
-      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
-      "provenance": {
-        "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
-      }
-    },
-    {
-      "officialRank": 4,
+      "officialPoints": 103,
       "athleteName": "Imogen Simmonds",
       "nationality": "CH",
       "nationalityNormalized": "CH",
-      "officialPoints": 62,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/imogen-simmonds",
       "athleteId": 112,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
+      }
+    },
+    {
+      "officialRank": 4,
+      "officialPoints": 90,
+      "athleteName": "Nicole Van der Kaay",
+      "nationality": "NZ",
+      "nationalityNormalized": "NZ",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/nicole-van-der-kaay",
+      "athleteId": 123,
+      "identityStatus": "CONFIRMED",
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
+      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
+      "provenance": {
+        "type": "OFFICIAL_HTML_SNAPSHOT",
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
       }
     },
     {
       "officialRank": 5,
-      "athleteName": "Bianca Bogen",
-      "nationality": "DE",
-      "nationalityNormalized": "DE",
-      "officialPoints": 54,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/bianca-bogen",
-      "athleteId": 121,
-      "identityStatus": "CONFIRMED",
-      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
-      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
-      "provenance": {
-        "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
-      }
-    },
-    {
-      "officialRank": 6,
+      "officialPoints": 85,
       "athleteName": "Sara Pérez Sala",
       "nationality": "ES",
       "nationalityNormalized": "ES",
-      "officialPoints": 48,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/sara-perez-sala",
       "athleteId": 116,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
       }
     },
     {
-      "officialRank": 7,
-      "athleteName": "Alanis Siffert",
-      "nationality": "CH",
-      "nationalityNormalized": "CH",
-      "officialPoints": 47,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/alanis-siffert",
-      "athleteId": 111,
-      "identityStatus": "CONFIRMED",
-      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
-      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
-      "provenance": {
-        "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
-      }
-    },
-    {
-      "officialRank": 8,
+      "officialRank": 6,
+      "officialPoints": 74,
       "athleteName": "Kate Waugh",
       "nationality": "GB",
       "nationalityNormalized": "GB",
-      "officialPoints": 41,
       "athleteSourceUrl": "https://stats.protriathletes.org/athlete/kate-waugh",
       "athleteId": 101,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
+      }
+    },
+    {
+      "officialRank": 7,
+      "officialPoints": 72,
+      "athleteName": "Bianca Bogen",
+      "nationality": "DE",
+      "nationalityNormalized": "DE",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/bianca-bogen",
+      "athleteId": 121,
+      "identityStatus": "CONFIRMED",
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
+      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
+      "provenance": {
+        "type": "OFFICIAL_HTML_SNAPSHOT",
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
+      }
+    },
+    {
+      "officialRank": 8,
+      "officialPoints": 69,
+      "athleteName": "Caroline Pohle",
+      "nationality": "DE",
+      "nationalityNormalized": "DE",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/carolin-pohle",
+      "athleteId": 117,
+      "identityStatus": "CONFIRMED",
+      "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
+      "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
+      "provenance": {
+        "type": "OFFICIAL_HTML_SNAPSHOT",
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
       }
     },
     {
       "officialRank": 9,
-      "athleteName": "Audrey Merle",
-      "nationality": "FR",
-      "nationalityNormalized": "FR",
-      "officialPoints": 41,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/audrey-merle",
-      "athleteId": 127,
+      "officialPoints": 61,
+      "athleteName": "Alanis Siffert",
+      "nationality": "CH",
+      "nationalityNormalized": "CH",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/alanis-siffert",
+      "athleteId": 111,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
       }
     },
     {
       "officialRank": 10,
-      "athleteName": "Taylor Spivey",
-      "nationality": "US",
-      "nationalityNormalized": "US",
-      "officialPoints": 40,
-      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/taylor-spivey",
-      "athleteId": 118,
+      "officialPoints": 57,
+      "athleteName": "Audrey Merle",
+      "nationality": "FR",
+      "nationalityNormalized": "FR",
+      "athleteSourceUrl": "https://stats.protriathletes.org/athlete/audrey-merle",
+      "athleteId": 127,
       "identityStatus": "CONFIRMED",
       "sourceUrl": "https://stats.protriathletes.org/t100/standings/women",
-      "sourceObservedAt": "2026-11-15T19:10:57.558438+00:00",
-      "verifiedAt": "2026-11-15",
+      "sourceObservedAt": "2026-12-15T13:36:52.289Z",
+      "verifiedAt": "2026-12-15",
       "sourceVerificationStatus": "OFFICIAL_HTML_VERIFIED",
       "provenance": {
         "type": "OFFICIAL_HTML_SNAPSHOT",
-        "snapshot": "scripts/fixtures/official-standings/t100-2026-post-dubai-women.html",
-        "snapshotSha256": "e51d7ae23e468c62d420d1fe4d2d4dc2a231807f9e4a85a66aab561cc4bfc839"
+        "snapshot": "scripts/fixtures/sports-updates/e331a77e1b799338c49d/women.html",
+        "snapshotSha256": "6989a0197bb044918cd8152ae7458251a227f7987abb2e65a94b7d52ddbaa0aa"
       }
     }
   ]

@@ -24,7 +24,7 @@ test('date, final completion and year rollover cannot promote configured season'
 })
 test('Calendar defaults to same primary as Home; explicit historical selection remains available',()=>{
  const root=calendar.default({races:data.calendarRaceEditions,searchRaces:data.allRaceEditionViews,viewState:{search:'',filter:'Все',timeFilter:'all',openArchiveYears:[]},onViewStateChange(){},onBack(){},onRaceClick(){},onNavigate(){}})
- const selected=[];function walk(n){if(Array.isArray(n))return n.forEach(walk);if(!n||typeof n!=='object')return;if(n.props?.['aria-pressed']===true&&typeof n.props.children==='number')selected.push(n.props.children);walk(n.props?.children)}walk(root)
+ const selected=[];function walk(n){if(Array.isArray(n))return n.forEach(walk);if(!n||typeof n!=='object')return;if(n.type?.name==='SeasonCarousel')selected.push(n.props.season);walk(n.props?.children)}walk(root)
  assert.deepEqual(selected,[2026]);assert.equal(prod.selectPrimarySeason(data.calendarRaceEditions)[0].year,selected[0])
  assert.deepEqual([...new Set(data.allRaceEditionViews.map(r=>r.year))].sort(),[2024,2025,2026,2027])
 })

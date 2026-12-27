@@ -1,4 +1,4 @@
-import { pickShowcaseImage } from '../data/showcaseImages'
+import challengeRothImage from '../assets/series/challenge-roth.svg'
 import type { RaceDistance, RaceGender, RaceSeries, RaceEditionView } from '../types/Race'
 import { ChevronRightIcon } from './AppIcons'
 import { getRaceGenderLabel } from '../utils/raceGender'
@@ -36,7 +36,6 @@ function LocationIcon() {
 }
 
 function RaceCard({
-  edition,
   distance,
   series,
   name,
@@ -46,7 +45,6 @@ function RaceCard({
   gender,
   onClick,
 }: RaceCardProps) {
-  const rothArtwork = series === 'Challenge' && edition ? pickShowcaseImage(edition) : undefined
   const genderLabel = getRaceGenderLabel(gender)
   const genderSymbol = gender === 'WPRO' ? '♀︎' : gender === 'MPRO' ? '♂︎' : null
 
@@ -55,7 +53,7 @@ function RaceCard({
       ? ironmanProImage
       : series === 'Triathlon World Tour'
         ? t100WorldTourImage
-        : null
+        : challengeRothImage
 
   const seriesClass =
     series === 'IRONMAN Pro Series'
@@ -69,13 +67,7 @@ function RaceCard({
   return (
     <article className={`race-card race-card--compact ${seriesClass}`} onClick={onClick}>
       <div className="race-card__series-mark" aria-hidden="true">
-        {seriesImage ? (
-          <img className="race-card__series-image" src={seriesImage} alt="" />
-        ) : rothArtwork ? (
-          <img className="race-card__series-image" src={rothArtwork[0].src} alt="" />
-        ) : (
-          <span>R</span>
-        )}
+        <img className="race-card__series-image" src={seriesImage} alt="" />
       </div>
 
       <h3 className="race-card__title">{name}</h3>

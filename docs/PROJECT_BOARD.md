@@ -2,6 +2,69 @@
 
 ## CURRENT STATE
 
+Updated **2026-12-19 (Europe/Moscow)**. Local, uncommitted checkpoint; not GitHub publication or deployment. Git refs were observed December 19; environment identities below retain December 15 evidence, not fresh live checks.
+
+### Environments and accepted source
+
+- **Production2026 — OWNER ACCEPTED:** Worker `tri-app`, version 1.0.1, SHA `c9af21c8b383454d4c39d96111bd74c82f11aab6`; deployment `6ca733ef-b41a-491f-98e7-8641864e2469`, Worker version `cbc16a12-fe4e-49db-9eff-15e783bbcd9e`. Qatar 43 results, verified dates/SOF and final T100 TOP10 M/W accepted. Original canonical HTML-integrity smoke **FAIL retained**, subsequent separate verification **PASS**, initial root cause **undetermined**. Physical Safari/Telegram QA remains PENDING. Source evidence: `/private/tmp/300w-t100-production-release-20261215/OWNER-ACCEPTANCE.md` and `postdeploy-diagnosis/REPORT.md`.
+- **Preview2027:** retained observed release `d0afedc5086dbc005becd7deed251e11e5f089b9`, version 1.1.0 / primary 2027. Fresh remote preview matches that SHA; remote main remains `23c5e52e8c0ccec1dea29cd94d6185568ec4543a`. Neither branch identifies a new deployment. Daily checkout unchanged.
+- CAL-07E and Context Continuity completed. CAL-06 Design C selected, reviewed and merged through PR #31 (head `d171fe5538cdc189a672342641c769ba9c1c8b6d`, merge `d0afedc…`); recorded original local QA 20/20 plus browser/build/typecheck/lint. CI workflow NOT RUN. Owner reports Firefox/Safari carousel display/swipe correct; Telegram initially showed old interface, physical Telegram QA PENDING.
+
+### UI-QA-01 + DATA-SYNC-01 / FIX-02 — LOCAL IMPLEMENTATION / REVIEW READY
+
+Checkout `/private/tmp/300w-uiqa01-datasync01-20261219`; branch `task/uiqa01-season2027-final`; base/HEAD `d0afedc5086dbc005becd7deed251e11e5f089b9`, base tree `97a16b353196974e463def78c0fd38769c582f54`. Dirty candidate; scope/hashes, full diff, commands, logs and screenshots: `/private/tmp/300w-uiqa01-fix02-evidence/REPORT.md` and `manifest.json`. Previous blocked evidence retained separately.
+
+- **FIX-01 PASS:** exact ordered 87 original Kona editions reconstructed from revision `954310b…`; original SHA256 expectation unchanged. Exact approved Preview 112-edition reference independently protects 25 new editions. Validated projections cover 60 designations, Spain 2025 venue and existing Dubai/Kona/Qatar approved fields. Positive clean-Preview and candidate controls plus intended mutation rejections passed. Historical standings-index hash also retained through exact approved CAL-06 season-extension projection.
+- **FIX-02 PASS (local):** Calendar and detail display Qatar «11 – 12 декабря 2026» from unchanged verified professionalDates. Presentation helper retains event start/dateISO and explicit longer dateEndISO; Home/Calendar keep the event ongoing through December12 Moscow time. No sports data, IDs, historical hashes or ranking-clock changes. Independent FIX-01/data/UI review accepted; former Qatar screenshots superseded by nine FIX-02 captures.
+- **DATA-SYNC-01 implemented:** all 4,676 result rows and both final T100 tables match accepted Production; 1,170 athletes and first 4,633 results preserved. Qatar 20 W finishers / 21 M finishers / 2 M DNF, dates W Dec11/M Dec12, SOF94.76/93.72. No live refetch, import/apply or athlete additions. Only Qatar historical edition changed. 25/25 2027 editions and 811 protected files unchanged; TRI formula and full sorted ranking match accepted Production. Dataset clock `2026-12-11T12:00:00.000Z`.
+- **UI-001 implemented:** nearest chronological Showcase race displays «Следующая»; «Сегодня!»/«Завтра» and other «Скоро» labels retained, independent of slide rotation.
+- **UI-002 preserved:** unchanged Design C; browser swipe/snap, tap, keyboard/focus, filters/archive/Back, reduced motion and missing-scrollend fallback verified at390/440/1024px.
+- **UI-003 implemented:** official Roth circle/heart vector paths, red #E30613, UI accent #FF3542; consistent cards for2024–2027 and detail/Showcase accents. Photographic banners and IM/T100 assets preserved; provenance beside SVG. **Release usage restriction:** official Roth logo is permitted for private/editorial use only; commercial use is not allowed by the cited official press-page terms. Reassess permission before any commercial release; provenance retained.
+
+FIX-02 QA: **146/146 affected regressions PASS**,18 browser assertions and9 screenshots at390/440/1024; one Preview2027 build/App+Worker typechecks, targeted lint and diff-check PASS. Existing accepted evidence reused: 276 selected regressions PASS; separate clean-Preview guard18/18; 54 UI smoke checks PASS; controlled-date Showcase and carousel suites PASS. Preview2027 build/App+Worker typechecks, targeted lint and diff-check PASS. Results audit0 errors/0 warnings; athlete audit retains3 known localization-provenance issues. Browser tests are Chromium/CDP emulation, not physical Safari/Telegram acceptance. Four unchanged clean-diff guards remain **PENDING POST-COMMIT** (no commit authorized). Three legacy artwork-generation checks **BLOCKED** by unpublished PNG originals/unavailable historical Git objects; current accepted artifact preservation independently verified. Existing >500kB chunk warning retained. No claim of an all-green release gate.
+
+### Next actions and authorization boundaries
+
+Independent source/UI review, owner visual acceptance and physical Safari/Telegram QA; separately authorize publication, then rerun retained clean-tree guards. No deployment until a separately approved exact-SHA request and immutable release gates. **CAL-08 / Season Switch HOLD.** Reconciliation is local; neither Preview acceptance nor Qatar closure authorizes switching Production.
+
+Dev Bridge5F.3C accepted; **5F.4 PAUSED**, MCP candidate/source-switch qualification incomplete. **DEV-TOOLS-01:** evaluate native ChatGPT macOS capabilities before resumption. OPS-BACKUP-01/infrastructure closeout deferred. **DATA-OPS-01 after Season Switch:** simplify import/release workflow; include this pre-existing historical-test incompatibility, snapshot-vs-current state and clean-tree guard evidence. **DATA-OPS-02 after Season Switch:** assess owner screenshots → ChatGPT extraction → shared canonical validation/application, without invented data or approval bypass. DATA-QA-01 localization provenance remains open.
+
+Allowed scope ends at local review preparation: no commit/push/merge, Production or Preview deployment, Season Switch, D1 mutation, dependency/infrastructure change or daily baseline transition. [Agent rules](../AGENTS.md), [sports workflow](HOWTO-UPDATE-SPORTS-DATA.md), [release gate](deployment-cloudflare.md), [season policy](season-transition-2026-2027.md), [handoff rules](#maintenance-rules).
+
+## Historical checkpoints
+
+## UI-QA-01 initial BLOCKED checkpoint — superseded by FIX-01
+
+Updated **2026-12-19 (Europe/Moscow)**. Local, uncommitted checkpoint for UI-QA-01 + DATA-SYNC-01; not published or deployed. Git heads observed December 19; environment identities below are retained December 15 release evidence, not fresh live checks.
+
+### Environments, accepted work and release boundaries
+
+- **Production2026 — OWNER ACCEPTED:** `tri-app`, version 1.0.1, release `c9af21c8b383454d4c39d96111bd74c82f11aab6`. Deployment `6ca733ef-b41a-491f-98e7-8641864e2469`, Worker version `cbc16a12-fe4e-49db-9eff-15e783bbcd9e`. Qatar has 43 results (20 W finishers, 21 M finishers, 2 M DNF), verified gender dates/SOF and final official T100 TOP10 M/W. Original canonical HTML-integrity smoke **FAIL is preserved**; subsequent separate byte/asset and functional verification passed. Initial failure root cause remains undetermined. Physical Safari/Telegram QA remains pending. Owner acceptance and detailed evidence: `/private/tmp/300w-t100-production-release-20261215/OWNER-ACCEPTANCE.md` and `postdeploy-diagnosis/REPORT.md`.
+- **Preview2027:** retained December 15 observation `d0afedc5086dbc005becd7deed251e11e5f089b9`, version 1.1.0 / primary 2027. Remote preview independently matches this SHA on December 19. Remote main remains `23c5e52e8c0ccec1dea29cd94d6185568ec4543a`. Git integration is distinct from deployment; no live checks/deployment in this task.
+- CAL-07E and Context Continuity publication are completed historical work. CAL-06 Design C was owner-selected, reviewed and merged by PR #31 (head `d171fe5538cdc189a672342641c769ba9c1c8b6d`, merge `d0afedc…`); recorded local QA: 20/20 regressions, browser/build/typecheck/lint. CI workflow execution NOT RUN. Owner reports correct Firefox/Safari carousel display/swipe; physical Telegram remains pending, including initial stale-interface observation.
+- **CAL-08 / Season Switch HOLD.** Qatar Production acceptance does not switch seasons. Reconcile accepted 2026 data/tooling into Preview, qualify, then obtain a separately approved exact-SHA release request. No automatic release, retry or rollback.
+
+### UI-QA-01 + DATA-SYNC-01 — BLOCKED, partial local candidate
+
+Checkout `/private/tmp/300w-uiqa01-datasync01-20261219`; branch `task/uiqa01-season2027-final`; base/HEAD `d0afedc5086dbc005becd7deed251e11e5f089b9`, tree `97a16b353196974e463def78c0fd38769c582f54`. Separate local clone; daily, legacy, existing candidates and Production uncommitted Board retained.
+
+- **DATA-SYNC-01 partial implementation:** inspected all 28 Production-delta files from `a0dc39d…` to `c9af21c…`. Applied scoped diffs; adapted ProfessionalDates and Qatar SOF into existing Preview model without replacing 2027 fields. No live sports fetch or new import/apply. 93 focused tests: **92 PASS / 1 FAIL**. Clean original Preview independently reproduces the same Kona historical-edition hash mismatch. Existing guard hashes 112 Preview editions against an older historical contract; no hash replacement or assertion weakening performed.
+- Bounded comparison PASS: all results equal accepted Production; profiles and first 4,633 results preserved; only Qatar edition changed (date label, professionalDates, gender, SOF); 25/25 2027 editions and 811 protected files unchanged, including artwork, carousel, ranking formula, profiles and metadata. This is not complete qualification.
+- **UI-001 NOT IMPLEMENTED:** nearest upcoming Showcase presentation change pending. **UI-002 preserved**, six focused Calendar tests passed within the 93-test run; fresh browser interaction checks NOT RUN. **UI-003 NOT IMPLEMENTED:** official Challenge Roth logo ZIP obtained from official press/media page; vector exists, extraction/branding integration and visual review pending. No approximate emblem substituted.
+- Build, full audits/regressions, browser checks/screenshots NOT RUN after historical-integrity STOP. Evidence: `/private/tmp/300w-uiqa01-datasync01-evidence/REPORT.md`; complete diff, hashes and logs retained externally.
+
+### Roadmap / next action
+
+Review the precise historical-test conflict and approve a narrowly scoped historical projection/fixture correction preserving original fixed hashes and independently protecting all 25 new editions; do not bless a current-output replacement hash. Then resume local UI work and complete QA. Current candidate is **NO-GO for publication/deployment**.
+
+Dev Bridge 5F.3C accepted; **5F.4 PAUSED**, candidate MCP/source-switch qualification incomplete. **DEV-TOOLS-01:** evaluate native ChatGPT macOS capabilities before resumption; no infrastructure operations authorized. **DATA-OPS-01/02 after Season Switch:** simplify import/release workflow; assess owner screenshot → ChatGPT extraction → shared canonical validation/application, without inferred sports data or bypassing approvals. OPS-BACKUP-01/infrastructure closeout deferred. Existing DATA-QA-01 localization provenance observations remain unresolved.
+
+Authorization: local implementation/docs/tests/review only. No commit/push/merge, Production changes, deployment, D1 mutation, dependency or infrastructure change, daily baseline transition, or Season Switch. [Agent rules](../AGENTS.md), [sports workflow](HOWTO-UPDATE-SPORTS-DATA.md), [manual release gate](deployment-cloudflare.md), [season policy](season-transition-2026-2027.md), [handoff rules](#maintenance-rules).
+
+
+
+## Historical CURRENT STATE — published December 7 checkpoint
+
 Updated **2026-12-07 (Europe/Moscow)**. Deployment observations below are **2026-12-04 CAL-07E evidence**, not fresh live checks. Git heads were read on December 7. Task records and checks never authorize publication or deployment.
 
 ### Environments and Git
@@ -37,7 +100,7 @@ Supporting operational evidence: local **CAL-07E Release Closeout and Production
 
 2026-12-07 · IMPLEMENTED / OWNER-APPROVED SCOPE / PR REVIEW PENDING. Seven Markdown files only, on `docs/context-continuity-5f1` from the base above. Commit and PR metadata identify publication progress and exact revision externally; this entry does not assert merge or new-chat acceptance. Qualification: scoped diff/whitespace, added local references and initialization checklist; build/browser/security suites NOT RUN (documentation-only). Earlier local qualification remains in `/private/tmp/300w-context-continuity-20261207-review/CONTEXT-DOCUMENTATION-QUALIFICATION.md`; final qualification belongs in the PR description. Next: independent review → explicit owner merge approval → new-chat Context Initialization acceptance. Runtime changes, baseline transition and Season Switch remain unauthorized.
 
-## Historical checkpoints
+
 
 The entries below retain original observation dates and scope. CURRENT STATE above supersedes conflicting current-status wording; historical authorization never grants a new action.
 

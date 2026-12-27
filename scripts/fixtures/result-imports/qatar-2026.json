@@ -1,0 +1,2153 @@
+{
+  "sourceUrl": "https://stats.protriathletes.org/race/qatar-t100/2026/results",
+  "retrievedAt": "2026-12-15T13:36:51.530Z",
+  "sourceSha256": "12f7aa9fdf3dd3e5cf03bc7eb74ec9cdf815cb52e5ba245afcb53257b387f33a",
+  "snapshot": "scripts/fixtures/result-imports/qatar-2026.html",
+  "title": "2026 Qatar T100 Triathlon World Championship Final",
+  "sourceDates": [],
+  "editions": [
+    {
+      "editionId": "t100-qatar-2026",
+      "raceId": "t100-qatar",
+      "dateISO": "2026-12-11",
+      "gender": "WPRO+MPRO"
+    }
+  ],
+  "groups": [
+    {
+      "panel": "FPRO",
+      "gender": "W",
+      "rows": [
+        {
+          "result": {
+            "athleteName": "Julie Derron",
+            "gender": "W",
+            "position": 1,
+            "countryCode": "CH",
+            "swimTime": "26:19",
+            "t1Time": "2:04",
+            "bikeTime": "1:46:43",
+            "t2Time": "00:35",
+            "runTime": "1:02:24",
+            "totalTime": "3:18:04",
+            "ptoPoints": 99.76,
+            "seriesPoints": 55
+          },
+          "athletePath": "/athlete/julie-derron",
+          "rawCells": [
+            "1",
+            "Julie Derron",
+            "26:19 (8)",
+            "2:04",
+            "1:46:43 (3)",
+            "00:35",
+            "1:02:24 (2)",
+            "3:18:04",
+            "55",
+            "99.76"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Caroline Pohle",
+            "gender": "W",
+            "position": 2,
+            "countryCode": "DE",
+            "swimTime": "26:17",
+            "t1Time": "2:07",
+            "bikeTime": "1:45:02",
+            "t2Time": "00:48",
+            "runTime": "1:05:48",
+            "totalTime": "3:20:01",
+            "ptoPoints": 97.21,
+            "seriesPoints": 46
+          },
+          "athletePath": "/athlete/carolin-pohle",
+          "rawCells": [
+            "2",
+            "Caroline Pohle",
+            "26:17 (6)",
+            "2:07",
+            "1:45:02",
+            "00:48",
+            "1:05:48 (6)",
+            "3:20:01",
+            "46",
+            "97.21"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Imogen Simmonds",
+            "gender": "W",
+            "position": 3,
+            "countryCode": "CH",
+            "swimTime": "26:16",
+            "t1Time": "2:32",
+            "bikeTime": "1:46:10",
+            "t2Time": "00:59",
+            "runTime": "1:04:32",
+            "totalTime": "3:20:26",
+            "ptoPoints": 96.05,
+            "seriesPoints": 41
+          },
+          "athletePath": "/athlete/imogen-simmonds",
+          "rawCells": [
+            "3",
+            "Imogen Simmonds",
+            "26:16 (5)",
+            "2:32",
+            "1:46:10 (2)",
+            "00:59",
+            "1:04:32 (3)",
+            "3:20:26",
+            "41",
+            "96.05"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Sara Pérez Sala",
+            "gender": "W",
+            "position": 4,
+            "countryCode": "ES",
+            "swimTime": "26:12",
+            "t1Time": "2:14",
+            "bikeTime": "1:46:46",
+            "t2Time": "1:09",
+            "runTime": "1:04:55",
+            "totalTime": "3:21:14",
+            "ptoPoints": 94.56,
+            "seriesPoints": 37
+          },
+          "athletePath": "/athlete/sara-perez-sala",
+          "rawCells": [
+            "4",
+            "Sara Pérez Sala",
+            "26:12 (2)",
+            "2:14",
+            "1:46:46 (5)",
+            "1:09",
+            "1:04:55 (4)",
+            "3:21:14",
+            "37",
+            "94.56"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Kate Waugh",
+            "gender": "W",
+            "position": 5,
+            "countryCode": "GB",
+            "swimTime": "26:13",
+            "t1Time": "2:07",
+            "bikeTime": "1:46:45",
+            "t2Time": "00:45",
+            "runTime": "1:06:30",
+            "totalTime": "3:22:17",
+            "ptoPoints": 92.86,
+            "seriesPoints": 33
+          },
+          "athletePath": "/athlete/kate-waugh",
+          "rawCells": [
+            "5",
+            "Kate Waugh",
+            "26:13 (3)",
+            "2:07",
+            "1:46:45 (4)",
+            "00:45",
+            "1:06:30 (9)",
+            "3:22:17",
+            "33",
+            "92.86"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Georgia Taylor-Brown",
+            "gender": "W",
+            "position": 6,
+            "countryCode": "GB",
+            "swimTime": "26:21",
+            "t1Time": "2:03",
+            "bikeTime": "1:47:19",
+            "t2Time": "00:52",
+            "runTime": "1:06:13",
+            "totalTime": "3:22:46",
+            "ptoPoints": 91.69,
+            "seriesPoints": 30
+          },
+          "athletePath": "/athlete/georgia-taylor-brown",
+          "rawCells": [
+            "6",
+            "Georgia Taylor-Brown",
+            "26:21 (9)",
+            "2:03",
+            "1:47:19 (6)",
+            "00:52",
+            "1:06:13 (7)",
+            "3:22:46",
+            "30",
+            "91.69"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Nicole Van der Kaay",
+            "gender": "W",
+            "position": 7,
+            "countryCode": "NZ",
+            "swimTime": "26:14",
+            "t1Time": "1:57",
+            "bikeTime": "1:47:58",
+            "t2Time": "00:52",
+            "runTime": "1:06:20",
+            "totalTime": "3:23:19",
+            "ptoPoints": 90.47,
+            "seriesPoints": 27
+          },
+          "athletePath": "/athlete/nicole-van-der-kaay",
+          "rawCells": [
+            "7",
+            "Nicole Van der Kaay",
+            "26:14 (4)",
+            "1:57",
+            "1:47:58 (10)",
+            "00:52",
+            "1:06:20 (8)",
+            "3:23:19",
+            "27",
+            "90.47"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Jessica Fullagar",
+            "gender": "W",
+            "position": 8,
+            "countryCode": "GB",
+            "swimTime": "26:10",
+            "t1Time": "2:01",
+            "bikeTime": "1:48:02",
+            "t2Time": "00:43",
+            "runTime": "1:06:54",
+            "totalTime": "3:23:49",
+            "ptoPoints": 89.32,
+            "seriesPoints": 24
+          },
+          "athletePath": "/athlete/jessica-fullagar",
+          "rawCells": [
+            "8",
+            "Jessica Fullagar",
+            "26:10",
+            "2:01",
+            "1:48:02 (11)",
+            "00:43",
+            "1:06:54 (10)",
+            "3:23:49",
+            "24",
+            "89.32"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Lizzie Rayner",
+            "gender": "W",
+            "position": 9,
+            "countryCode": "GB",
+            "swimTime": "28:33",
+            "t1Time": "2:15",
+            "bikeTime": "1:47:49",
+            "t2Time": "00:56",
+            "runTime": "1:05:33",
+            "totalTime": "3:25:05",
+            "ptoPoints": 87.49,
+            "seriesPoints": 21
+          },
+          "athletePath": "/athlete/lizzie-rayner",
+          "rawCells": [
+            "9",
+            "Lizzie Rayner",
+            "28:33 (15)",
+            "2:15",
+            "1:47:49 (8)",
+            "00:56",
+            "1:05:33 (5)",
+            "3:25:05",
+            "21",
+            "87.49"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Bianca Bogen",
+            "gender": "W",
+            "position": 10,
+            "countryCode": "DE",
+            "swimTime": "26:23",
+            "t1Time": "2:09",
+            "bikeTime": "1:47:48",
+            "t2Time": "00:51",
+            "runTime": "1:08:56",
+            "totalTime": "3:26:04",
+            "ptoPoints": 85.92,
+            "seriesPoints": 18
+          },
+          "athletePath": "/athlete/bianca-bogen",
+          "rawCells": [
+            "10",
+            "Bianca Bogen",
+            "26:23 (12)",
+            "2:09",
+            "1:47:48 (7)",
+            "00:51",
+            "1:08:56 (12)",
+            "3:26:04",
+            "18",
+            "85.92"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Audrey Merle",
+            "gender": "W",
+            "position": 11,
+            "countryCode": "FR",
+            "swimTime": "26:22",
+            "t1Time": "2:20",
+            "bikeTime": "1:48:08",
+            "t2Time": "00:54",
+            "runTime": "1:08:42",
+            "totalTime": "3:26:23",
+            "ptoPoints": 84.97,
+            "seriesPoints": 16
+          },
+          "athletePath": "/athlete/audrey-merle",
+          "rawCells": [
+            "11",
+            "Audrey Merle",
+            "26:22 (10)",
+            "2:20",
+            "1:48:08 (12)",
+            "00:54",
+            "1:08:42 (11)",
+            "3:26:23",
+            "16",
+            "84.97"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Alanis Siffert",
+            "gender": "W",
+            "position": 12,
+            "countryCode": "CH",
+            "swimTime": "26:22",
+            "t1Time": "2:14",
+            "bikeTime": "1:47:56",
+            "t2Time": "00:43",
+            "runTime": "1:09:45",
+            "totalTime": "3:26:58",
+            "ptoPoints": 83.79,
+            "seriesPoints": 14
+          },
+          "athletePath": "/athlete/alanis-siffert",
+          "rawCells": [
+            "12",
+            "Alanis Siffert",
+            "26:22 (11)",
+            "2:14",
+            "1:47:56 (9)",
+            "00:43",
+            "1:09:45 (14)",
+            "3:26:58",
+            "14",
+            "83.79"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Daniela Kleiser",
+            "gender": "W",
+            "position": 13,
+            "countryCode": "DE",
+            "swimTime": "34:48",
+            "t1Time": "2:29",
+            "bikeTime": "1:51:41",
+            "t2Time": "1:09",
+            "runTime": "1:00:32",
+            "totalTime": "3:30:37",
+            "ptoPoints": 79.87,
+            "seriesPoints": 12
+          },
+          "athletePath": "/athlete/daniela-kleiser",
+          "rawCells": [
+            "13",
+            "Daniela Kleiser",
+            "34:48 (19)",
+            "2:29",
+            "1:51:41 (15)",
+            "1:09",
+            "1:00:32",
+            "3:30:37",
+            "12",
+            "79.87"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Natalie Van Coevorden",
+            "gender": "W",
+            "position": 14,
+            "countryCode": "AU",
+            "swimTime": "26:18",
+            "t1Time": "2:18",
+            "bikeTime": "1:53:09",
+            "t2Time": "00:50",
+            "runTime": "1:09:15",
+            "totalTime": "3:31:48",
+            "ptoPoints": 78.18,
+            "seriesPoints": 10
+          },
+          "athletePath": "/athlete/natalie-van-coevorden",
+          "rawCells": [
+            "14",
+            "Natalie Van Coevorden",
+            "26:18 (7)",
+            "2:18",
+            "1:53:09 (16)",
+            "00:50",
+            "1:09:15 (13)",
+            "3:31:48",
+            "10",
+            "78.18"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Hanne De Vet",
+            "gender": "W",
+            "position": 15,
+            "countryCode": "BE",
+            "swimTime": "26:59",
+            "t1Time": "2:24",
+            "bikeTime": "1:53:15",
+            "t2Time": "00:44",
+            "runTime": "1:11:15",
+            "totalTime": "3:34:35",
+            "ptoPoints": 75.07,
+            "seriesPoints": 9
+          },
+          "athletePath": "/athlete/hanne-de-vet",
+          "rawCells": [
+            "15",
+            "Hanne De Vet",
+            "26:59 (14)",
+            "2:24",
+            "1:53:15 (17)",
+            "00:44",
+            "1:11:15 (17)",
+            "3:34:35",
+            "9",
+            "75.07"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Kaidi Kivioja",
+            "gender": "W",
+            "position": 16,
+            "countryCode": "EE",
+            "swimTime": "30:00",
+            "t1Time": "2:32",
+            "bikeTime": "1:49:54",
+            "t2Time": "00:49",
+            "runTime": "1:12:36",
+            "totalTime": "3:35:49",
+            "ptoPoints": 73.36,
+            "seriesPoints": 8
+          },
+          "athletePath": "/athlete/kaidi-kivioja",
+          "rawCells": [
+            "16",
+            "Kaidi Kivioja",
+            "30:00 (17)",
+            "2:32",
+            "1:49:54 (13)",
+            "00:49",
+            "1:12:36 (19)",
+            "3:35:49",
+            "8",
+            "73.36"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Lisa-Maria Dornauer",
+            "gender": "W",
+            "position": 17,
+            "countryCode": "AT",
+            "swimTime": "30:08",
+            "t1Time": "2:24",
+            "bikeTime": "1:53:24",
+            "t2Time": "00:59",
+            "runTime": "1:11:00",
+            "totalTime": "3:37:52",
+            "ptoPoints": 70.93,
+            "seriesPoints": 7
+          },
+          "athletePath": "/athlete/lisa-maria-dornauer",
+          "rawCells": [
+            "17",
+            "Lisa-Maria Dornauer",
+            "30:08 (18)",
+            "2:24",
+            "1:53:24 (18)",
+            "00:59",
+            "1:11:00 (16)",
+            "3:37:52",
+            "7",
+            "70.93"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Francesca Crestani",
+            "gender": "W",
+            "position": 18,
+            "countryCode": "IT",
+            "swimTime": "28:57",
+            "t1Time": "2:17",
+            "bikeTime": "1:54:51",
+            "t2Time": "00:45",
+            "runTime": "1:11:31",
+            "totalTime": "3:38:19",
+            "ptoPoints": 69.94,
+            "seriesPoints": 6
+          },
+          "athletePath": "/athlete/francesca-crestani",
+          "rawCells": [
+            "18",
+            "Francesca Crestani",
+            "28:57 (16)",
+            "2:17",
+            "1:54:51 (19)",
+            "00:45",
+            "1:11:31 (18)",
+            "3:38:19",
+            "6",
+            "69.94"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Lotte Wilms",
+            "gender": "W",
+            "position": 19,
+            "countryCode": "NL",
+            "swimTime": "26:24",
+            "t1Time": "2:35",
+            "bikeTime": "1:55:49",
+            "t2Time": "1:01",
+            "runTime": "1:13:13",
+            "totalTime": "3:39:00",
+            "ptoPoints": 68.76,
+            "seriesPoints": 5
+          },
+          "athletePath": "/athlete/lotte-wilms",
+          "rawCells": [
+            "19",
+            "Lotte Wilms",
+            "26:24 (13)",
+            "2:35",
+            "1:55:49 (20)",
+            "1:01",
+            "1:13:13 (20)",
+            "3:39:00",
+            "5",
+            "68.76"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Merle Brunnee",
+            "gender": "W",
+            "position": 20,
+            "countryCode": "DE",
+            "swimTime": "34:50",
+            "t1Time": "2:37",
+            "bikeTime": "1:51:28",
+            "t2Time": "00:59",
+            "runTime": "1:10:16",
+            "totalTime": "3:40:08",
+            "ptoPoints": 67.19,
+            "seriesPoints": 4
+          },
+          "athletePath": "/athlete/merle-brunnee",
+          "rawCells": [
+            "20",
+            "Merle Brunnee",
+            "34:50 (20)",
+            "2:37",
+            "1:51:28 (14)",
+            "00:59",
+            "1:10:16 (15)",
+            "3:40:08",
+            "4",
+            "67.19"
+          ]
+        }
+      ],
+      "sof": 94.76
+    },
+    {
+      "panel": "MPRO",
+      "gender": "M",
+      "rows": [
+        {
+          "result": {
+            "athleteName": "Hayden Wilde",
+            "gender": "M",
+            "position": 1,
+            "countryCode": "NZ",
+            "swimTime": "24:48",
+            "t1Time": "1:50",
+            "bikeTime": "1:33:06",
+            "t2Time": "00:42",
+            "runTime": "56:40",
+            "totalTime": "2:57:04",
+            "ptoPoints": 99.83,
+            "seriesPoints": 55
+          },
+          "athletePath": "/athlete/hayden-wilde",
+          "rawCells": [
+            "1",
+            "Hayden Wilde",
+            "24:48",
+            "1:50",
+            "1:33:06 (3)",
+            "00:42",
+            "56:40 (2)",
+            "2:57:04",
+            "55",
+            "99.83"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Kyle Smith",
+            "gender": "M",
+            "position": 2,
+            "countryCode": "NZ",
+            "swimTime": "24:56",
+            "t1Time": "1:51",
+            "bikeTime": "1:33:01",
+            "t2Time": "00:36",
+            "runTime": "58:15",
+            "totalTime": "2:58:37",
+            "ptoPoints": 97.47,
+            "seriesPoints": 46
+          },
+          "athletePath": "/athlete/kyle-smith",
+          "rawCells": [
+            "2",
+            "Kyle Smith",
+            "24:56 (9)",
+            "1:51",
+            "1:33:01",
+            "00:36",
+            "58:15 (5)",
+            "2:58:37",
+            "46",
+            "97.47"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Lasse Nygaard Priester",
+            "gender": "M",
+            "position": 3,
+            "countryCode": "DE",
+            "swimTime": "24:53",
+            "t1Time": "1:57",
+            "bikeTime": "1:38:33",
+            "t2Time": "00:36",
+            "runTime": "54:16",
+            "totalTime": "3:00:12",
+            "ptoPoints": 95.1,
+            "seriesPoints": 41
+          },
+          "athletePath": "/athlete/lasse-nygaard-priester",
+          "rawCells": [
+            "3",
+            "Lasse Nygaard Priester",
+            "24:53 (6)",
+            "1:57",
+            "1:38:33 (11)",
+            "00:36",
+            "54:16",
+            "3:00:12",
+            "41",
+            "95.10"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Rico Bogen",
+            "gender": "M",
+            "position": 4,
+            "countryCode": "DE",
+            "swimTime": "24:52",
+            "t1Time": "1:48",
+            "bikeTime": "1:33:02",
+            "t2Time": "00:43",
+            "runTime": "1:00:40",
+            "totalTime": "3:01:02",
+            "ptoPoints": 93.5,
+            "seriesPoints": 37
+          },
+          "athletePath": "/athlete/rico-bogen",
+          "rawCells": [
+            "4",
+            "Rico Bogen",
+            "24:52 (4)",
+            "1:48",
+            "1:33:02 (2)",
+            "00:43",
+            "1:00:40 (10)",
+            "3:01:02",
+            "37",
+            "93.50"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Mika Noodt",
+            "gender": "M",
+            "position": 5,
+            "countryCode": "DE",
+            "swimTime": "24:51",
+            "t1Time": "1:55",
+            "bikeTime": "1:33:07",
+            "t2Time": "00:41",
+            "runTime": "1:01:05",
+            "totalTime": "3:01:38",
+            "ptoPoints": 92.15,
+            "seriesPoints": 33
+          },
+          "athletePath": "/athlete/mika-noodt",
+          "rawCells": [
+            "5",
+            "Mika Noodt",
+            "24:51 (3)",
+            "1:55",
+            "1:33:07 (4)",
+            "00:41",
+            "1:01:05 (11)",
+            "3:01:38",
+            "33",
+            "92.15"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Henry Räppo",
+            "gender": "M",
+            "position": 6,
+            "countryCode": "EE",
+            "swimTime": "24:53",
+            "t1Time": "1:59",
+            "bikeTime": "1:36:16",
+            "t2Time": "00:41",
+            "runTime": "58:51",
+            "totalTime": "3:02:38",
+            "ptoPoints": 90.41,
+            "seriesPoints": 30
+          },
+          "athletePath": "/athlete/henry-raeppo",
+          "rawCells": [
+            "6",
+            "Henry Räppo",
+            "24:53 (7)",
+            "1:59",
+            "1:36:16 (5)",
+            "00:41",
+            "58:51 (7)",
+            "3:02:38",
+            "30",
+            "90.41"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Menno Koolhaas",
+            "gender": "M",
+            "position": 7,
+            "countryCode": "NL",
+            "swimTime": "24:52",
+            "t1Time": "1:52",
+            "bikeTime": "1:38:31",
+            "t2Time": "00:33",
+            "runTime": "58:36",
+            "totalTime": "3:04:24",
+            "ptoPoints": 87.92,
+            "seriesPoints": 27
+          },
+          "athletePath": "/athlete/menno-koolhaas",
+          "rawCells": [
+            "7",
+            "Menno Koolhaas",
+            "24:52 (5)",
+            "1:52",
+            "1:38:31 (9)",
+            "00:33",
+            "58:36 (6)",
+            "3:04:24",
+            "27",
+            "87.92"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Gregor Payet",
+            "gender": "M",
+            "position": 8,
+            "countryCode": "LU",
+            "swimTime": "24:58",
+            "t1Time": "1:53",
+            "bikeTime": "1:39:31",
+            "t2Time": "00:33",
+            "runTime": "58:14",
+            "totalTime": "3:05:07",
+            "ptoPoints": 86.49,
+            "seriesPoints": 24
+          },
+          "athletePath": "/athlete/gregor-payet",
+          "rawCells": [
+            "8",
+            "Gregor Payet",
+            "24:58 (13)",
+            "1:53",
+            "1:39:31 (13)",
+            "00:33",
+            "58:14 (4)",
+            "3:05:07",
+            "24",
+            "86.49"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Andrea Salvisberg",
+            "gender": "M",
+            "position": 9,
+            "countryCode": "CH",
+            "swimTime": "25:03",
+            "t1Time": "2:09",
+            "bikeTime": "1:38:07",
+            "t2Time": "00:39",
+            "runTime": "1:00:38",
+            "totalTime": "3:06:33",
+            "ptoPoints": 84.36,
+            "seriesPoints": 21
+          },
+          "athletePath": "/athlete/andrea-salvisberg",
+          "rawCells": [
+            "9",
+            "Andrea Salvisberg",
+            "25:03 (18)",
+            "2:09",
+            "1:38:07 (6)",
+            "00:39",
+            "1:00:38 (9)",
+            "3:06:33",
+            "21",
+            "84.36"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Wilhelm Hirsch",
+            "gender": "M",
+            "position": 10,
+            "countryCode": "DE",
+            "swimTime": "24:56",
+            "t1Time": "1:59",
+            "bikeTime": "1:38:32",
+            "t2Time": "00:30",
+            "runTime": "1:01:08",
+            "totalTime": "3:07:03",
+            "ptoPoints": 83.18,
+            "seriesPoints": 18
+          },
+          "athletePath": "/athlete/willhelm-hirsch",
+          "rawCells": [
+            "10",
+            "Wilhelm Hirsch",
+            "24:56 (10)",
+            "1:59",
+            "1:38:32 (10)",
+            "00:30",
+            "1:01:08 (13)",
+            "3:07:03",
+            "18",
+            "83.18"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Jack Hutchens",
+            "gender": "M",
+            "position": 11,
+            "countryCode": "GB",
+            "swimTime": "25:02",
+            "t1Time": "2:06",
+            "bikeTime": "1:43:08",
+            "t2Time": "00:42",
+            "runTime": "57:13",
+            "totalTime": "3:08:08",
+            "ptoPoints": 81.43,
+            "seriesPoints": 16
+          },
+          "athletePath": "/athlete/jack-hutchens",
+          "rawCells": [
+            "11",
+            "Jack Hutchens",
+            "25:02 (16)",
+            "2:06",
+            "1:43:08 (18)",
+            "00:42",
+            "57:13 (3)",
+            "3:08:08",
+            "16",
+            "81.43"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Kurt McDonald",
+            "gender": "M",
+            "position": 12,
+            "countryCode": "AU",
+            "swimTime": "25:03",
+            "t1Time": "2:02",
+            "bikeTime": "1:38:27",
+            "t2Time": "00:39",
+            "runTime": "1:02:08",
+            "totalTime": "3:08:17",
+            "ptoPoints": 80.62,
+            "seriesPoints": 14
+          },
+          "athletePath": "/athlete/kurt-mcdonald",
+          "rawCells": [
+            "12",
+            "Kurt McDonald",
+            "25:03 (19)",
+            "2:02",
+            "1:38:27 (7)",
+            "00:39",
+            "1:02:08 (17)",
+            "3:08:17",
+            "14",
+            "80.62"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Thomas Davis",
+            "gender": "M",
+            "position": 13,
+            "countryCode": "GB",
+            "swimTime": "25:00",
+            "t1Time": "2:08",
+            "bikeTime": "1:39:23",
+            "t2Time": "00:48",
+            "runTime": "1:01:07",
+            "totalTime": "3:08:24",
+            "ptoPoints": 79.86,
+            "seriesPoints": 12
+          },
+          "athletePath": "/athlete/thomas-davis",
+          "rawCells": [
+            "13",
+            "Thomas Davis",
+            "25:00 (15)",
+            "2:08",
+            "1:39:23 (12)",
+            "00:48",
+            "1:01:07 (12)",
+            "3:08:24",
+            "12",
+            "79.86"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Youri Keulen",
+            "gender": "M",
+            "position": 14,
+            "countryCode": "NL",
+            "swimTime": "24:59",
+            "t1Time": "2:10",
+            "bikeTime": "1:40:49",
+            "t2Time": "00:48",
+            "runTime": "1:00:15",
+            "totalTime": "3:09:00",
+            "ptoPoints": 78.64,
+            "seriesPoints": 10
+          },
+          "athletePath": "/athlete/youri-keulen",
+          "rawCells": [
+            "14",
+            "Youri Keulen",
+            "24:59 (14)",
+            "2:10",
+            "1:40:49 (16)",
+            "00:48",
+            "1:00:15 (8)",
+            "3:09:00",
+            "10",
+            "78.64"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Antonio Benito López",
+            "gender": "M",
+            "position": 15,
+            "countryCode": "ES",
+            "swimTime": "24:53",
+            "t1Time": "2:00",
+            "bikeTime": "1:38:30",
+            "t2Time": "00:48",
+            "runTime": "1:03:06",
+            "totalTime": "3:09:15",
+            "ptoPoints": 77.77,
+            "seriesPoints": 9
+          },
+          "athletePath": "/athlete/antonio-benito-lopez",
+          "rawCells": [
+            "15",
+            "Antonio Benito López",
+            "24:53 (8)",
+            "2:00",
+            "1:38:30 (8)",
+            "00:48",
+            "1:03:06 (18)",
+            "3:09:15",
+            "9",
+            "77.77"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Will Draper",
+            "gender": "M",
+            "position": 16,
+            "countryCode": "GB",
+            "swimTime": "26:51",
+            "t1Time": "2:00",
+            "bikeTime": "1:39:36",
+            "t2Time": "00:40",
+            "runTime": "1:01:45",
+            "totalTime": "3:10:50",
+            "ptoPoints": 75.58,
+            "seriesPoints": 8
+          },
+          "athletePath": "/athlete/will-draper",
+          "rawCells": [
+            "16",
+            "Will Draper",
+            "26:51 (21)",
+            "2:00",
+            "1:39:36 (14)",
+            "00:40",
+            "1:01:45 (16)",
+            "3:10:50",
+            "8",
+            "75.58"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Quentin Barreau",
+            "gender": "M",
+            "position": 17,
+            "countryCode": "FR",
+            "swimTime": "24:57",
+            "t1Time": "1:56",
+            "bikeTime": "1:43:33",
+            "t2Time": "00:48",
+            "runTime": "1:01:08",
+            "totalTime": "3:12:21",
+            "ptoPoints": 73.47,
+            "seriesPoints": 7
+          },
+          "athletePath": "/athlete/quentin-barreau",
+          "rawCells": [
+            "17",
+            "Quentin Barreau",
+            "24:57 (11)",
+            "1:56",
+            "1:43:33 (20)",
+            "00:48",
+            "1:01:08 (14)",
+            "3:12:21",
+            "7",
+            "73.47"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Paul Schuster",
+            "gender": "M",
+            "position": 18,
+            "countryCode": "DE",
+            "swimTime": "25:02",
+            "t1Time": "2:09",
+            "bikeTime": "1:43:11",
+            "t2Time": "00:58",
+            "runTime": "1:01:27",
+            "totalTime": "3:12:45",
+            "ptoPoints": 72.49,
+            "seriesPoints": 6
+          },
+          "athletePath": "/athlete/paul-schuster",
+          "rawCells": [
+            "18",
+            "Paul Schuster",
+            "25:02 (17)",
+            "2:09",
+            "1:43:11 (19)",
+            "00:58",
+            "1:01:27 (15)",
+            "3:12:45",
+            "6",
+            "72.49"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Jannik Schaufler",
+            "gender": "M",
+            "position": 19,
+            "countryCode": "DE",
+            "swimTime": "24:50",
+            "t1Time": "1:59",
+            "bikeTime": "1:42:04",
+            "t2Time": "00:46",
+            "runTime": "1:06:05",
+            "totalTime": "3:15:42",
+            "ptoPoints": 68.97,
+            "seriesPoints": 5
+          },
+          "athletePath": "/athlete/jannik-schaufler",
+          "rawCells": [
+            "19",
+            "Jannik Schaufler",
+            "24:50 (2)",
+            "1:59",
+            "1:42:04 (17)",
+            "00:46",
+            "1:06:05 (19)",
+            "3:15:42",
+            "5",
+            "68.97"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Blake Harris",
+            "gender": "M",
+            "position": 20,
+            "countryCode": "CA",
+            "swimTime": "26:48",
+            "t1Time": "2:07",
+            "bikeTime": "1:39:39",
+            "t2Time": "00:50",
+            "runTime": "1:08:23",
+            "totalTime": "3:17:44",
+            "ptoPoints": 66.38,
+            "seriesPoints": 4
+          },
+          "athletePath": "/athlete/blake-harris",
+          "rawCells": [
+            "20",
+            "Blake Harris",
+            "26:48 (20)",
+            "2:07",
+            "1:39:39 (15)",
+            "00:50",
+            "1:08:23 (21)",
+            "3:17:44",
+            "4",
+            "66.38"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Ondrej Kubo",
+            "gender": "M",
+            "position": 21,
+            "countryCode": "SK",
+            "swimTime": "28:26",
+            "t1Time": "2:13",
+            "bikeTime": "1:45:25",
+            "t2Time": "1:02",
+            "runTime": "1:08:12",
+            "totalTime": "3:25:17",
+            "ptoPoints": 58.27,
+            "seriesPoints": 2
+          },
+          "athletePath": "/athlete/ondrej-kubo",
+          "rawCells": [
+            "21",
+            "Ondrej Kubo",
+            "28:26 (23)",
+            "2:13",
+            "1:45:25 (21)",
+            "1:02",
+            "1:08:12 (20)",
+            "3:25:17",
+            "2",
+            "58.27"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Filipe Azevedo",
+            "gender": "M",
+            "position": "DNF",
+            "countryCode": "PT",
+            "swimTime": "24:57",
+            "t1Time": "2:09"
+          },
+          "athletePath": "/athlete/filipe-azevedo",
+          "rawCells": [
+            "DNF",
+            "Filipe Azevedo",
+            "24:57 (12)",
+            "2:09",
+            "--:--",
+            "--:--",
+            "--:--",
+            "--:--",
+            "-",
+            "-"
+          ]
+        },
+        {
+          "result": {
+            "athleteName": "Marcel Bolbat",
+            "gender": "M",
+            "position": "DNF",
+            "countryCode": "DE",
+            "swimTime": "27:55",
+            "t1Time": "2:05"
+          },
+          "athletePath": "/athlete/marcel-bolbat",
+          "rawCells": [
+            "DNF",
+            "Marcel Bolbat",
+            "27:55 (22)",
+            "2:05",
+            "--:--",
+            "--:--",
+            "--:--",
+            "--:--",
+            "-",
+            "-"
+          ]
+        }
+      ],
+      "sof": 93.72
+    }
+  ],
+  "rows": [
+    {
+      "athleteName": "Julie Derron",
+      "gender": "W",
+      "position": 1,
+      "countryCode": "CH",
+      "swimTime": "26:19",
+      "t1Time": "2:04",
+      "bikeTime": "1:46:43",
+      "t2Time": "00:35",
+      "runTime": "1:02:24",
+      "totalTime": "3:18:04",
+      "ptoPoints": 99.76,
+      "seriesPoints": 55,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Caroline Pohle",
+      "gender": "W",
+      "position": 2,
+      "countryCode": "DE",
+      "swimTime": "26:17",
+      "t1Time": "2:07",
+      "bikeTime": "1:45:02",
+      "t2Time": "00:48",
+      "runTime": "1:05:48",
+      "totalTime": "3:20:01",
+      "ptoPoints": 97.21,
+      "seriesPoints": 46,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Imogen Simmonds",
+      "gender": "W",
+      "position": 3,
+      "countryCode": "CH",
+      "swimTime": "26:16",
+      "t1Time": "2:32",
+      "bikeTime": "1:46:10",
+      "t2Time": "00:59",
+      "runTime": "1:04:32",
+      "totalTime": "3:20:26",
+      "ptoPoints": 96.05,
+      "seriesPoints": 41,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Sara Pérez Sala",
+      "gender": "W",
+      "position": 4,
+      "countryCode": "ES",
+      "swimTime": "26:12",
+      "t1Time": "2:14",
+      "bikeTime": "1:46:46",
+      "t2Time": "1:09",
+      "runTime": "1:04:55",
+      "totalTime": "3:21:14",
+      "ptoPoints": 94.56,
+      "seriesPoints": 37,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Kate Waugh",
+      "gender": "W",
+      "position": 5,
+      "countryCode": "GB",
+      "swimTime": "26:13",
+      "t1Time": "2:07",
+      "bikeTime": "1:46:45",
+      "t2Time": "00:45",
+      "runTime": "1:06:30",
+      "totalTime": "3:22:17",
+      "ptoPoints": 92.86,
+      "seriesPoints": 33,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Georgia Taylor-Brown",
+      "gender": "W",
+      "position": 6,
+      "countryCode": "GB",
+      "swimTime": "26:21",
+      "t1Time": "2:03",
+      "bikeTime": "1:47:19",
+      "t2Time": "00:52",
+      "runTime": "1:06:13",
+      "totalTime": "3:22:46",
+      "ptoPoints": 91.69,
+      "seriesPoints": 30,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Nicole Van der Kaay",
+      "gender": "W",
+      "position": 7,
+      "countryCode": "NZ",
+      "swimTime": "26:14",
+      "t1Time": "1:57",
+      "bikeTime": "1:47:58",
+      "t2Time": "00:52",
+      "runTime": "1:06:20",
+      "totalTime": "3:23:19",
+      "ptoPoints": 90.47,
+      "seriesPoints": 27,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Jessica Fullagar",
+      "gender": "W",
+      "position": 8,
+      "countryCode": "GB",
+      "swimTime": "26:10",
+      "t1Time": "2:01",
+      "bikeTime": "1:48:02",
+      "t2Time": "00:43",
+      "runTime": "1:06:54",
+      "totalTime": "3:23:49",
+      "ptoPoints": 89.32,
+      "seriesPoints": 24,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Lizzie Rayner",
+      "gender": "W",
+      "position": 9,
+      "countryCode": "GB",
+      "swimTime": "28:33",
+      "t1Time": "2:15",
+      "bikeTime": "1:47:49",
+      "t2Time": "00:56",
+      "runTime": "1:05:33",
+      "totalTime": "3:25:05",
+      "ptoPoints": 87.49,
+      "seriesPoints": 21,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Bianca Bogen",
+      "gender": "W",
+      "position": 10,
+      "countryCode": "DE",
+      "swimTime": "26:23",
+      "t1Time": "2:09",
+      "bikeTime": "1:47:48",
+      "t2Time": "00:51",
+      "runTime": "1:08:56",
+      "totalTime": "3:26:04",
+      "ptoPoints": 85.92,
+      "seriesPoints": 18,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Audrey Merle",
+      "gender": "W",
+      "position": 11,
+      "countryCode": "FR",
+      "swimTime": "26:22",
+      "t1Time": "2:20",
+      "bikeTime": "1:48:08",
+      "t2Time": "00:54",
+      "runTime": "1:08:42",
+      "totalTime": "3:26:23",
+      "ptoPoints": 84.97,
+      "seriesPoints": 16,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Alanis Siffert",
+      "gender": "W",
+      "position": 12,
+      "countryCode": "CH",
+      "swimTime": "26:22",
+      "t1Time": "2:14",
+      "bikeTime": "1:47:56",
+      "t2Time": "00:43",
+      "runTime": "1:09:45",
+      "totalTime": "3:26:58",
+      "ptoPoints": 83.79,
+      "seriesPoints": 14,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Daniela Kleiser",
+      "gender": "W",
+      "position": 13,
+      "countryCode": "DE",
+      "swimTime": "34:48",
+      "t1Time": "2:29",
+      "bikeTime": "1:51:41",
+      "t2Time": "1:09",
+      "runTime": "1:00:32",
+      "totalTime": "3:30:37",
+      "ptoPoints": 79.87,
+      "seriesPoints": 12,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Natalie Van Coevorden",
+      "gender": "W",
+      "position": 14,
+      "countryCode": "AU",
+      "swimTime": "26:18",
+      "t1Time": "2:18",
+      "bikeTime": "1:53:09",
+      "t2Time": "00:50",
+      "runTime": "1:09:15",
+      "totalTime": "3:31:48",
+      "ptoPoints": 78.18,
+      "seriesPoints": 10,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Hanne De Vet",
+      "gender": "W",
+      "position": 15,
+      "countryCode": "BE",
+      "swimTime": "26:59",
+      "t1Time": "2:24",
+      "bikeTime": "1:53:15",
+      "t2Time": "00:44",
+      "runTime": "1:11:15",
+      "totalTime": "3:34:35",
+      "ptoPoints": 75.07,
+      "seriesPoints": 9,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Kaidi Kivioja",
+      "gender": "W",
+      "position": 16,
+      "countryCode": "EE",
+      "swimTime": "30:00",
+      "t1Time": "2:32",
+      "bikeTime": "1:49:54",
+      "t2Time": "00:49",
+      "runTime": "1:12:36",
+      "totalTime": "3:35:49",
+      "ptoPoints": 73.36,
+      "seriesPoints": 8,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Lisa-Maria Dornauer",
+      "gender": "W",
+      "position": 17,
+      "countryCode": "AT",
+      "swimTime": "30:08",
+      "t1Time": "2:24",
+      "bikeTime": "1:53:24",
+      "t2Time": "00:59",
+      "runTime": "1:11:00",
+      "totalTime": "3:37:52",
+      "ptoPoints": 70.93,
+      "seriesPoints": 7,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Francesca Crestani",
+      "gender": "W",
+      "position": 18,
+      "countryCode": "IT",
+      "swimTime": "28:57",
+      "t1Time": "2:17",
+      "bikeTime": "1:54:51",
+      "t2Time": "00:45",
+      "runTime": "1:11:31",
+      "totalTime": "3:38:19",
+      "ptoPoints": 69.94,
+      "seriesPoints": 6,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Lotte Wilms",
+      "gender": "W",
+      "position": 19,
+      "countryCode": "NL",
+      "swimTime": "26:24",
+      "t1Time": "2:35",
+      "bikeTime": "1:55:49",
+      "t2Time": "1:01",
+      "runTime": "1:13:13",
+      "totalTime": "3:39:00",
+      "ptoPoints": 68.76,
+      "seriesPoints": 5,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Merle Brunnee",
+      "gender": "W",
+      "position": 20,
+      "countryCode": "DE",
+      "swimTime": "34:50",
+      "t1Time": "2:37",
+      "bikeTime": "1:51:28",
+      "t2Time": "00:59",
+      "runTime": "1:10:16",
+      "totalTime": "3:40:08",
+      "ptoPoints": 67.19,
+      "seriesPoints": 4,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Hayden Wilde",
+      "gender": "M",
+      "position": 1,
+      "countryCode": "NZ",
+      "swimTime": "24:48",
+      "t1Time": "1:50",
+      "bikeTime": "1:33:06",
+      "t2Time": "00:42",
+      "runTime": "56:40",
+      "totalTime": "2:57:04",
+      "ptoPoints": 99.83,
+      "seriesPoints": 55,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Kyle Smith",
+      "gender": "M",
+      "position": 2,
+      "countryCode": "NZ",
+      "swimTime": "24:56",
+      "t1Time": "1:51",
+      "bikeTime": "1:33:01",
+      "t2Time": "00:36",
+      "runTime": "58:15",
+      "totalTime": "2:58:37",
+      "ptoPoints": 97.47,
+      "seriesPoints": 46,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Lasse Nygaard Priester",
+      "gender": "M",
+      "position": 3,
+      "countryCode": "DE",
+      "swimTime": "24:53",
+      "t1Time": "1:57",
+      "bikeTime": "1:38:33",
+      "t2Time": "00:36",
+      "runTime": "54:16",
+      "totalTime": "3:00:12",
+      "ptoPoints": 95.1,
+      "seriesPoints": 41,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Rico Bogen",
+      "gender": "M",
+      "position": 4,
+      "countryCode": "DE",
+      "swimTime": "24:52",
+      "t1Time": "1:48",
+      "bikeTime": "1:33:02",
+      "t2Time": "00:43",
+      "runTime": "1:00:40",
+      "totalTime": "3:01:02",
+      "ptoPoints": 93.5,
+      "seriesPoints": 37,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Mika Noodt",
+      "gender": "M",
+      "position": 5,
+      "countryCode": "DE",
+      "swimTime": "24:51",
+      "t1Time": "1:55",
+      "bikeTime": "1:33:07",
+      "t2Time": "00:41",
+      "runTime": "1:01:05",
+      "totalTime": "3:01:38",
+      "ptoPoints": 92.15,
+      "seriesPoints": 33,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Henry Räppo",
+      "gender": "M",
+      "position": 6,
+      "countryCode": "EE",
+      "swimTime": "24:53",
+      "t1Time": "1:59",
+      "bikeTime": "1:36:16",
+      "t2Time": "00:41",
+      "runTime": "58:51",
+      "totalTime": "3:02:38",
+      "ptoPoints": 90.41,
+      "seriesPoints": 30,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Menno Koolhaas",
+      "gender": "M",
+      "position": 7,
+      "countryCode": "NL",
+      "swimTime": "24:52",
+      "t1Time": "1:52",
+      "bikeTime": "1:38:31",
+      "t2Time": "00:33",
+      "runTime": "58:36",
+      "totalTime": "3:04:24",
+      "ptoPoints": 87.92,
+      "seriesPoints": 27,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Gregor Payet",
+      "gender": "M",
+      "position": 8,
+      "countryCode": "LU",
+      "swimTime": "24:58",
+      "t1Time": "1:53",
+      "bikeTime": "1:39:31",
+      "t2Time": "00:33",
+      "runTime": "58:14",
+      "totalTime": "3:05:07",
+      "ptoPoints": 86.49,
+      "seriesPoints": 24,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Andrea Salvisberg",
+      "gender": "M",
+      "position": 9,
+      "countryCode": "CH",
+      "swimTime": "25:03",
+      "t1Time": "2:09",
+      "bikeTime": "1:38:07",
+      "t2Time": "00:39",
+      "runTime": "1:00:38",
+      "totalTime": "3:06:33",
+      "ptoPoints": 84.36,
+      "seriesPoints": 21,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Wilhelm Hirsch",
+      "gender": "M",
+      "position": 10,
+      "countryCode": "DE",
+      "swimTime": "24:56",
+      "t1Time": "1:59",
+      "bikeTime": "1:38:32",
+      "t2Time": "00:30",
+      "runTime": "1:01:08",
+      "totalTime": "3:07:03",
+      "ptoPoints": 83.18,
+      "seriesPoints": 18,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Jack Hutchens",
+      "gender": "M",
+      "position": 11,
+      "countryCode": "GB",
+      "swimTime": "25:02",
+      "t1Time": "2:06",
+      "bikeTime": "1:43:08",
+      "t2Time": "00:42",
+      "runTime": "57:13",
+      "totalTime": "3:08:08",
+      "ptoPoints": 81.43,
+      "seriesPoints": 16,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Kurt McDonald",
+      "gender": "M",
+      "position": 12,
+      "countryCode": "AU",
+      "swimTime": "25:03",
+      "t1Time": "2:02",
+      "bikeTime": "1:38:27",
+      "t2Time": "00:39",
+      "runTime": "1:02:08",
+      "totalTime": "3:08:17",
+      "ptoPoints": 80.62,
+      "seriesPoints": 14,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Thomas Davis",
+      "gender": "M",
+      "position": 13,
+      "countryCode": "GB",
+      "swimTime": "25:00",
+      "t1Time": "2:08",
+      "bikeTime": "1:39:23",
+      "t2Time": "00:48",
+      "runTime": "1:01:07",
+      "totalTime": "3:08:24",
+      "ptoPoints": 79.86,
+      "seriesPoints": 12,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Youri Keulen",
+      "gender": "M",
+      "position": 14,
+      "countryCode": "NL",
+      "swimTime": "24:59",
+      "t1Time": "2:10",
+      "bikeTime": "1:40:49",
+      "t2Time": "00:48",
+      "runTime": "1:00:15",
+      "totalTime": "3:09:00",
+      "ptoPoints": 78.64,
+      "seriesPoints": 10,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Antonio Benito López",
+      "gender": "M",
+      "position": 15,
+      "countryCode": "ES",
+      "swimTime": "24:53",
+      "t1Time": "2:00",
+      "bikeTime": "1:38:30",
+      "t2Time": "00:48",
+      "runTime": "1:03:06",
+      "totalTime": "3:09:15",
+      "ptoPoints": 77.77,
+      "seriesPoints": 9,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Will Draper",
+      "gender": "M",
+      "position": 16,
+      "countryCode": "GB",
+      "swimTime": "26:51",
+      "t1Time": "2:00",
+      "bikeTime": "1:39:36",
+      "t2Time": "00:40",
+      "runTime": "1:01:45",
+      "totalTime": "3:10:50",
+      "ptoPoints": 75.58,
+      "seriesPoints": 8,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Quentin Barreau",
+      "gender": "M",
+      "position": 17,
+      "countryCode": "FR",
+      "swimTime": "24:57",
+      "t1Time": "1:56",
+      "bikeTime": "1:43:33",
+      "t2Time": "00:48",
+      "runTime": "1:01:08",
+      "totalTime": "3:12:21",
+      "ptoPoints": 73.47,
+      "seriesPoints": 7,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Paul Schuster",
+      "gender": "M",
+      "position": 18,
+      "countryCode": "DE",
+      "swimTime": "25:02",
+      "t1Time": "2:09",
+      "bikeTime": "1:43:11",
+      "t2Time": "00:58",
+      "runTime": "1:01:27",
+      "totalTime": "3:12:45",
+      "ptoPoints": 72.49,
+      "seriesPoints": 6,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Jannik Schaufler",
+      "gender": "M",
+      "position": 19,
+      "countryCode": "DE",
+      "swimTime": "24:50",
+      "t1Time": "1:59",
+      "bikeTime": "1:42:04",
+      "t2Time": "00:46",
+      "runTime": "1:06:05",
+      "totalTime": "3:15:42",
+      "ptoPoints": 68.97,
+      "seriesPoints": 5,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Blake Harris",
+      "gender": "M",
+      "position": 20,
+      "countryCode": "CA",
+      "swimTime": "26:48",
+      "t1Time": "2:07",
+      "bikeTime": "1:39:39",
+      "t2Time": "00:50",
+      "runTime": "1:08:23",
+      "totalTime": "3:17:44",
+      "ptoPoints": 66.38,
+      "seriesPoints": 4,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Ondrej Kubo",
+      "gender": "M",
+      "position": 21,
+      "countryCode": "SK",
+      "swimTime": "28:26",
+      "t1Time": "2:13",
+      "bikeTime": "1:45:25",
+      "t2Time": "1:02",
+      "runTime": "1:08:12",
+      "totalTime": "3:25:17",
+      "ptoPoints": 58.27,
+      "seriesPoints": 2,
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Filipe Azevedo",
+      "gender": "M",
+      "position": "DNF",
+      "countryCode": "PT",
+      "swimTime": "24:57",
+      "t1Time": "2:09",
+      "raceEditionId": "t100-qatar-2026"
+    },
+    {
+      "athleteName": "Marcel Bolbat",
+      "gender": "M",
+      "position": "DNF",
+      "countryCode": "DE",
+      "swimTime": "27:55",
+      "t1Time": "2:05",
+      "raceEditionId": "t100-qatar-2026"
+    }
+  ],
+  "matches": [
+    {
+      "athleteName": "Julie Derron",
+      "athleteId": 102,
+      "athletePath": "/athlete/julie-derron"
+    },
+    {
+      "athleteName": "Caroline Pohle",
+      "athleteId": 117,
+      "athletePath": "/athlete/carolin-pohle"
+    },
+    {
+      "athleteName": "Imogen Simmonds",
+      "athleteId": 112,
+      "athletePath": "/athlete/imogen-simmonds"
+    },
+    {
+      "athleteName": "Sara Pérez Sala",
+      "athleteId": 116,
+      "athletePath": "/athlete/sara-perez-sala"
+    },
+    {
+      "athleteName": "Kate Waugh",
+      "athleteId": 101,
+      "athletePath": "/athlete/kate-waugh"
+    },
+    {
+      "athleteName": "Georgia Taylor-Brown",
+      "athleteId": 105,
+      "athletePath": "/athlete/georgia-taylor-brown"
+    },
+    {
+      "athleteName": "Nicole Van der Kaay",
+      "athleteId": 123,
+      "athletePath": "/athlete/nicole-van-der-kaay"
+    },
+    {
+      "athleteName": "Jessica Fullagar",
+      "athleteId": 20008,
+      "athletePath": "/athlete/jessica-fullagar"
+    },
+    {
+      "athleteName": "Lizzie Rayner",
+      "athleteId": 124,
+      "athletePath": "/athlete/lizzie-rayner"
+    },
+    {
+      "athleteName": "Bianca Bogen",
+      "athleteId": 121,
+      "athletePath": "/athlete/bianca-bogen"
+    },
+    {
+      "athleteName": "Audrey Merle",
+      "athleteId": 127,
+      "athletePath": "/athlete/audrey-merle"
+    },
+    {
+      "athleteName": "Alanis Siffert",
+      "athleteId": 111,
+      "athletePath": "/athlete/alanis-siffert"
+    },
+    {
+      "athleteName": "Daniela Kleiser",
+      "athleteId": 139,
+      "athletePath": "/athlete/daniela-kleiser"
+    },
+    {
+      "athleteName": "Natalie Van Coevorden",
+      "athleteId": 132,
+      "athletePath": "/athlete/natalie-van-coevorden"
+    },
+    {
+      "athleteName": "Hanne De Vet",
+      "athleteId": 125,
+      "athletePath": "/athlete/hanne-de-vet"
+    },
+    {
+      "athleteName": "Kaidi Kivioja",
+      "athleteId": 141,
+      "athletePath": "/athlete/kaidi-kivioja"
+    },
+    {
+      "athleteName": "Lisa-Maria Dornauer",
+      "athleteId": 20009,
+      "athletePath": "/athlete/lisa-maria-dornauer"
+    },
+    {
+      "athleteName": "Francesca Crestani",
+      "athleteId": 10746,
+      "athletePath": "/athlete/francesca-crestani"
+    },
+    {
+      "athleteName": "Lotte Wilms",
+      "athleteId": 122,
+      "athletePath": "/athlete/lotte-wilms"
+    },
+    {
+      "athleteName": "Merle Brunnee",
+      "athleteId": 10862,
+      "athletePath": "/athlete/merle-brunnee"
+    },
+    {
+      "athleteName": "Hayden Wilde",
+      "athleteId": 3,
+      "athletePath": "/athlete/hayden-wilde"
+    },
+    {
+      "athleteName": "Kyle Smith",
+      "athleteId": 32,
+      "athletePath": "/athlete/kyle-smith"
+    },
+    {
+      "athleteName": "Lasse Nygaard Priester",
+      "athleteId": 11,
+      "athletePath": "/athlete/lasse-nygaard-priester"
+    },
+    {
+      "athleteName": "Rico Bogen",
+      "athleteId": 5,
+      "athletePath": "/athlete/rico-bogen"
+    },
+    {
+      "athleteName": "Mika Noodt",
+      "athleteId": 4,
+      "athletePath": "/athlete/mika-noodt"
+    },
+    {
+      "athleteName": "Henry Räppo",
+      "athleteId": 93,
+      "athletePath": "/athlete/henry-raeppo"
+    },
+    {
+      "athleteName": "Menno Koolhaas",
+      "athleteId": 10,
+      "athletePath": "/athlete/menno-koolhaas"
+    },
+    {
+      "athleteName": "Gregor Payet",
+      "athleteId": 19,
+      "athletePath": "/athlete/gregor-payet"
+    },
+    {
+      "athleteName": "Andrea Salvisberg",
+      "athleteId": 57,
+      "athletePath": "/athlete/andrea-salvisberg"
+    },
+    {
+      "athleteName": "Wilhelm Hirsch",
+      "athleteId": 10621,
+      "athletePath": "/athlete/willhelm-hirsch"
+    },
+    {
+      "athleteName": "Jack Hutchens",
+      "athleteId": 10202,
+      "athletePath": "/athlete/jack-hutchens"
+    },
+    {
+      "athleteName": "Kurt McDonald",
+      "athleteId": 18,
+      "athletePath": "/athlete/kurt-mcdonald"
+    },
+    {
+      "athleteName": "Thomas Davis",
+      "athleteId": 10571,
+      "athletePath": "/athlete/thomas-davis"
+    },
+    {
+      "athleteName": "Youri Keulen",
+      "athleteId": 12,
+      "athletePath": "/athlete/youri-keulen"
+    },
+    {
+      "athleteName": "Antonio Benito López",
+      "athleteId": 44,
+      "athletePath": "/athlete/antonio-benito-lopez"
+    },
+    {
+      "athleteName": "Will Draper",
+      "athleteId": 20005,
+      "athletePath": "/athlete/will-draper"
+    },
+    {
+      "athleteName": "Quentin Barreau",
+      "athleteId": 10480,
+      "athletePath": "/athlete/quentin-barreau"
+    },
+    {
+      "athleteName": "Paul Schuster",
+      "athleteId": 10467,
+      "athletePath": "/athlete/paul-schuster"
+    },
+    {
+      "athleteName": "Jannik Schaufler",
+      "athleteId": 20001,
+      "athletePath": "/athlete/jannik-schaufler"
+    },
+    {
+      "athleteName": "Blake Harris",
+      "athleteId": 62,
+      "athletePath": "/athlete/blake-harris"
+    },
+    {
+      "athleteName": "Ondrej Kubo",
+      "athleteId": 10457,
+      "athletePath": "/athlete/ondrej-kubo"
+    },
+    {
+      "athleteName": "Filipe Azevedo",
+      "athleteId": 46,
+      "athletePath": "/athlete/filipe-azevedo"
+    },
+    {
+      "athleteName": "Marcel Bolbat",
+      "athleteId": 20004,
+      "athletePath": "/athlete/marcel-bolbat"
+    }
+  ],
+  "unmatched": [],
+  "anomalies": [
+    {
+      "type": "missing-splits",
+      "athleteName": "Filipe Azevedo",
+      "status": "DNF",
+      "fields": [
+        "bikeTime",
+        "t2Time",
+        "runTime"
+      ]
+    },
+    {
+      "type": "missing-splits",
+      "athleteName": "Marcel Bolbat",
+      "status": "DNF",
+      "fields": [
+        "bikeTime",
+        "t2Time",
+        "runTime"
+      ]
+    }
+  ],
+  "editionSof": [
+    {
+      "editionId": "t100-qatar-2026",
+      "sof": {
+        "men": 93.72,
+        "women": 94.76
+      },
+      "missing": []
+    }
+  ],
+  "localizationReview": []
+}

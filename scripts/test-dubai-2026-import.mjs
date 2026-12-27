@@ -68,9 +68,10 @@ function assertHistorical(catalog, results) {
   assert.equal(catalog.length,1170)
   assert.equal(new Set(catalog.map(a=>a.id)).size,1170)
   assert.equal(hash(catalog.filter(a=>a.id<=baseline.maxAthleteId)),baseline.athletesSha256)
-  assert.equal(results.length,4633)
-  assert.equal(new Set(results.map(r=>r.id)).size,4633)
+  assert.equal(results.length,4676)
+  assert.equal(new Set(results.map(r=>r.id)).size,4676)
   assert.equal(hash(results.slice(0,4592)),baseline.resultsSha256)
+  assert.equal(hash(results.slice(0,4633)),'8d61bec893a1386a1ed1372b4edbd1a3f1ee12b4b4e0866de8eb749d476754be')
 }
 test('all existing profiles and historical results remain byte-equivalent',()=>assertHistorical(athletes,raceResults))
 test('historical preservation rejects ID, name and result mutations',()=>{
@@ -84,7 +85,7 @@ test('historical preservation rejects ID, name and result mutations',()=>{
   }
 })
 test('runtime Dubai rows allocate new IDs and link all 41 athletes',()=>{
-  const actual=raceResults.slice(4592)
+  const actual=raceResults.slice(4592,4633)
   assert.deepEqual(actual,rows.map((r,i)=>({...r,id:4593+i})))
   const linked=linkResultsToAthletes(actual)
   assert.equal(new Set(linked.map(r=>r.athleteId)).size,41)
@@ -97,12 +98,12 @@ test('approved Russian names, countries and PTO identity mappings resolve for al
     const a=athletes.find(a=>a.id===id)
     assert.equal(a.nameEn,en);assert.equal(a.name,ru);assert.equal(a.countryCode,code)
     assert.equal(registry.mappings.find(m=>m.id===id).url,'https://stats.protriathletes.org/athlete/'+slug)
-    assert.equal(linkResultsToAthletes(raceResults).filter(r=>r.athleteId===id).length,1)
+    assert.equal(linkResultsToAthletes(raceResults.slice(0,4633)).filter(r=>r.athleteId===id).length,1)
   }
 })
 
 test('Race Detail tables and three profiles render approved Russian names, flags and Dubai results',()=>{
- const linked=linkResultsToAthletes(raceResults.slice(4592))
+ const linked=linkResultsToAthletes(raceResults.slice(4592,4633))
  for(const id of [20016,20017,20018]) {
   const a=athletes.find(a=>a.id===id)
   const table=renderToStaticMarkup(createElement(Table,{results:linked,athletes,selectedGender:a.gender,onAthleteClick:()=>{}}))

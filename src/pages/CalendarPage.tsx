@@ -182,7 +182,7 @@ function CalendarPage({ races, dataStatus = 'ready', searchRaces = races, viewSt
 
   const renderRaceCard = (item: RaceCardItem, showYear = false) => {
     const { race, displayDateEndISO, displayGender } = item
-    const dateText = getRaceDateText({ dateISO: race.dateISO, dateEndISO: displayDateEndISO ?? race.dateEndISO }, { includeYear: showYear })
+    const dateText = getRaceDateText({ ...race, dateEndISO: displayDateEndISO ?? race.dateEndISO }, { includeYear: showYear })
     return (
       <RaceCard
         key={`${race.raceId}-${race.year}-${dateText}`}
