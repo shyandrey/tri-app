@@ -2,7 +2,7 @@ import { selectPrimarySeason } from './config/season'
 import { useEffect, useState } from 'react'
 import { getMoscowDateISO, getRaceDateText, isRaceFinished } from './utils/raceDate'
 import LatestNews from './components/LatestNews'
-import FeedbackPage from './pages/FeedbackPage'
+import SecondaryRoute from './pages/SecondaryRoute'
 import { genericFeedbackContext } from '../shared/feedback'
 import type { FeedbackContext } from '../shared/feedback'
 import { allRaceEditionViews, isRaceInCalendar, calendarRaceEditions as races } from './data/raceEditions'
@@ -24,7 +24,6 @@ import './athletes-refinements.css'
 import './bottom-nav-glass.css'
 import RaceCard from './components/RaceCard'
 import BottomNav from './components/BottomNav'
-import MorePage from './pages/MorePage'
 import HomeShowcase from './components/HomeShowcase'
 import { AthleteIcon, CalendarIcon, GearIcon, PointsTableIcon, ChevronRightIcon, LightningIcon } from './components/AppIcons'
 import { groupRacesForHome, homeRaceDisplayDates } from './utils/homeRacePresentation'
@@ -111,8 +110,7 @@ function AppScreen({ route, navigate, back }: { route: Route; navigate: (route: 
 
   if (page === 'athletes' || page === 'athlete' || page === 'race' || page === 'rankings') return <SportsRoute route={route} navigate={navigate} back={back} />
 
-  if (page === 'feedback') return <FeedbackPage context={route.feedback ?? genericFeedbackContext} onBack={back} />
-  if (page === 'more') return <MorePage onBack={back} onNavigate={navigateSection} onFeedback={() => openFeedback(genericFeedbackContext)} />
+  if (page === 'feedback' || page === 'more') return <SecondaryRoute page={page} context={route.page === 'feedback' ? route.feedback ?? genericFeedbackContext : genericFeedbackContext} onBack={back} onNavigate={navigateSection} onFeedback={() => openFeedback(genericFeedbackContext)} />
 
   return (
     <main className="app app--home-experiment">
