@@ -60,7 +60,23 @@ test('Wave C verified countries preserve four identities, historical countries a
       assert.equal(profile.country,country)
       assert.equal(resultAthletes.find(a=>a.id===id).countryCode,countryCode)
       assert.equal(registry[nameEn].countryCode,countryCode)
-      const rows = linked.filter(r=>r.athleteName===nameEn && r.raceEditionId!=='ironman-world-championship-kona-2026')
+      const allRows = linked.filter(r=>r.athleteName===nameEn && r.raceEditionId!=='ironman-world-championship-kona-2026')
+      // DATA-04 country-review pins these three historical rows. DATA-05B later
+      // appended Dubai; verify that row independently rather than growing history.
+      const rows = id===10235 ? allRows.filter(r=>r.raceEditionId!=='t100-dubai-2026') : allRows
+      if (id===10235) {
+        assert.deepEqual(registry[nameEn].historicalCountryReview.rows.map(r=>r.runtimeResultId),[2491,3788,4461])
+        assert.equal(registry[nameEn].historicalCountryReview.verifiedCountryCode,'US')
+        assert.equal(registry[nameEn].profileUrl,'https://stats.protriathletes.org/athlete/jeremy-maclean')
+        assert.deepEqual(rows.map(r=>[r.id,r.raceEditionId,r.athleteId,r.athleteName,r.gender,r.countryCode,r.position,r.totalTime]),[
+          [2491,'ironman-70-3-swansea-2025',10235,'Jeremy Maclean','M','US','DNF',undefined],
+          [3788,'ironman-70-3-elsinore-2026',10235,'Jeremy Maclean','M','US',15,'3:45:17'],
+          [4461,'ironman-70-3-world-championship-2026-men',10235,'Jeremy Maclean','M','US',44,'4:17:20'],
+        ])
+        const dubai = allRows.filter(r=>r.raceEditionId==='t100-dubai-2026')
+        assert.deepEqual(dubai,[{id:4633,athleteName:'Jeremy Maclean',gender:'M',position:'DNF',countryCode:'US',swimTime:'26:34',t1Time:'3:01',raceEditionId:'t100-dubai-2026',athleteId:10235}])
+        assert.equal(allRows.length,4)
+      }
       assert.deepEqual(rows.map(r=>r.countryCode),countries, 'Historical countries must match reviewed race-row evidence')
       assert.ok(rows.every(r=>r.athleteId===id))
       if (id===10144 || id===10541) {

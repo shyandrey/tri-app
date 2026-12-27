@@ -20,8 +20,8 @@ function checkGraph(chunks) {
   assert.deepEqual(leaked, [], 'Sports modules must never be in the initial static dependency closure')
   return initial
 }
-test('production Home graph excludes sports data/UI/ranking and stays below 300 KB total JS', async () => {
-  const built = await build({ logLevel: 'silent', build: { write: false } })
+for (const mode of ['production', 'season2027-preview']) test(`${mode} Home graph excludes sports and secondary UI and stays below 300 KB total JS`, async () => {
+  const built = await build({ mode, logLevel: 'silent', build: { write: false } })
   const outputs = (Array.isArray(built) ? built : [built]).flatMap(b => b.output)
   const chunks = outputs.filter(o => o.type === 'chunk')
   const initial = checkGraph(chunks)
@@ -29,6 +29,7 @@ test('production Home graph excludes sports data/UI/ranking and stays below 300 
   assert.throws(() => checkGraph([{ fileName: 'index.js', isEntry: true, imports: ['hidden.js'], modules: {} },
     { fileName: 'hidden.js', imports: [], modules: { '/src/data/athletes/resultAthletes.generated.ts': {} } }]))
   assert.ok(chunks.some(c => !initial.includes(c) && Object.keys(c.modules).some(id => id.includes('/data/results/'))))
+  assert.deepEqual(initial.flatMap(c => Object.keys(c.modules)).filter(id => /\/pages\/(?:FeedbackPage|MorePage|secondary-pages)\./.test(id)), [], 'Secondary pages load only on navigation')
   const total = initial.reduce((n, c) => n + Buffer.byteLength(c.code), 0)
   assert.ok(total <= 300_000, `initial required JS is ${total} bytes`)
   console.log(JSON.stringify({ totalInitialRaw: total, totalInitialGzip: initial.reduce((n,c)=>n+gzipSync(c.code).length,0), initialRequests: initial.length,

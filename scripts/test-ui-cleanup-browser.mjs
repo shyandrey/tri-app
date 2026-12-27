@@ -97,7 +97,7 @@ try {
   assert.equal(await js('document.querySelectorAll(".athlete-card").length'),50)
   const counts=await js('[...document.querySelectorAll(".athletes-gender-card__count,.athletes-country-chip__count")].map(e=>e.textContent)')
   assert.deepEqual(counts,[])
-  assert.equal(await js('document.querySelector(".athletes-presentation-count").textContent'),'Показаны 50 из 1167')
+  assert.equal(await js('document.querySelector(".athletes-presentation-count").textContent'),'Показаны 50 из 1170')
   if(width===390)await shot(`${output}/athletes-390.png`)
   await click('.athlete-card')
   const profile=await bounds(['.athlete-detail-page','.athlete-detail__results','.bottom-nav']);align(profile,width)
