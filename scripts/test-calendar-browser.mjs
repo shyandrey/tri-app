@@ -2,6 +2,8 @@ import { verifySeasonProfile, previewCalendar } from './browser-season-contract.
 import assert from 'node:assert/strict'
 import fs from 'node:fs/promises'
 const profile = await verifySeasonProfile(process.env.TRI_APP_URL ?? 'http://127.0.0.1:5197')
+// Clicking the already-selected primary season is a no-op; Preview explicitly selects 2026.
+const selectedSeasonState = profile === 'preview2027' ? { season: 2026 } : {}
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms))
 const targets = await (await fetch((process.env.TRI_CDP_URL ?? 'http://127.0.0.1:9232') + '/json/list')).json()
 const socket = new WebSocket(targets.find(t => t.type === 'page').webSocketDebuggerUrl)
@@ -126,7 +128,7 @@ try {
     await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',windowsVirtualKeyCode:13})
     await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13})
     await wait(150); await count(79)
-    assert.deepEqual(await js('history.state.triNavigation.ui.calendar'),{search:'',filter:'Все',timeFilter:'all',openArchiveYears:archiveState,season:2026})
+    assert.deepEqual(await js('history.state.triNavigation.ui.calendar'),{search:'',filter:'Все',timeFilter:'all',openArchiveYears:archiveState,...selectedSeasonState})
     assert.equal(await js('document.querySelector(".calendar-empty")'),null)
     const seasonClock = await send('Page.addScriptToEvaluateOnNewDocument', {source: `(()=>{const RealDate=Date;globalThis.Date=class extends RealDate{constructor(...args){super(...(args.length?args:['2026-10-18T09:00:00Z']))}static now(){return RealDate.parse('2026-10-18T09:00:00Z')}}})()`})
     try {
@@ -153,7 +155,7 @@ try {
       await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',windowsVirtualKeyCode:13})
       await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13})
       await wait(150)
-      assert.deepEqual(await js('history.state.triNavigation.ui.calendar'),{search:'',filter:'IRONMAN Pro Series',timeFilter:'finished',openArchiveYears:savedArchives,season:2026})
+      assert.deepEqual(await js('history.state.triNavigation.ui.calendar'),{search:'',filter:'IRONMAN Pro Series',timeFilter:'finished',openArchiveYears:savedArchives,...selectedSeasonState})
       assert.ok((await cards()).length>0)
       assert.equal(await js('document.documentElement.scrollWidth>innerWidth'),false)
     } finally {await send('Page.removeScriptToEvaluateOnNewDocument',{identifier:seasonClock.identifier})}
