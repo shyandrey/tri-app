@@ -2,6 +2,17 @@
 
 ## CURRENT STATE
 
+### UI-NY-01 — Iteration 2 · local QA PASS / visual review pending
+
+Updated/evidence observed **2026-12-30**. Iteration 1 independent review **PASS** (owner report); its archive, manifest and evidence preserved. Existing isolated checkout `/private/tmp/300w-ui-ny01-20261229`, branch `task/ui-ny01-winter-edition`, unchanged HEAD/base `4ac84682eda94e68e56cdd11b0c03a5bde5c2d0e`. This is a local **uncommitted, unpublished, undeployed** revision, not a Preview release.
+
+Iteration 2 reuses the Home garland on **Calendar, Athletes and More only**, at0.65 opacity, with shallow10px decorative top strip and no ornaments. It scrolls with the document;no header/content height changes. Safe-area insets clip the strip rather than move it onto text or controls. Home and snowflake rendered markup are byte-identical to reviewed Iteration1;existing CSS retained,SVG assets and lifetime code unchanged. Detail/rankings/Feedback pages retain snowflakes only. Expiry remains **2027-01-12 00:00 Europe/Moscow**,exclusive,with foreground/resume checks and no annual recurrence.
+
+Qualification: **4/4 unit/initial-graph tests PASS**;Preview2027 build/App+Worker typechecks,targeted lint,diff-check PASS. **71 browser assertions +5 pointer/swipe/safe-area checks PASS**. Widths320/390/440/1024;all four main pages captured before/after/expired,with no intersections or geometry/scroll shifts. Search,filters,carousel,Back,bottom navigation,reduced motion and cutoff covered. Initial JS **297,814 /300,000 bytes** (+265vsIteration1;5initialJS requests unchanged). No new assets,dependencies or external requests. Physical iPhoneSafari/Telegram **NOT RUN / pending owner testing**;prior landscape evidence retained for unchanged Home.
+
+Review URL **http://127.0.0.1:5188** (Preview2027). Updated review bundle,comparison gallery and Continuous Handoff: `/private/tmp/300w-ui-ny01-evidence/iteration2/REPORT.md`. Next: **owner visual acceptance and independent review**. No commit/push/PR/deploy,sports/routing/profile/version changes,DevBridge transition or SeasonSwitch authorized. Earlier broader Project Board entries retain their original observation dates;this local checkpoint is not publication.
+
+
 Updated **2026-12-19 (Europe/Moscow)**. Local, uncommitted checkpoint; not GitHub publication or deployment. Git refs were observed December 19; environment identities below retain December 15 evidence, not fresh live checks.
 
 ### Environments and accepted source
