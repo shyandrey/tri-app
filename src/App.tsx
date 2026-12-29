@@ -1,3 +1,5 @@
+import { useWinterEdition } from './seasonal/useWinterEdition'
+import { WinterHeader, WinterInteriorGarland, WinterSnowflakes } from './seasonal/WinterEdition'
 import { selectPrimarySeason } from './config/season'
 import { useEffect, useState } from 'react'
 import { getMoscowDateISO, getRaceDateText, isRaceFinished } from './utils/raceDate'
@@ -71,10 +73,11 @@ function resolveRoute(route: Route): Route {
 }
 
 function App({ initialHash }: { initialHash?: string }) {
-  return <NavigationRoot resolve={resolveRoute} initialHash={initialHash}>{(route, navigate, back) => <AppScreen route={route} navigate={navigate} back={back} />}</NavigationRoot>
+  const winter = useWinterEdition()
+  return <NavigationRoot resolve={resolveRoute} initialHash={initialHash}>{(route, navigate, back) => <><AppScreen route={route} navigate={navigate} back={back} winter={winter} />{winter && <WinterSnowflakes />}{winter && ['calendar', 'athletes', 'more'].includes(route.page) && <WinterInteriorGarland />}</>}</NavigationRoot>
 }
 
-function AppScreen({ route, navigate, back }: { route: Route; navigate: (route: Route) => void; back: () => void }) {
+function AppScreen({ route, navigate, back, winter }: { winter: boolean; route: Route; navigate: (route: Route) => void; back: () => void }) {
   const [today, setToday] = useState(getMoscowDateISO)
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout>
@@ -115,6 +118,7 @@ function AppScreen({ route, navigate, back }: { route: Route; navigate: (route: 
   return (
     <main className="app app--home-experiment">
       <header className="home-header">
+        {winter && <WinterHeader />}
         <div className="home-header__top-row">
           <h1 className="home-wordmark" aria-label="300W⚡">
             <span className="home-wordmark__mark" aria-hidden="true"><LightningIcon /></span>
