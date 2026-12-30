@@ -41,11 +41,11 @@ test('Roth appears in every calendar year; official Standings remain IM/T100 onl
  for(const season of [2024,2025,2026,2027]){const root=Calendar({races:data.calendarRaceEditions,searchRaces:all,viewState:{season,search:'',filter:'Все',timeFilter:'all',openArchiveYears:[]},onViewStateChange(){},onBack(){},onNavigate(){},onRaceClick(){}});const cards=[];function walk(n){if(Array.isArray(n))return n.forEach(walk);if(!n||typeof n!=='object')return;if(n.type?.name==='RaceCard')cards.push(n);walk(n.props?.children)}walk(root);assert.ok(cards.some(c=>/Challenge Roth/.test(c.props.name)))}
  assert.deepEqual([...new Set(standings.officialStandings.map(r=>r.series))].sort(),['IRONMAN_PRO_SERIES','T100'])
 })
-test('release prepare explicitly selects Preview2027, Production2026; wrong cross-env profiles rejected',()=>{
+test('release prepare explicitly selects Preview2027, Production2027; wrong cross-env profiles rejected',()=>{
  assert.deepEqual(releaseBuildArgs('preview'),['run','build','--','--mode','season2027-preview'])
  assert.deepEqual(releaseBuildArgs('production'),['run','build'])
  assert.deepEqual(releaseSeason('preview'),{profile:'preview2027',primarySeason:2027})
- assert.deepEqual(releaseSeason('production'),{profile:'production',primarySeason:2026})
+ assert.deepEqual(releaseSeason('production'),{profile:'production',primarySeason:2027})
  for(const [env,p] of [['production','preview2027'],['preview','production'],['preview','unknown']])assert.throws(()=>releaseSeason(env,p))
  const a=['prepare','--sha','a'.repeat(40),'--env','preview','--package','/tmp/pkg','--evidence','/tmp/ev']
  assert.equal(options(a)['season-profile'],'preview2027');assert.throws(()=>options([...a,'--season-profile','production']))
@@ -53,7 +53,8 @@ test('release prepare explicitly selects Preview2027, Production2026; wrong cros
 test('missing,mismatched,malformed or stale season evidence fails closed',()=>{
  for(const value of [null,{}, {profile:'preview2027',primarySeason:2026},{profile:'production',primarySeason:2027},{profile:'production',primarySeason:2026}])assert.throws(()=>assertReleaseSeason(value,'preview'))
  assert.throws(()=>assertReleaseSeason({profile:'preview2027',primarySeason:2027},'production'))
- assertReleaseSeason({profile:'production',primarySeason:2026},'production')
+ assert.throws(()=>assertReleaseSeason({profile:'production',primarySeason:2026},'production'))
+ assertReleaseSeason({profile:'production',primarySeason:2027},'production')
 })
 test('Preview artifact verification rejects wrong season even with recomputed file hashes',async()=>{
  const fs=await import('node:fs/promises'),{inventory,sha256,releaseConfig,verifyArtifact}=await import('./manual-release-artifact.mjs')
@@ -67,7 +68,7 @@ test('Preview artifact verification rejects wrong season even with recomputed fi
    const manifest={season,sha,worker:'tri-app-preview',environment:'preview',version:JSON.parse(await fs.readFile('package.json')).version,lockHash:sha256(await fs.readFile('package-lock.json')),files:await inventory(root)}
    const bytes=JSON.stringify(manifest);await fs.writeFile(root+'/manifest.json',bytes)
    const check=verifyArtifact(root,sha,sha256(bytes),source,'preview')
-   if(season.primarySeason===2027)await check;else await assert.rejects(check)
+   if(season.profile==='preview2027')await check;else await assert.rejects(check)
   }
  }finally{await fs.rm(root,{recursive:true,force:true})}
 })

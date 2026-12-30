@@ -24,10 +24,12 @@ try{
  const go=async path=>{await send('Page.navigate',{url:'http://127.0.0.1:5198/'+path})}
  await send('Page.navigate',{url:'http://127.0.0.1:5199/#/calendar'})
  await until("!!document.querySelector('[aria-label=\"Сезон\"]')")
- assert.equal(await js("document.querySelector('[aria-label=\"Сезон\"] [aria-pressed=true]').textContent"),'2026')
+ assert.equal(await js("document.querySelector('[aria-label=\"Сезон\"] [aria-pressed=true]').textContent"),'2027')
  await js("document.querySelector('.bottom-nav button[aria-label=\"Главная\"]').click()")
  await until("location.hash==='#/home'")
- assert.equal(await js("document.querySelectorAll('.showcase-card').length"),0)
+ await until("document.querySelectorAll('.showcase-card').length===5")
+ assert.equal(await js("document.querySelectorAll('.showcase-card').length"),5)
+ assert.ok(await js("document.querySelector('.showcase-card').textContent.includes('Muscat')"))
  for(const width of [390,1024]){
   await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width<768})
   await go('#/calendar');await until("!!document.querySelector('[aria-label=\"Сезон\"]')")
@@ -61,6 +63,6 @@ try{
   assert.ok(await js("document.documentElement.scrollWidth<=innerWidth+1"))
  }
  assert.deepEqual(errors,[])
- await fs.writeFile(out+'/result.json',JSON.stringify({status:'PASS',widths:[390,1024],checks:['Production primary2026 at January2027; Preview primary2027','25 calendar cards/ranges/unknown gender','2027 neutral image fallback','Worlds four-year grouping and geography','Spain three-year geography','regular Chattanooga separate','Telegram new edition link and Back','Home 2027 showcase'],errors},null,2))
+ await fs.writeFile(out+'/result.json',JSON.stringify({status:'PASS',widths:[390,1024],checks:['Production primary2027 at January2027; Preview primary2027','25 calendar cards/ranges/unknown gender','2027 neutral image fallback','Worlds four-year grouping and geography','Spain three-year geography','regular Chattanooga separate','Telegram new edition link and Back','Home 2027 showcase'],errors},null,2))
  console.log('PASS CAL-03A targeted browser smoke')
 }finally{socket?.close();if(browser)await stopBrowser(browser);await server.close();await prodServer.close();await fs.writeFile(out+'/chrome-diagnostics.json',JSON.stringify(startup,null,2))}

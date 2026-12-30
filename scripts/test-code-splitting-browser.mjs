@@ -2,7 +2,7 @@ import { verifySeasonProfile, previewCalendar, historicalUpcoming } from './brow
 import assert from 'node:assert/strict'
 import fs from 'node:fs/promises'
 const base=process.env.TRI_APP_URL??'http://127.0.0.1:5197'
-const profile=await verifySeasonProfile(base)
+await verifySeasonProfile(base)
 const targets=await(await fetch((process.env.TRI_CDP_URL??'http://127.0.0.1:9232')+'/json/list')).json()
 const socket=new WebSocket(targets.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>socket.onopen=r)
 let seq=0,mode='normal';const pending=new Map(),held=[],requests=[]
@@ -21,7 +21,7 @@ const click=async selector=>{await js(`document.querySelector(${JSON.stringify(s
 const shot=async name=>{const s=await send('Page.captureScreenshot',{format:'png'});await fs.writeFile('/tmp/tri-split-'+name+'.png',Buffer.from(s.data,'base64'))}
 // Calendar defaults to Upcoming using Europe/Moscow. Keep this fixture independent of wall time.
 const fixtureDate = '2026-10-02T09:00:00Z'
-const expectedEditions = profile === 'preview2027' ? previewCalendar.map(r => r.editionId) : historicalUpcoming
+const expectedEditions = previewCalendar.map(r => r.editionId)
 const assertCalendarEditions = async (expected = expectedEditions) => {
   await until('!!document.querySelector(".calendar-time-filters")')
   assert.equal(await js('new Intl.DateTimeFormat("en-CA", {timeZone:"Europe/Moscow",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())'), '2026-10-02')
@@ -47,7 +47,7 @@ try{
   mode='hold';await start('#/home');await wait(300);assert.equal(sportsRequests().length,0);assert.equal(requests.filter(u=>/secondary-pages.*\.js/.test(u)).length,0);if(width===390)await shot('home-390')
   await start('#/calendar');assert.equal(sportsRequests().length,0)
   mode='normal';await assertCalendarEditions()
-  if(profile==='preview2027'){await click('.calendar-season-track button[data-year="2026"]');await wait(350);await assertCalendarEditions(historicalUpcoming)}
+  {await click('.calendar-season-track button[data-year="2026"]');await wait(350);await assertCalendarEditions(historicalUpcoming)}
   mode='hold'
   await start('#/athletes');await until('!!document.querySelector("[data-route-pending]")');assert.equal(await js('location.hash'),'#/athletes');if(width===390)await shot('loading-390')
   // Leave while requests are blocked. A stale resolution must not navigate back.

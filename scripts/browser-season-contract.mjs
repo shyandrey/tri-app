@@ -14,6 +14,6 @@ export async function verifySeasonProfile(base) {
   assert.ok(['production', 'preview2027'].includes(profile), 'Set TRI_SEASON_PROFILE explicitly to production or preview2027')
   const response = await fetch(new URL('/season.json', base), { cache: 'no-store', signal: AbortSignal.timeout(5000) })
   assert.equal(response.status, 200)
-  assert.deepEqual(await response.json(), { profile, primarySeason: profile === 'production' ? 2026 : 2027 }, 'Served build must match the independently requested profile')
+  assert.deepEqual(await response.json(), { profile, primarySeason: 2027 }, 'Served build must match the independently requested profile')
   return profile
 }

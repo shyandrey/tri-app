@@ -216,9 +216,40 @@ const historicalHashes = {
   "src/data/results/2026/t100/vancouver.ts": "447ce094905e1b435a288433ff9ec568f430a05c5f9709238423e83fa24c524f",
   "src/utils/athleteRanking.ts": "4b1bc59ee04989ee46a90a95a38a297ba67ebe9913d40361f97527a3cab842fd"
 }
+// DATA-QA-01 approved metadata normalization only. Retain the pre-import hash.
+const localizationHistoryHash='5d6a3aec60c3503ec8bd02565eb9535477e74dfadc68b76d8b97db24a5a079df'
+const reviewedLocalizations=[['Sara Sandrini','Сара Сандрини'],['Brooke Gillies','Брук Гиллис'],['Enzo Bourdon','Энцо Бурдон']]
+function historicalLocalization(text){
+ const registry=JSON.parse(text)
+ for(const [name,nameRu] of reviewedLocalizations){
+  assert.deepEqual(registry[name],{nameRu,provenance:'generated-reviewed'},name)
+  const current=`"${name}": {"nameRu": "${nameRu}", "provenance": "generated-reviewed"}`
+  assert.equal(text.split(current).length,2,`unique approved record: ${name}`)
+  text=text.replace(current,current.replace('generated-reviewed','Owner approved DATA-05B, 2026-11-15'))
+ }
+ assert.equal(createHash('sha256').update(text).digest('hex'),localizationHistoryHash,'historical localization bytes')
+ return text
+}
+test('approved localization projection preserves historical SHA and rejects unauthorized mutations',async()=>{
+ const text=await fs.readFile('src/data/athletes/athleteLocalization.json','utf8')
+ historicalLocalization(text)
+ for(const [name,nameRu] of reviewedLocalizations){
+  const record=`"${name}": {"nameRu": "${nameRu}", "provenance": "generated-reviewed"}`
+  for(const changed of [record.replace(nameRu,'Unauthorized'),record.replace('generated-reviewed','unreviewed'),record.replace('generated-reviewed','Owner approved DATA-05B, 2026-11-15'),record.replace('}',', "extra": true}')]){
+   assert.throws(()=>historicalLocalization(text.replace(record,changed)),undefined,changed)
+  }
+  assert.throws(()=>historicalLocalization(text.replace(record,record+','+record)),/unique approved record/)
+ }
+ const other=Object.keys(JSON.parse(text)).find(name=>!reviewedLocalizations.some(([approved])=>name===approved))
+ const line=text.split('\n').find(line=>line.includes(JSON.stringify(other)+':'))
+ assert.ok(line)
+ assert.throws(()=>historicalLocalization(text.replace(line+'\n','')),/historical localization bytes/,'unapproved entry deletion')
+ assert.throws(()=>historicalLocalization(text+' '),/historical localization bytes/)
+})
 test('historical standings, athlete sources, result modules and TRI formula retain approved hashes',async()=>{
  for(const [file,hash]of Object.entries(historicalHashes)){
   let text=await fs.readFile(file,'utf8')
+  if(file==='src/data/athletes/athleteLocalization.json')text=historicalLocalization(text)
   if(file==='src/data/officialStandings/index.ts'){
    // Exact CAL-06 Preview extension; protect it before projecting the historical contract.
    assert.equal(createHash('sha256').update(text).digest('hex'),'93ba6eebc0ea284505681045267d76e26cc71cbff007991fc259827c9baf5c43')

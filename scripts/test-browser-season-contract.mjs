@@ -5,7 +5,7 @@ import { verifySeasonProfile, previewCalendar, historicalUpcoming } from './brow
 test('explicit browser profile matches independent marker; mismatch/HTTP/missing profile fail closed', async () => {
   const originalFetch = globalThis.fetch, originalProfile = process.env.TRI_SEASON_PROFILE
   try {
-    for (const [profile, primarySeason] of [['production', 2026], ['preview2027', 2027]]) {
+    for (const [profile, primarySeason] of [['production', 2027], ['preview2027', 2027]]) {
       process.env.TRI_SEASON_PROFILE = profile
       globalThis.fetch = async () => ({ status: 200, json: async () => ({ profile, primarySeason }) })
       assert.equal(await verifySeasonProfile('http://127.0.0.1:5396'), profile)

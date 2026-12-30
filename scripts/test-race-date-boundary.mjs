@@ -4,8 +4,10 @@ import {createElement} from 'react'
 import {renderToStaticMarkup} from 'react-dom/server'
 import {createServer} from 'vite'
 
+// Historical Production2026 fixture: pin only the compile-time season, not the clock or data.
+// The active Production2027 profile is independently checked in test-cal03a and browser suites.
 // Test-only export of the real screen; no application export or component mocking.
-const server=await createServer({plugins:[{name:'test-app-screen',enforce:'pre',transform(source,id){if(id.endsWith('/src/App.tsx'))return source.replace('function AppScreen(', 'export function AppScreen(')}}],server:{middlewareMode:true,watch:null},appType:'custom',logLevel:'silent'})
+const server=await createServer({define:{__PRIMARY_SEASON__:2026},plugins:[{name:'test-app-screen',enforce:'pre',transform(source,id){if(id.endsWith('/src/App.tsx'))return source.replace('function AppScreen(', 'export function AppScreen(')}}],server:{middlewareMode:true,watch:null},appType:'custom',logLevel:'silent'})
 const [{AppScreen},{default:Calendar},{currentRaceEditions,allRaceEditionViews}]=await Promise.all([
  server.ssrLoadModule('/src/App.tsx'),server.ssrLoadModule('/src/pages/CalendarPage.tsx'),server.ssrLoadModule('/src/data/raceEditions.ts'),
 ])
