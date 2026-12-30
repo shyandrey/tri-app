@@ -2,6 +2,18 @@
 
 ## CURRENT STATE
 
+### CAL-08 Iteration 2 — Production2027 release candidate (local qualification)
+
+Updated 2026-12-30. Owner accepted Preview2027 and Winter Edition and authorized a scoped local implementation/commit and qualification from `192321e742d73aa63794574de9b8b5cf9b100100`. Isolated checkout `/private/tmp/300w-cal08-production-candidate-20261230`, branch `task/cal08-production-season2027`. Production profile now selects 2027; profile name `production`, Preview profile, version 1.1.0 and approved release notes remain unchanged. This source change is **not deployed**. Related tests retain explicit 2026 historical scenarios and independently pinned 2027 expectations. The localization guard retains its original historical SHA256 through exactly three previously approved DATA-QA-01 provenance projections; no registry/data changes.
+
+Mandatory gate18/18PASS; targeted profile/localization tests67/67PASS; additional historical tests115/116PASS before commit (unchanged clean-tree guard awaits the authorized commit). Browser qualification remains in progress. Three non-gating photo-contract failures reproduced on the unchanged approved baseline; no out-of-scope correction. Exact local commit, complete results and review bundle are recorded in `/private/tmp/300w-cal08-iteration2-evidence-20261230/REPORT.md`. Do not infer PASS from this checkpoint. Baseline guard failure and previous release failures remain evidence. Next action after qualification: independent candidate review and separate Git publication/deployment authorization.
+
+Environment observations from CAL-08 Iteration 1, **2026-12-30 10:45 Moscow** (not a new deployment check): Production remains `c9af21c8b383454d4c39d96111bd74c82f11aab6`, version 1.0.1 / season 2026; Worker version `cbc16a12-fe4e-49db-9eff-15e783bbcd9e`. Preview serves accepted `192321e742d73aa63794574de9b8b5cf9b100100`, version 1.1.0 / preview2027. Production hotfix contents have been reconciled into Preview despite divergent Git ancestry. Main/daily checkout remain unchanged. Previous c9af local immutable package is unavailable in inspected recovery locations; retained Cloudflare Worker version is the identified rollback candidate, subject to fresh checks before any deployment. D1 recovery is separate from static/Worker rollback.
+
+DATA-OPS-01/02, QA-ARCH-01, DEV-TOOLS-01, TECH-RELEASE (early artwork-original availability check), Dev Bridge qualification and infrastructure closeout remain deferred. Physical iPhone/Telegram QA remains separately pending; preserve owner Preview acceptance. No push, PR, merge, deployment, actual Season Switch, infrastructure or credential change is authorized by this local checkpoint. Earlier entries below are historical milestones with their original observations, not current environment state.
+
+### Earlier current-state records (preserved history)
+
 ### UI-NY-01 — Iteration 2 · local QA PASS / visual review pending
 
 Updated/evidence observed **2026-12-30**. Iteration 1 independent review **PASS** (owner report); its archive, manifest and evidence preserved. Existing isolated checkout `/private/tmp/300w-ui-ny01-20261229`, branch `task/ui-ny01-winter-edition`, unchanged HEAD/base `4ac84682eda94e68e56cdd11b0c03a5bde5c2d0e`. This is a local **uncommitted, unpublished, undeployed** revision, not a Preview release.

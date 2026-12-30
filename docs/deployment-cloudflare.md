@@ -18,7 +18,7 @@ Implemented: health, News ingestion/read API, Feedback handlers/UI, build metada
 
 ## Explicit build-time season profiles — CAL-03A
 
-`season.config.json` is the reviewed source of truth: `production: 2026`, `preview2027: 2027`. Vite injects the primary season from an explicitly selected build mode. Date, hostname, `APP_ENV`, Git merge, race completion and QA do not select it. Default `npm run build` and `release:prepare --env production` use Production season2026; the CAL-03B2 Preview release path explicitly selects2027 as described below. Default Calendar and Home use this same primary season; users may explicitly browse other catalog seasons and historical deep links. This is a primary-season control, not an authorization to publish future data.
+`season.config.json` is the reviewed source of truth: `production: 2027`, `preview2027: 2027` (CAL-08 local candidate; deployed Production remains2026 until separately authorized release). Vite injects the primary season from an explicitly selected build mode. Date, hostname, `APP_ENV`, Git merge, race completion and QA do not select it. Default `npm run build` and `release:prepare --env production` use the approved Production profile, now2027 in this candidate; the Preview release path independently selects2027 as described below. Default Calendar and Home use this same primary season; users may explicitly browse other catalog seasons and historical deep links. This is a primary-season control, not an authorization to publish future data.
 
 Local Preview-candidate qualification only:
 
@@ -28,9 +28,9 @@ npm run build -- --mode season2027-preview
 node --input-type=module -e "import fs from 'node:fs'; import assert from 'node:assert/strict'; assert.deepEqual(JSON.parse(fs.readFileSync('dist/season.json')), {profile:'preview2027',primarySeason:2027})"
 ```
 
-The build emits `season.json` with profile/primarySeason. Preserve it inside the immutable package and compare it to the separately approved Deployment Request before upload. A Preview-profile package must not be substituted for a Production-profile package. Standard Production builds must report `profile: production, primarySeason: 2026` until an owner-approved source/configuration change and separately authorized deployment switches it. No runtime Cloudflare toggle is introduced.
+The build emits `season.json` with profile/primarySeason. Preserve it inside the immutable package and compare it to the separately approved Deployment Request before upload. A Preview-profile package must not be substituted for a Production-profile package. This CAL-08 candidate must build `profile: production, primarySeason: 2027`. The existing deployed Production2026 version is unaffected by local configuration or Git publication. No runtime Cloudflare toggle is introduced.
 
-**CAL-03B2 local resolution:** `release:prepare` accepts `--season-profile preview2027` for Preview and `--season-profile production` for Production. Omitting it selects the fixed profile for the explicit environment; cross-environment values fail closed. Preview uses the existing mode above; Production defaults2026. Preparation records `evidence/season.json`; the package retains `dist/season.json` and `manifest.season`, verified against environment and reviewed configuration before use. Example after separately authorized clean-SHA preparation:
+**CAL-03B2 local resolution:** `release:prepare` accepts `--season-profile preview2027` for Preview and `--season-profile production` for Production. Omitting it selects the fixed profile for the explicit environment; cross-environment values fail closed. Preview uses the existing mode above; Production now defaults2027 in the CAL-08 candidate (the original CAL-03B2 contract defaulted2026). Preparation records `evidence/season.json`; the package retains `dist/season.json` and `manifest.season`, verified against environment and reviewed configuration before use. Example after separately authorized clean-SHA preparation:
 
 ```sh
 npm run release:prepare -- --sha <EXACT_SHA> --env preview --season-profile preview2027 --package /absolute/new-package --evidence /absolute/new-evidence

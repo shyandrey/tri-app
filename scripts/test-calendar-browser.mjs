@@ -1,9 +1,9 @@
 import { verifySeasonProfile, previewCalendar } from './browser-season-contract.mjs'
 import assert from 'node:assert/strict'
 import fs from 'node:fs/promises'
-const profile = await verifySeasonProfile(process.env.TRI_APP_URL ?? 'http://127.0.0.1:5197')
-// Clicking the already-selected primary season is a no-op; Preview explicitly selects 2026.
-const selectedSeasonState = profile === 'preview2027' ? { season: 2026 } : {}
+await verifySeasonProfile(process.env.TRI_APP_URL ?? 'http://127.0.0.1:5197')
+// Both approved profiles default to 2027; historical selection is explicit.
+const selectedSeasonState = { season: 2026 }
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms))
 const targets = await (await fetch((process.env.TRI_CDP_URL ?? 'http://127.0.0.1:9232') + '/json/list')).json()
 const socket = new WebSocket(targets.find(t => t.type === 'page').webSocketDebuggerUrl)
@@ -48,8 +48,8 @@ try {
     await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 1000 })
     await send('Page.navigate', { url: (process.env.TRI_APP_URL ?? 'http://127.0.0.1:5197') + '/?calendarTest=' + Date.now() + '#/calendar' })
     await wait(900)
-    assert.equal(await js('document.querySelector(".calendar-season-track [aria-pressed=true]").dataset.year'), profile === 'preview2027' ? '2027' : '2026')
-    if (profile === 'preview2027') {
+    assert.equal(await js('document.querySelector(".calendar-season-track [aria-pressed=true]").dataset.year'), '2027')
+    {
       await count(25)
       assert.deepEqual((await cards()).map(c => c[0]), previewCalendar.map(r => r.name))
       for (const [index, counts] of [[1, [25, 16, 8]], [2, [0, 0, 0]], [3, [25, 16, 8]]]) {

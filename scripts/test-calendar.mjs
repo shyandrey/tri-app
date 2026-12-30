@@ -9,7 +9,7 @@ const [{ default: Calendar }, { currentRaceEditions, allRaceEditionViews: comple
 await server.close()
 // Historical 2024–2026 fixture: future-calendar assertions live in test-cal02.mjs.
 const allRaceEditionViews = completeCatalog.filter(r => r.year <= 2026)
-const initial = { search: '', filter: 'Все', timeFilter: 'upcoming', openArchiveYears: [] }
+const initial = { season: 2026, search: '', filter: 'Все', timeFilter: 'upcoming', openArchiveYears: [] }
 function render(patch = {}) {
   let clicked
   const root = Calendar({ races: currentRaceEditions, searchRaces: allRaceEditionViews,
@@ -33,7 +33,7 @@ const freeze = t => t.mock.timers.enable({ apis: ['Date'], now: new Date('2026-1
 const ids = rows => rows.map(r => r.editionId)
 const series = ['Все', 'IRONMAN Pro Series', 'Triathlon World Tour']
 
-test('default Moscow 2026-10-02: exact three upcoming editions in order', t => {
+test('explicit historical season, Moscow 2026-10-02: exact three upcoming editions in order', t => {
   freeze(t)
   assert.deepEqual(ids(render().cards), ['ironman-world-championship-kona-2026', 't100-dubai-2026', 't100-qatar-2026'])
 })
@@ -100,7 +100,7 @@ test('empty state matrix, reset and explicit load states preserve calendar seman
     return {nodes,reset,next,empty:nodes.some(n=>n.props?.className==='calendar-empty')}
   }
   for(const filter of series)for(const timeFilter of ['upcoming','finished','all']) {
-    const state={search:'zzznorace',filter,timeFilter,openArchiveYears:[2025]}
+    const state={season:2026,search:'zzznorace',filter,timeFilter,openArchiveYears:[2025]}
     const result=inspect(state)
     assert.equal(result.empty,true)
     assert.equal(result.reset.props.type,'button')

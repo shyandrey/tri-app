@@ -11,21 +11,21 @@ async function load(mode){
 const [prod,data,images,calendar,classification]=await load('production')
 const [preview]=await load('season2027-preview')
 const [ordinaryPreview]=await load('preview')
-test('explicit profiles; ordinary build/preview never opts into 2027',()=>{
- assert.equal(prod.primarySeason,2026);assert.equal(preview.primarySeason,2027);assert.equal(ordinaryPreview.primarySeason,2026)
+test('explicit approved profiles; ordinary build/preview uses production',()=>{
+ assert.equal(prod.primarySeason,2027);assert.equal(preview.primarySeason,2027);assert.equal(ordinaryPreview.primarySeason,2027)
 })
 test('date, final completion and year rollover cannot promote configured season',t=>{
  t.mock.timers.enable({apis:['Date'],now:new Date('2026-11-21T12:00:00Z')})
  for(const day of ['2026-12-12','2027-01-01','2028-01-01']){
   t.mock.timers.setTime(Date.parse(day+'T12:00:00Z'))
-  assert.ok(prod.selectPrimarySeason(data.calendarRaceEditions).every(r=>r.year===2026))
+  assert.ok(prod.selectPrimarySeason(data.calendarRaceEditions).every(r=>r.year===2027))
   assert.equal(preview.selectPrimarySeason(data.calendarRaceEditions).length,25)
  }
 })
 test('Calendar defaults to same primary as Home; explicit historical selection remains available',()=>{
  const root=calendar.default({races:data.calendarRaceEditions,searchRaces:data.allRaceEditionViews,viewState:{search:'',filter:'Все',timeFilter:'all',openArchiveYears:[]},onViewStateChange(){},onBack(){},onRaceClick(){},onNavigate(){}})
  const selected=[];function walk(n){if(Array.isArray(n))return n.forEach(walk);if(!n||typeof n!=='object')return;if(n.type?.name==='SeasonCarousel')selected.push(n.props.season);walk(n.props?.children)}walk(root)
- assert.deepEqual(selected,[2026]);assert.equal(prod.selectPrimarySeason(data.calendarRaceEditions)[0].year,selected[0])
+ assert.deepEqual(selected,[2027]);assert.equal(prod.selectPrimarySeason(data.calendarRaceEditions)[0].year,selected[0])
  assert.deepEqual([...new Set(data.allRaceEditionViews.map(r=>r.year))].sort(),[2024,2025,2026,2027])
 })
 test('all 25 edition titles, dates, series, distances and gender match approved master',()=>{
