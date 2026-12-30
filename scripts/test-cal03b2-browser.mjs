@@ -24,10 +24,12 @@ try{
  const go=async path=>{await send('Page.navigate',{url:'http://127.0.0.1:5198/'+path})}
  await send('Page.navigate',{url:'http://127.0.0.1:5199/#/calendar'})
  await until("!!document.querySelector('[aria-label=\"Сезон\"]')")
- assert.equal(await js("document.querySelector('[aria-label=\"Сезон\"] [aria-pressed=true]').textContent"),'2026')
+ assert.equal(await js("document.querySelector('[aria-label=\"Сезон\"] [aria-pressed=true]').textContent"),'2027')
  await js("document.querySelector('.bottom-nav button[aria-label=\"Главная\"]').click()")
  await until("location.hash==='#/home'")
- assert.equal(await js("document.querySelectorAll('.showcase-card').length"),0)
+ await until("document.querySelectorAll('.showcase-card').length===5")
+ assert.equal(await js("document.querySelectorAll('.showcase-card').length"),5)
+ assert.ok(await js("document.querySelector('.showcase-card').textContent.includes('Muscat')"))
  for(const width of [390,1024]){
   await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width<768})
   for(const [clock,key] of [['2027-05-15','french-riviera'],['2027-10-09','kona-'],['2027-11-26','saudi-arabia'],['2027-12-10','qatar-']]){
@@ -60,6 +62,6 @@ try{
   await until("location.hash.startsWith('#/race/challenge-roth-')")
  }
  assert.deepEqual(errors,[])
- await fs.writeFile(out+'/result.json',JSON.stringify({status:'PASS',widths:[390,1024],checks:['Production2026/Preview2027','4 mapped Showcase artworks mobile/desktop','Roth artwork Showcase and Calendar','Roth historic results and athlete profile links'],errors},null,2))
+ await fs.writeFile(out+'/result.json',JSON.stringify({status:'PASS',widths:[390,1024],checks:['Production2027/Preview2027','4 mapped Showcase artworks mobile/desktop','Roth artwork Showcase and Calendar','Roth historic results and athlete profile links'],errors},null,2))
  console.log('PASS CAL-03B2 targeted browser smoke')
 }finally{socket?.close();if(browser)await stopBrowser(browser);await server.close();await prodServer.close();await fs.writeFile(out+'/chrome-diagnostics.json',JSON.stringify(startup,null,2))}
