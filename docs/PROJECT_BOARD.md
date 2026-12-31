@@ -2,7 +2,25 @@
 
 ## CURRENT STATE
 
-### CAL-08 Iteration 2 — Production2027 release candidate (local qualification)
+### CAL-08 — CLOSED / OWNER ACCEPTED
+
+Documentation updated **2026-12-31 (Europe/Moscow)**; owner acceptance recorded **2026-12-30**. Owner explicitly accepted the Production Season Switch and reported checking Production on a **physical iPhone with no findings**. This closes CAL-08. Browser/app version and a separate Telegram session were not specified; do not infer separate Safari/Telegram test evidence. Technical observations below are from the December 30 release evidence, not fresh checks performed during this documentation task.
+
+- **Production:** [300w.app](https://300w.app), version **1.1.0**, profile **production / primary season 2027**, notes «Добавлен сезон 2027». SHA `a51e1cb53173b811c6bd2b26373dff6bb6f6c58c`; deployment `c8e228d5-5ca2-4735-880a-cc8d6427ee81`; Worker version `b8af1289-8ded-466d-9d55-b7715ed54b92`, 100% traffic.
+- **Preview:** accepted at the same SHA, version 1.1.0, profile preview2027 / 2027; deployment `5742f462-0866-4608-91f9-b0ca0113afad`, Worker version `72066881-4673-4a56-96e4-59954f7b8ffa`. Preserved during Production release.
+- **Git vs deployment:** PR #35 regular merge produced the release SHA above, tree `d4a434a4072ecc712a3cf80a52210fd027243222`. Main/daily and the Production hotfix branch were not transitioned. Canonical documentation is accessed through GitHub `shyandrey/tri-app` at the identified `preview` documentation revision. Documentation-only commits may advance that branch beyond the deployed release SHA; use GitHub commit/PR metadata to establish publication identity. Documentation publication does not deploy the application or authorize further Git operations.
+
+**Completed evidence:** fresh mandatory 18/18, canonical preflight, one Production upload and smoke PASS; live functional 71, Winter 24, gesture/history 14 and photo/artwork 5 checks PASS; 14 JS/CSS and 94 image hashes matched. Chrome viewport emulation and owner physical-iPhone acceptance are distinct evidence. 1170 athletes, 4676 results, Qatar 43 (20 women, 21 male finishers + 2 DNF), SOF W94.76/M93.72, final T100 TOP10 M/W, unchanged TRI Ranking and historical seasons 2024–2026 preserved; 25 events for 2027. Full-collection/source checks are distinguished from rendered UI coverage in the report.
+
+**Permanent evidence/recovery:** `~/300W-Recovery/production/a51e1cb53173b811c6bd2b26373dff6bb6f6c58c/` contains `package/`, canonical `evidence/`, `closeout/REPORT.md`, `closeout/CHECKPOINT.md`, `closeout/RECOVERY.md`, screenshots and `history/`. Production manifest digest `d1c44ffc303209d1236d2b032c614d1bff28914055937fe7230ee8e89a1bb68f`; 812 package files verified. `PRESERVATION-MANIFEST.json` maps historical temporary paths to verified permanent copies. Evidence is local, not automatically available through GitHub/MCP.
+
+Owner accepted the missing old local c9af package limitation conditional on retained rollback Worker `cbc16a12-fe4e-49db-9eff-15e783bbcd9e` availability and configuration compatibility; both checked before upload. Fresh D1 bookmark retained. No rollback/restore drill or D1 write; any recovery requires fresh checks and separate authorization. Original Keychain/Preview image-wait failures remain preserved; external image-wait defect corrected, exact historical timeout cause unproven. TECH-QA-01 historical failures remain FAIL, not waived or relabeled.
+
+**Winter Edition:** automatic cutoff **12 January 2027, 00:00 Europe/Moscow**, exclusive (11 January 21:00 UTC), including application resume handling. Original appearance returns without deployment; no automatic enablement in subsequent years. This describes existing qualified behavior, not a new timer/service or a claim that the future cutoff has already occurred.
+
+**Next action:** owner selects and authorizes the next task from the deferred backlog. [Deferred backlog](#cal-08-deferred-backlog) remains deferred; completing Season Switch does not start those tasks. No application, data, infrastructure, deployment or Git publication changes are authorized by this checkpoint. Earlier checkpoints below retain their original observation dates and superseded statuses.
+
+### Historical CAL-08 Iteration 2 — pre-release checkpoint
 
 Updated 2026-12-30. Owner accepted Preview2027 and Winter Edition and authorized a scoped local implementation/commit and qualification from `192321e742d73aa63794574de9b8b5cf9b100100`. Isolated checkout `/private/tmp/300w-cal08-production-candidate-20261230`, branch `task/cal08-production-season2027`. Production profile now selects 2027; profile name `production`, Preview profile, version 1.1.0 and approved release notes remain unchanged. This source change is **not deployed**. Related tests retain explicit 2026 historical scenarios and independently pinned 2027 expectations. The localization guard retains its original historical SHA256 through exactly three previously approved DATA-QA-01 provenance projections; no registry/data changes.
 
@@ -764,6 +782,21 @@ DATA-05C — BROWSER VERIFIED / PR PUBLICATION AUTHORIZED (2026-11-15). Dubai41 
 
 ## Backlog
 
+### CAL-08 deferred backlog
+
+Status as of 2026-12-30 after owner acceptance: **DEFERRED**, not automatically activated by Season Switch completion.
+
+| ID | Preserved scope / next decision |
+| --- | --- |
+| DATA-OPS-01 | Qatar import retrospective: simplify import/release workflow; historical integrity projections, clean-tree guards, complete pre-publication qualification and batch diagnosis of independent failures. |
+| DATA-OPS-02 | Screenshot-assisted manual sports import: owner screenshots → ChatGPT extraction → shared canonical validation/application; no invented data or approval bypass. |
+| TECH-RELEASE | Move availability/identity verification of TRI_SHOWCASE_ORIGINALS and bounded Keychain/release-credential diagnostics into initial release preflight. Use existing credentials, owner system confirmation when required, sanitized exit/error evidence and actual read-only permission checks; distinguish access, DNS/network, TLS and authentication failures. Never log secrets, broaden permissions, bypass TLS or retry upload automatically. |
+| TECH-QA-01 | Preserve and triage three historical athlete-photo FAIL and one historical CAL-03A artwork FAIL; no automatic assertion relaxation. |
+| QA-ARCH-01 | Explicit browser season-profile contracts and maintenance of historical regression expectations. |
+| DEV-TOOLS-01 | Evaluate native ChatGPT macOS tooling before resuming the paused development-tool workstream. |
+| Dev Bridge 5F.4 | PAUSED; candidate MCP review and source-switch qualification remain incomplete. Resume only under separate owner scope. |
+
+
 ### DEVOPS-03A — Automated Preview Deployment Architecture & Security Audit
 
 - **Status:** Audit Complete / Awaiting Owner Review · **Priority:** P1 / Pre-release.
@@ -923,6 +956,8 @@ DATA-05C — BROWSER VERIFIED / PR PUBLICATION AUTHORIZED (2026-11-15). Dubai41 
 - **Links:** [results index](../src/data/results/index.ts), [import safeguards](import-race-results.md), [developer handbook](maintenance-developer.md).
 
 ## Recently Completed
+
+- **CAL-08 — CLOSED / OWNER ACCEPTED (2026-12-30):** Production Season Switch 2027 deployed and accepted after physical-iPhone owner verification; exact identities, permanent evidence and retained limitations in [CURRENT STATE](#current-state).
 
 ### ATH-01 — Verified social media links
 
